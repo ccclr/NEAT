@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "status": "verified_replay_pool_ready",
+  "verified": true,
+  "selection_started_at": "2026-11-25T17:33:22.088968+00:00",
+  "selection_completed_at": "2026-11-25T17:38:40.242764+00:00",
+  "count": 500,
+  "sampling_mode": "historical_replay",
+  "source_chain": "avalanche",
+  "source_chain_id": 43114,
+  "destination_chain": "base",
+  "destination_chain_id": 8453,
+  "receiver": "0x563f5070c0dbc742cc2818e2e14d36f600ec3c66",
+  "source_companion": "0xfd9bb9906b0cb5cba830126ccd06d8a171e0d50b",
+  "logical_lyquid": "0x239220a3e2cf4744e7c0ea6dbbdf9902fa07d9e4",
+  "source_finalized_snapshot_height": 101369292,
+  "source_finalized_snapshot_hash": "0x34a03b1e663c8de98565917a4e22e37eaae972498d6ad5728052931bf2e00fae",
+  "source_block_range": [
+    101367850,
+    101369289
+  ],
+  "source_block_time_range_unix": [
+    1795626759,
+    1795627989
+  ],
+  "distinct_source_transactions": 500,
+  "distinct_message_ids": 500,
+  "payload_bytes": 256,
+  "source_cross_checked_providers": [
+    "https://api.avax.network/ext/bc/C/rpc",
+    "https://avalanche-c-chain-rpc.publicnode.com"
+  ],
+  "all_source_receipts_successful": true,
+  "transfer_scope": "Successful top-level native AVAX value transfers with empty calldata; no ERC20 or internal transfers",
+  "selection_rule": "Newest finalized blocks first; existing deterministic W1 rank within each block; replay oldest selected block first",
+  "scanned_source_blocks": 1443,
+  "rejected_candidates": 0,
+  "accepted_at_receiver": 941,
+  "local_submission_exclusions": 995,
+  "destination_snapshot_height": 62189707,
+  "destination_snapshot_hash": "0x2b5f6628c8ba10ebc8b6147d35ac0c8ceb1673ab7aed47363d488c140d52bc4a",
+  "known_submitter_pending_transactions": false,
+  "candidate_file": "candidates.jsonl",
+  "candidate_file_sha256": "98a9f8d139e638404d8106a4c219ebbe26ff727595370938ae23a7a645803b16",
+  "encoder": "/home/ccclr0302/neat-fourchain/upgrades/reconfiguration-avalanche-base-cap128-20261124/measurement-runtime/transfers.py",
+  "encoder_sha256": "ab47168ed2e03a5ed0aafb55ede91b4b3451982146130ae1656802c47f570163",
+  "selector_sha256": "592881846e6543e3a8820864b452dbbca25379ae27ba86128f42baee52cd2083",
+  "read_only_rpc_counts": {
+    "eth_chainId": 4,
+    "eth_getBlockByNumber": 2258,
+    "eth_call": 6,
+    "eth_getTransactionCount": 4,
+    "eth_getLogs": 52,
+    "eth_getTransactionByHash": 500,
+    "eth_getTransactionReceipt": 1000
+  },
+  "rpc_retries": [],
+  "certificates_generated": 0,
+  "messages_submitted": 0,
+  "mainnet_transactions_sent": 0,
+  "must_revalidate_exclusions_before_dispatch": true,
+  "finality_timestamp_policy": "No t_F or source-to-destination live latency is fabricated for historical samples"
+}

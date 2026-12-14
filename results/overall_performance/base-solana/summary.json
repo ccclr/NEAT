@@ -1,0 +1,85 @@
+{
+  "route": "base-solana",
+  "timing_schema": 5,
+  "results_closed_by_operator": true,
+  "timing_samples": 90,
+  "target_timing_samples": 100,
+  "one_formal_batch": false,
+  "complete_timing": false,
+  "workers_configured_per_batch": 100,
+  "verified_finalized": 90,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 90,
+    "p50": 5634.7035075,
+    "p95": 8958.1092265
+  },
+  "websocket_only_t2_ms": {
+    "samples": 81,
+    "p50": 6019.2038035000005,
+    "p95": 8958.1092265
+  },
+  "logs_subscribe_only_t2_ms": {
+    "samples": 79,
+    "p50": 6180.176483499999,
+    "p95": 9071.7882665
+  },
+  "t_a_observation_methods": {
+    "websocket_logs": 79,
+    "rpc_confirmed_status": 9,
+    "websocket_signature": 2
+  },
+  "batches": {
+    "main-100": {
+      "measured_while_running": 72,
+      "receipt_recovered": 0,
+      "t2_ms": {
+        "samples": 72,
+        "p50": 6328.9447745,
+        "p95": 9071.7882665
+      },
+      "t_a_observation_methods": {
+        "websocket_logs": 72
+      }
+    },
+    "supplement-epoch2-15": {
+      "measured_while_running": 7,
+      "receipt_recovered": 0,
+      "t2_ms": {
+        "samples": 7,
+        "p50": 2343.9606795,
+        "p95": 2525.7985195
+      },
+      "t_a_observation_methods": {
+        "websocket_logs": 7
+      }
+    },
+    "supplement-epoch2-makeup21": {
+      "measured_while_running": 10,
+      "receipt_recovered": 1,
+      "t2_ms": {
+        "samples": 11,
+        "p50": 2457.461769,
+        "p95": 3040.8466630000003
+      },
+      "t_a_observation_methods": {
+        "rpc_confirmed_status": 9,
+        "websocket_signature": 2
+      }
+    }
+  },
+  "receipt_recovered": [
+    {
+      "batch": "supplement-epoch2-makeup21",
+      "signature": "224k6KPW4kigQ1vhpJT7RJ5Fca5SJoSxnThigx3GNCsu4t82wnd4JKq49thYxned1pF8X6JAnAiCsREqqhu3BqAM",
+      "t2_ms": 2037.0070180000002
+    }
+  ],
+  "dataset": "verified finalized T2 samples only",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "finalized": true,
+  "transaction": "52x9mzxvgruQkYrWAcamCCoMbxyLeUPs4123rTZ6EVQpmXVDYiyX8STzzq4iUKK3w5cNX5i4mhGkNXLcSuLndVZA",
+  "status": {
+    "confirmationStatus": "finalized",
+    "confirmations": null,
+    "err": null,
+    "slot": 472457415,
+    "status": {
+      "Ok": null
+    }
+  },
+  "transaction_data": {
+    "blockTime": 1795332573,
+    "meta": {
+      "computeUnitsConsumed": 103721,
+      "costUnits": 132246,
+      "err": null,
+      "fee": 60000,
+      "innerInstructions": [],
+      "loadedAddresses": {
+        "readonly": [],
+        "writable": []
+      },
+      "logMessages": [
+        "Program HxnHoaqHEM1SSnx7sjKMb92c9MxTEeeoDYYE3xbB8h3E invoke [1]",
+        "Program HxnHoaqHEM1SSnx7sjKMb92c9MxTEeeoDYYE3xbB8h3E consumed 103721 of 114094 compute units",
+        "Program HxnHoaqHEM1SSnx7sjKMb92c9MxTEeeoDYYE3xbB8h3E success"
+      ],
+      "postBalances": [
+        8200000,
+        42265600,
+        1,
+        0,
+        833120
+      ],
+      "postTokenBalances": [],
+      "preBalances": [
+        8260000,
+        42265600,
+        1,
+        0,
+        833120
+      ],
+      "preTokenBalances": [],
+      "rewards": [],
+      "status": {
+        "Ok": null
+      }
+    },
+    "slot": 472457415,
+    "transaction": {
+      "message": {
+        "accountKeys": [
+          "9MzoqzWdCVn2XgbNNrzvzRaeFnepFyuYj6gYbSJb4NUi",
+          "EhY4mVpA6ozTdrabcFNgDcMbZDnAiueQh9UC3oqGiq17",
+          "Ed25519SigVerify111111111111111111111111111",
+          "Sysvar1nstructions1111111111111111111111111",
+          "HxnHoaqHEM1SSnx7sjKMb92c9MxTEeeoDYYE3xbB8h3E"
+        ],
+        "header": {
+          "numReadonlySignedAccounts": 0,
+          "numReadonlyUnsignedAccounts": 3,
+          "numRequiredSignatures": 1
+        },
+        "instructions": [
+          {
+            "accounts": [],
+            "data": "2TxhuizTtBG4pDNDfsi1cKP8ZVGeTX5pz3U6xm4hqMVW39FAcaFZEhyoi1JsWeuw4LiCiyYqpHoi1fjh5v8occmas7JSZzXpuxqNdQfAYSd4yvvVDmoYvVMZd2RpRPvWZBJkaWAddGgLpaAk2667Mc33qa7xSHB8S8g6qgBGbXqLFJPEJRTzf6bMS9uxzBV5P95SbsrQ4jqdvA7j3snpvtjaavrpEsJAXEP7vqtuSFLUgkAgXWzU8AeRDgaQqEU9sdrEFSbAPX9SSfsXinCi4iZBrNtFDTmvhG2XDLqWncaGj2KpWQ9GNu5yvEfyFWGJzzdbkJNa8v3eG2h4XgaKXD37P1CgHGZHA3gMbKov5m5KnDi8UrZJRYMwoddCCTC8SyEcswgz27nendqHXJqToY5PyGJkgBHqJ7NUFMdHK5mxfrFhnDSWd1tF5iNGorgmJRbSdCpAjbibSrQHMCcQp6srFBkgjWY6A9HZXwXuMUtNMrZRchXu2K7igyPHbfzECms1gPPQ6fw3iHwCYLErko5o3UfpyBLKgD7HagBvivYKqZV3wkoCR7i6BEsjmQ1byYoBjd3J263WZZmVfeqEKueV4Cs1rSzbitEHBYnARQXy7tC8ZXFTVCTqv5fCrTjPDYLfAkTWTqMdoeYxSRPFDA6vz8rUEuPBxqBWWB89wfRbcPUxWV2dn278YNXAmZdMED7o9aSSUpSgTK8wKJAgXPqwnNhsehLQSBMmGBEoBoB9tTazTdx2ZYJqhS6eG8rjUhRic2rdFMnN8mHg4qU6aDxCXGrWbgp5jBg5FAnpDpwd7PyW6MGwPGWHgHW79tC5TghmJjwDh2tJ5w6k2MTACeLdY1MVKbkA5V3ZWqoPC4Bxmvra22PT9bd39iR2Knsu9xzBcFrc1djPg5313BCiPETfAmLUur8bg5MvJnq8XRjs2S7L19T3p7EJSK2gq9AKyxMgMKJLWg56wbFXeDtaLYCQMDccUpKvQLMYWRvvFprw6jEBjuN6k3UjCA5a8RitrYdgAGTw6wbF5HhJJ64bNSecNn2uhFdma7EMFr5dbHLyLzjmJz8ssf7th2RhZGmJ29gjCRHk1LPaJyUuXthiEBNTYWmF5baSiWqiH4Dn9Zanzn3WrBVBGxWRV8gdBBtMsGjEK8d1PfUXjTM7ekFJSqKrZrZ65k56DUdDmnd5YB6jWkAYXq33DP6dS7cgtXbbhQELLYE5EC7J6zjLiCw5JkjVKkxcy11CT8cB16cMRLxjr52A2yZMagfGPRhkRPqq8fhK4zrQYtwh5HK91ocZXeiLBrTaTTSpUrDuGTFurSu41AwsxBEvxNXiQ4Hw3ATF1vkm4ScYDTvYgrzRCwjrJsdZqeygNmtrpb4zv7SzWtpaikUDp5c2gLnRe9VgFWXKiTDXg9vTrjKArLhQ1nUuHBAhxezHDsNGGxfax91tTcnyvmho8ry1Qo2UBykcEmy145gRvaHu9ZRfpqE6uoqsZU4xD5qvvWNXi9keXJCDhbmh5WJpGap9nvFKua2NcWPMaKmP8R6ZXpRbrSnAQhZzNEXscqVm3dLubvY1upB6sm27Wy47LDq5zGgVTVqaV1p3jyNmV72LgZkkgmuqfZLLdRf1Lv1g8GQLvc2jobnqejpGN9cc1j6SQBdWt2nGhxbNMtmfgL8cL82gmDyixW66hLSbAMe9p4Q7VqF6i6oXahJoUphsRJdDDP4JeGM7Re1KLWwuHo4aHoUumpR83oDfGey1mAhrcKKsSdD3YWbJZGHweTyDm5KZZPcUBYuUVbK7QkXPpBVePBZQpta8eoY6QACX1Avq54YHo9MwU5hjaQ13cjSBeseMm6iKEYVrFdADY9Y3VzpaSkGF2PWiLzDw8LAKBP9BAK4D2yQT92taE6YyRrex8bpSrGrS3vBzKbp3kPfqKvqD8YJJMpa7kL",
+            "programIdIndex": 2,
+            "stackHeight": 1
+          },
+          {
+            "accounts": [
+              1,
+              3
+            ],
+            "data": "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",
+            "programIdIndex": 4,
+            "stackHeight": 1
+          }
+        ],
+        "recentBlockhash": "AqBJtKoq9yGwQ9cmG5fei3dWjaivFgLZ8iomRV8QWxuJ",
+        "transactionConfig": {
+          "computeUnitLimit": 114094,
+          "heapSize": null,
+          "loadedAccountsDataSizeLimit": 229376,
+          "priorityFee": 0
+        }
+      },
+      "signatures": [
+        "52x9mzxvgruQkYrWAcamCCoMbxyLeUPs4123rTZ6EVQpmXVDYiyX8STzzq4iUKK3w5cNX5i4mhGkNXLcSuLndVZA"
+      ]
+    },
+    "transactionIndex": 79,
+    "version": 1
+  },
+  "state": {
+    "version": 2,
+    "bump": 255,
+    "authority": "GqCiTf7BtmCigMGiaMKj7bRvJmDpEwgSC7vQ4zfjcJdj",
+    "topic": "facts",
+    "genesis": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+    "seq_id": "0x89d7055a4c987b959a02e18cfaaa6e7d76e82eadb0f101322fc8e3592cfb8825",
+    "initial_config_hash": "0xaf2806260bbee500e2ec615d0aa836ceeba1271c2400633a21cafb2677e7de84",
+    "members": [
+      {
+        "signer_id": 64,
+        "node_public_key": "0x7c3e7994fe38345829f9a36f56f4ae664ebbdf6a4375f26f8296d953b13c3eb3"
+      },
+      {
+        "signer_id": 65,
+        "node_public_key": "0x444d4ee7d0c0a0cdf30482c39644e7bd73bc1c850427d90c7826fb6f1e766a33"
+      },
+      {
+        "signer_id": 66,
+        "node_public_key": "0x127bb92b87a6f17a65776177c9b754a4212c341961aa474261269287fc1cacee"
+      },
+      {
+        "signer_id": 67,
+        "node_public_key": "0x422138a95aec7be80c6a10a9f80ab1f18914289d972cb601df52c4d5d9a30968"
+      },
+      {
+        "signer_id": 68,
+        "node_public_key": "0x900951a8007928ecebd176f34f729abc0591529b7207c479997c322d89a7aad3"
+      },
+      {
+        "signer_id": 69,
+        "node_public_key": "0xa91e4cf07e48450d41d249cf9718b246157709cf07b17cac0dea6d0b425ef92f"
+      },
+      {
+        "signer_id": 70,
+        "node_public_key": "0xc0500689760012863c3394ad75e367df8a5db7780fefec9dd3d6360acfe51987"
+      },
+      {
+        "signer_id": 71,
+        "node_public_key": "0x20983b2726b81a4ef385e7fc75d0f9afeb984f63983daae941a597473ae1f6bd"
+      },
+      {
+        "signer_id": 72,
+        "node_public_key": "0x64009405efb02f1c86895275d3c6be078a929f7044ef2b6995fcd2466120fa63"
+      },
+      {
+        "signer_id": 73,
+        "node_public_key": "0x2988962d9b02aec2cbbfa02fed31db2a883190e488c531a6eb1b7aa10a209651"
+      },
+      {
+        "signer_id": 74,
+        "node_public_key": "0x6c0ef313a15331017f1694efb3d12ca87934ec8ddaa1ebce26f301a0b2df3509"
+      },
+      {
+        "signer_id": 75,
+        "node_public_key": "0x162ac8b360b8712b2c5bd077244499fcae56d353da462e525d7cdc596e0e3967"
+      },
+      {
+        "signer_id": 76,
+        "node_public_key": "0x3331ccd18f21891028ded23ce61377b7738bc345ee9b34a39b56ad49bdddc834"
+      },
+      {
+        "signer_id": 77,
+        "node_public_key": "0x5f9822b4d169303919d4a1b26263de4f1de536fd4d467123a9a6716db7a76c4a"
+      },
+      {
+        "signer_id": 78,
+        "node_public_key": "0x033a18b2d042d4bd7b60bd130eabd4d8240a0dfb4c8aa4100b45bc1d9b9cd42d"
+      },
+      {
+        "signer_id": 79,
+        "node_public_key": "0x4c2a7cafa8201da7acf3d52ce25a1aeda2fe5752b2214285a9110a8cafc08d12"
+      }
+    ],
+    "threshold": 11,
+    "config_hash": "0xaf2806260bbee500e2ec615d0aa836ceeba1271c2400633a21cafb2677e7de84",
+    "change_count": 17,
+    "epoch": 1,
+    "nonce_count": 1,
+    "used_nonce": [
+      "fb2d5a080ee9bcad686ed5b0dd381cb0409a062b45111aba98f4b7d9ec3356dd"
+    ],
+    "latest_message": null
+  },
+  "at": "2026-11-22T07:54:29.029445+00:00"
+}

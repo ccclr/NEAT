@@ -1,0 +1,13 @@
+{
+  "source_http_fallback": "403/429/5xx",
+  "evidence_collection_parallelism": 4,
+  "source_read_interval_ms": 70,
+  "worker_limit": 100,
+  "timing": "finalized_live",
+  "scripts": {
+    "transfers.py": "b0f461c6cddc493ed0b9e43a82fdbd1a3d84ed5afea83e75e8876d912cad1d6d",
+    "runner_supplement.py": "0595cc4ba505f9b39dae3c8b28f42074fdadc402134ca5899d09e74d21919b9f",
+    "recover-main-evidence.py": "416fd905b722f7fa5e53bf818f0a8c4e94fe38a7b59c4560cac0ac83796ee488",
+    "supplement-77.json": "64fc04a80bb72c89207097c813fe9439b5bedaa9aa7eb489da4f74fa8f7bf696"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "route": "ethereum-base",
+  "requested": 100,
+  "verified": 100,
+  "timing_samples": 100,
+  "excluded": 0,
+  "first_pass_success_rate": 1.0,
+  "timing_schema": 5,
+  "committee_size": 16,
+  "threshold": 11,
+  "epoch": 1,
+  "workers_configured": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 100,
+    "p50": 3340.173245,
+    "p75": 4762.703186,
+    "p90": 5532.036715,
+    "p95": 7033.401554,
+    "p99": 8824.579488
+  },
+  "tF_to_tA_ms": {
+    "samples": 100,
+    "p50": 35104.585004,
+    "p75": 43027.601203,
+    "p90": 49797.549281,
+    "p95": 51582.57433,
+    "p99": 53576.401256
+  },
+  "calibration_halfwidth_ms": {
+    "samples": 100,
+    "p50": 12.363219999999956,
+    "p75": 12.363220000000183,
+    "p90": 12.363220000000183,
+    "p95": 12.363220000000183,
+    "p99": 12.363220000000183
+  },
+  "t_a_observation_methods": {
+    "destination_logs": 100
+  },
+  "peak_certification_calls": 11,
+  "peak_submission_calls": 9,
+  "target_fee": {
+    "unit": "wei",
+    "total": 114266052637644
+  },
+  "trial_samples_excluded": 5,
+  "raw_batch": "batches/formal-100/base",
+  "complete": true,
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "ethereum",
+  "destination": "base",
+  "analysis_complete": true,
+  "results_closed_by_operator": false,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "base": {
+      "verified": 100,
+      "attempts": 100,
+      "excluded": 0,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3340.173245,
+        "p75": 4762.703186,
+        "p90": 5532.036715,
+        "p95": 7033.401554,
+        "p99": 8824.579488
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "formal-100",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/formal-100/base/samples.jsonl",
+      "samples_sha256": "6a536fa0bb8b4f88f84a73d1d4eebdb457293182e5ca7cdc5bc468bd72a963f2",
+      "summary": "batches/formal-100/summary.json",
+      "clock_files": {
+        "before": "batches/formal-100/base/clock-before.json",
+        "after": "batches/formal-100/base/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "552df2f2e7c0830069f6b9f597d62ea9dfbf9b3eeedbdf81e8a876756016d960",
+  "evidence_paths_relative_to": "ethereum-base",
+  "note": "Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

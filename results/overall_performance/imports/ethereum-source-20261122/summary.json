@@ -1,0 +1,336 @@
+{
+  "complete": true,
+  "all_original_attempts_succeeded": false,
+  "independently_audited_at": "2026-11-22T08:45:33.635316+00:00",
+  "source": "ethereum",
+  "targets": [
+    "bsc",
+    "base",
+    "arbitrum",
+    "avalanche",
+    "solana"
+  ],
+  "requested_samples_per_target": 100,
+  "formal_samples_per_target": {
+    "bsc": 100,
+    "base": 100,
+    "arbitrum": 100,
+    "avalanche": 92,
+    "solana": 100
+  },
+  "formal_samples_total": 492,
+  "formal_attempts_total": 500,
+  "formal_excluded_total": 8,
+  "extra_recovery_transactions_excluded_from_statistics": 3,
+  "exclusion_policy": "User requested exclusion of eight Avalanche pre-broadcast RPC 429 failures; raw attempts retained",
+  "shared_source_transfers": 100,
+  "trial_samples_total_excluded": 25,
+  "timing_schema": 5,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "old_experiment_configuration_files_unchanged": 25,
+  "targets_summary": {
+    "bsc": {
+      "route": "ethereum-bsc",
+      "requested": 100,
+      "verified": 100,
+      "timing_samples": 100,
+      "excluded": 0,
+      "first_pass_success_rate": 1.0,
+      "timing_schema": 5,
+      "committee_size": 16,
+      "threshold": 11,
+      "epoch": 1,
+      "workers_configured": 100,
+      "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3618.317395,
+        "p75": 4764.416583,
+        "p90": 5522.0630710000005,
+        "p95": 6084.776035999999,
+        "p99": 8222.031688
+      },
+      "tF_to_tA_ms": {
+        "samples": 100,
+        "p50": 34729.175622,
+        "p75": 43808.359345,
+        "p90": 50093.613333,
+        "p95": 51970.356035,
+        "p99": 54182.132889
+      },
+      "calibration_halfwidth_ms": {
+        "samples": 100,
+        "p50": 12.768231999999898,
+        "p75": 12.768232000000125,
+        "p90": 12.768232000000125,
+        "p95": 12.768232000000353,
+        "p99": 12.768232000000353
+      },
+      "t_a_observation_methods": {
+        "destination_logs": 100
+      },
+      "peak_certification_calls": 13,
+      "peak_submission_calls": 9,
+      "target_fee": {
+        "unit": "wei",
+        "total": 931552400000000
+      },
+      "trial_samples_excluded": 5,
+      "raw_batch": "batches/formal-100/bsc",
+      "complete": true
+    },
+    "base": {
+      "route": "ethereum-base",
+      "requested": 100,
+      "verified": 100,
+      "timing_samples": 100,
+      "excluded": 0,
+      "first_pass_success_rate": 1.0,
+      "timing_schema": 5,
+      "committee_size": 16,
+      "threshold": 11,
+      "epoch": 1,
+      "workers_configured": 100,
+      "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3340.173245,
+        "p75": 4762.703186,
+        "p90": 5532.036715,
+        "p95": 7033.401554,
+        "p99": 8824.579488
+      },
+      "tF_to_tA_ms": {
+        "samples": 100,
+        "p50": 35104.585004,
+        "p75": 43027.601203,
+        "p90": 49797.549281,
+        "p95": 51582.57433,
+        "p99": 53576.401256
+      },
+      "calibration_halfwidth_ms": {
+        "samples": 100,
+        "p50": 12.363219999999956,
+        "p75": 12.363220000000183,
+        "p90": 12.363220000000183,
+        "p95": 12.363220000000183,
+        "p99": 12.363220000000183
+      },
+      "t_a_observation_methods": {
+        "destination_logs": 100
+      },
+      "peak_certification_calls": 11,
+      "peak_submission_calls": 9,
+      "target_fee": {
+        "unit": "wei",
+        "total": 114266052637644
+      },
+      "trial_samples_excluded": 5,
+      "raw_batch": "batches/formal-100/base",
+      "complete": true
+    },
+    "arbitrum": {
+      "route": "ethereum-arbitrum",
+      "requested": 100,
+      "verified": 100,
+      "timing_samples": 100,
+      "excluded": 0,
+      "first_pass_success_rate": 1.0,
+      "timing_schema": 5,
+      "committee_size": 16,
+      "threshold": 11,
+      "epoch": 1,
+      "workers_configured": 100,
+      "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3542.1509395,
+        "p75": 4438.6788445,
+        "p90": 5435.025502500001,
+        "p95": 5708.193283500001,
+        "p99": 6135.1837065
+      },
+      "tF_to_tA_ms": {
+        "samples": 100,
+        "p50": 35664.686646,
+        "p75": 43706.931851,
+        "p90": 50060.613572,
+        "p95": 51740.135994,
+        "p99": 53187.49472
+      },
+      "calibration_halfwidth_ms": {
+        "samples": 100,
+        "p50": 13.225642500000049,
+        "p75": 13.225642500000049,
+        "p90": 13.225642500000049,
+        "p95": 13.225642500000049,
+        "p99": 13.225642500000049
+      },
+      "t_a_observation_methods": {
+        "destination_logs": 100
+      },
+      "peak_certification_calls": 13,
+      "peak_submission_calls": 10,
+      "target_fee": {
+        "unit": "wei",
+        "total": 381614715014000
+      },
+      "trial_samples_excluded": 5,
+      "raw_batch": "batches/formal-100/arbitrum",
+      "complete": true
+    },
+    "avalanche": {
+      "route": "ethereum-avalanche",
+      "requested": 100,
+      "verified": 92,
+      "timing_samples": 92,
+      "excluded": 8,
+      "first_pass_success_rate": 0.92,
+      "timing_schema": 5,
+      "committee_size": 16,
+      "threshold": 11,
+      "epoch": 1,
+      "workers_configured": 100,
+      "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+      "t2_ms": {
+        "samples": 92,
+        "p50": 4895.3087749999995,
+        "p75": 5893.328866,
+        "p90": 6796.175038,
+        "p95": 7318.877076,
+        "p99": 9054.079140000002
+      },
+      "tF_to_tA_ms": {
+        "samples": 92,
+        "p50": 33463.754802,
+        "p75": 42617.805645,
+        "p90": 47253.021756,
+        "p95": 50696.038682,
+        "p99": 52294.188438
+      },
+      "calibration_halfwidth_ms": {
+        "samples": 92,
+        "p50": 13.107555999999931,
+        "p75": 13.107555999999931,
+        "p90": 13.107556000000386,
+        "p95": 13.107556000000386,
+        "p99": 13.107556000000386
+      },
+      "t_a_observation_methods": {
+        "destination_logs": 92
+      },
+      "peak_certification_calls": 13,
+      "peak_submission_calls": 9,
+      "target_fee": {
+        "unit": "wei",
+        "total": 128781342291603077
+      },
+      "trial_samples_excluded": 5,
+      "raw_batch": "batches/formal-100/avalanche",
+      "complete": true
+    },
+    "solana": {
+      "route": "ethereum-solana",
+      "requested": 100,
+      "verified": 100,
+      "timing_samples": 100,
+      "excluded": 0,
+      "first_pass_success_rate": 1.0,
+      "timing_schema": 5,
+      "committee_size": 16,
+      "threshold": 11,
+      "epoch": 1,
+      "workers_configured": 100,
+      "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3601.97634,
+        "p75": 4356.788213,
+        "p90": 5078.556166,
+        "p95": 5867.95614,
+        "p99": 7856.307545
+      },
+      "tF_to_tA_ms": {
+        "samples": 100,
+        "p50": 34133.337039,
+        "p75": 43039.207746,
+        "p90": 50170.14589,
+        "p95": 51745.737386,
+        "p99": 53736.955053
+      },
+      "calibration_halfwidth_ms": {
+        "samples": 100,
+        "p50": 12.528655000000072,
+        "p75": 12.528655000000072,
+        "p90": 12.528655000000072,
+        "p95": 12.528655000000072,
+        "p99": 12.528655000000072
+      },
+      "t_a_observation_methods": {
+        "destination_logs": 79,
+        "destination_signature": 21
+      },
+      "peak_certification_calls": 12,
+      "peak_submission_calls": 11,
+      "target_fee": {
+        "unit": "lamports",
+        "total": 6000000
+      },
+      "trial_samples_excluded": 5,
+      "raw_batch": "batches/formal-100/solana",
+      "complete": true
+    }
+  },
+  "actual_network_fees": {
+    "bsc": {
+      "unit": "wei",
+      "first_epoch": 56274050000000,
+      "trial": 46575550000000,
+      "formal": 931552400000000,
+      "total": 1034402000000000
+    },
+    "base": {
+      "unit": "wei",
+      "first_epoch": 6753030000000,
+      "trial": 5849311958431,
+      "formal": 114266052637644,
+      "total": 126868394596075
+    },
+    "arbitrum": {
+      "unit": "wei",
+      "first_epoch": 22685970940000,
+      "trial": 19044263524000,
+      "formal": 381614715014000,
+      "total": 423344949478000
+    },
+    "avalanche": {
+      "unit": "wei",
+      "first_epoch": 8440927668818550,
+      "trial": 6986422639728450,
+      "formal": 128781342291603077,
+      "total": 148913065548525441,
+      "recovery_excluded_from_formal": 4704372948375364
+    },
+    "solana": {
+      "unit": "lamports",
+      "first_epoch": 60000,
+      "trial": 300000,
+      "formal": 6000000,
+      "total": 6360000
+    },
+    "ethereum_source_confirmations": {
+      "unit": "wei",
+      "total": 41336915788810
+    }
+  },
+  "solana_formal_signatures_finalized": 100,
+  "layout_version": 1,
+  "directions": [
+    "ethereum-bsc/summary.json",
+    "ethereum-base/summary.json",
+    "ethereum-arbitrum/summary.json",
+    "ethereum-avalanche/summary.json",
+    "ethereum-solana/summary.json"
+  ],
+  "evidence_paths": "relative to each ethereum-destination directory"
+}

@@ -1,0 +1,9 @@
+balance/budget 410192899880588 747476518319576
+Traceback (most recent call last):
+  File "/home/ccclr0302/neat-fourchain/upgrades/network-glitch-20261129/us100-r2/full_run.py", line 55, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/ccclr0302/neat-fourchain/upgrades/network-glitch-20261129/us100-r2/full_run.py", line 39, in main
+    assert balance>=budget
+           ^^^^^^^^^^^^^^^
+AssertionError

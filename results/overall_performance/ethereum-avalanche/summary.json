@@ -1,0 +1,116 @@
+{
+  "route": "ethereum-avalanche",
+  "requested": 100,
+  "verified": 92,
+  "timing_samples": 92,
+  "excluded": 8,
+  "first_pass_success_rate": 0.92,
+  "timing_schema": 5,
+  "committee_size": 16,
+  "threshold": 11,
+  "epoch": 1,
+  "workers_configured": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 92,
+    "p50": 4895.3087749999995,
+    "p75": 5893.328866,
+    "p90": 6796.175038,
+    "p95": 7318.877076,
+    "p99": 9054.079140000002
+  },
+  "tF_to_tA_ms": {
+    "samples": 92,
+    "p50": 33463.754802,
+    "p75": 42617.805645,
+    "p90": 47253.021756,
+    "p95": 50696.038682,
+    "p99": 52294.188438
+  },
+  "calibration_halfwidth_ms": {
+    "samples": 92,
+    "p50": 13.107555999999931,
+    "p75": 13.107555999999931,
+    "p90": 13.107556000000386,
+    "p95": 13.107556000000386,
+    "p99": 13.107556000000386
+  },
+  "t_a_observation_methods": {
+    "destination_logs": 92
+  },
+  "peak_certification_calls": 13,
+  "peak_submission_calls": 9,
+  "target_fee": {
+    "unit": "wei",
+    "total": 128781342291603077
+  },
+  "trial_samples_excluded": 5,
+  "raw_batch": "batches/formal-100/avalanche",
+  "complete": false,
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "ethereum",
+  "destination": "avalanche",
+  "analysis_complete": true,
+  "results_closed_by_operator": true,
+  "status": "closed_with_exclusions",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "avalanche": {
+      "verified": 92,
+      "attempts": 100,
+      "excluded": 8,
+      "t2_ms": {
+        "samples": 92,
+        "p50": 4895.3087749999995,
+        "p75": 5893.328866,
+        "p90": 6796.175038,
+        "p95": 7318.877076,
+        "p99": 9054.079140000002
+      }
+    }
+  },
+  "batch_success_counts": [
+    92
+  ],
+  "cohorts": [
+    {
+      "batch": "formal-100",
+      "role": "primary",
+      "verified": 92,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 92,
+        "delivery_unverified": 8
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/formal-100/avalanche/samples.jsonl",
+      "samples_sha256": "588cf977ca1a064dfc3128b1cee1800f5e88a443de982e250c3798b926371388",
+      "summary": "batches/formal-100/summary.json",
+      "clock_files": {
+        "before": "batches/formal-100/avalanche/clock-before.json",
+        "after": "batches/formal-100/avalanche/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 92,
+    "delivery_unverified": 8
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "e0ec17ec049466a859ca6a6b0a1caa94a4f43aa819b39ee088ba9a8dd526e718",
+  "evidence_paths_relative_to": "ethereum-avalanche",
+  "note": "原始 100 次尝试，92 条有效；8 条手续费读取 HTTP 429 按用户要求排除，3 笔恢复交易亦不计入正式统计。",
+  "exclusion_records": "excluded/excluded-samples.jsonl",
+  "recovery_transactions_excluded": 3,
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

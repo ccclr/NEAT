@@ -1,0 +1,75 @@
+{
+  "based_on": "existing arbitrum-solana timing-v5 runtime",
+  "copies": [
+    {
+      "name": "rpc.py",
+      "source": "/home/ccclr0302/lyquor/benchmarks/neat/rpc.py",
+      "source_sha256": "0272b433ec95c074a7d80efe042fcb8dd1fc959ebb75c09d4e64b4fd29e0e69e"
+    },
+    {
+      "name": "evidence.py",
+      "source": "/home/ccclr0302/lyquor/benchmarks/neat/evidence.py",
+      "source_sha256": "51ff1c12eae02efef3767a87816dd9efc36241365845d6d1eccb5f9d6e075bc8"
+    },
+    {
+      "name": "protocol.py",
+      "source": "/home/ccclr0302/lyquor/benchmarks/neat/protocol.py",
+      "source_sha256": "143f76877b7938cf20903eb850163104c9216cdc1bf9716510e89df36099a524"
+    },
+    {
+      "name": "benchmark.py",
+      "source": "/home/ccclr0302/lyquor/benchmarks/neat/benchmark.py",
+      "source_sha256": "52944429cc3bc02e05fc6c8fd65e0b1472cbdb1e38a69bf555ca0530258bc1c7"
+    },
+    {
+      "name": "timing.py",
+      "source": "/home/ccclr0302/lyquor/benchmarks/neat/timing.py",
+      "source_sha256": "f7c66356a94ec66ad42af988479fae07449ba0c2d8fb36c7819792332315502a"
+    },
+    {
+      "name": "solana_wire.py",
+      "source": "/home/ccclr0302/lyquor/benchmarks/neat/solana_wire.py",
+      "source_sha256": "f7f86b3fdf8d55b5180282a98250b9bcaee6267477832fafb6c2d3a8af077a3a"
+    },
+    {
+      "name": "transfers.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/arbitrum-solana/measurement-runtime/transfers.py",
+      "source_sha256": "b0f461c6cddc493ed0b9e43a82fdbd1a3d84ed5afea83e75e8876d912cad1d6d"
+    },
+    {
+      "name": "runner_supplement.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/arbitrum-solana/measurement-runtime/runner_supplement.py",
+      "source_sha256": "0595cc4ba505f9b39dae3c8b28f42074fdadc402134ca5899d09e74d21919b9f"
+    },
+    {
+      "name": "observe_solana_dual.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/arbitrum-solana/measurement-runtime/observe_solana_dual.py",
+      "source_sha256": "5ff016bc5c1d24832317c9b5186408a1917bc4316a8b9c88dea52a99b8a1b581"
+    },
+    {
+      "name": "deployment_rpc.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/prepare.py",
+      "source_sha256": "7ccefc510e5e3b3c441424fd2228d9f6fa4fa08266003099073f9520ac96f92b"
+    }
+  ],
+  "adaptations": [
+    "same-chain checked read fallbacks",
+    "shared Ethereum source cache",
+    "Solana subscription user agent"
+  ],
+  "files": {
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/solana_wire.py": "f7f86b3fdf8d55b5180282a98250b9bcaee6267477832fafb6c2d3a8af077a3a",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/rpc.py": "5666de4e9c54f8da1890f07b99e606c5d0764f948d41d3e503b05b0fcec83ac2",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/deployment_rpc.py": "7ccefc510e5e3b3c441424fd2228d9f6fa4fa08266003099073f9520ac96f92b",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/benchmark.py": "52944429cc3bc02e05fc6c8fd65e0b1472cbdb1e38a69bf555ca0530258bc1c7",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/observe_solana_dual.py": "6d198834954503c3c0cb5f6a2ceb03b65587176b22c57ffb4ec5adfa70f94663",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/protocol.py": "143f76877b7938cf20903eb850163104c9216cdc1bf9716510e89df36099a524",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/transfers.py": "b0f461c6cddc493ed0b9e43a82fdbd1a3d84ed5afea83e75e8876d912cad1d6d",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/evidence.py": "51ff1c12eae02efef3767a87816dd9efc36241365845d6d1eccb5f9d6e075bc8",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/timing.py": "f7c66356a94ec66ad42af988479fae07449ba0c2d8fb36c7819792332315502a",
+    "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/runner_supplement.py": "0595cc4ba505f9b39dae3c8b28f42074fdadc402134ca5899d09e74d21919b9f"
+  },
+  "manifest_sha256": "3baeceddabde322e93fafc778208eb9ac43e2486e5cc6db54ee5b8f227d4d1b4",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "source_observation": "finalized_live for formal batches; finalized_snapshot for excluded trial only"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "bsc",
+  "destination": "base",
+  "complete": true,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "base": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1387.102593,
+        "p95": 1577.274328
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "bsc-base",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/bsc-base/base/samples.jsonl",
+      "samples_sha256": "a34c3020a11d14513ac133018dc032c0f9cfdc58ee494c35a67e64ec6463078c",
+      "summary": "batches/bsc-base/summary.json",
+      "clock_files": {
+        "before": "batches/bsc-base/base/clock-before.json",
+        "after": "batches/bsc-base/base/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "72f0a19bfdd949e4786afea1e40afe73db12ff247ba315bfc7b898e860a7a39f",
+  "evidence_paths_relative_to": "bsc-base",
+  "note": "原始单批 100 条。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

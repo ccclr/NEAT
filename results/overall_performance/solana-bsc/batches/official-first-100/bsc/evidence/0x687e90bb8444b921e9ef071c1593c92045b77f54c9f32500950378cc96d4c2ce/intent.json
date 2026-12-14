@@ -1,0 +1,85 @@
+{
+  "status": "selected",
+  "source_chain": "solana",
+  "destination_chain": "bsc",
+  "source_transfer": {
+    "reference": "3JhNXC5siBn2m4fxoduKUbeEVc9oWJaNXcHsapPAouhs8v8qs7aztkUyfPNqhMyijVPWcASPmQ16y3jo84ivQuTF",
+    "index": 3,
+    "position": 470429119,
+    "block_hash": "4MPxxeuMY8pyxbVmBjbPQ1J27sL9qqqQ7xeEwJyjw7s6",
+    "sender": "SADWY55TzkbdnMAtQdcZWFtmCsjLrrLdZ5Sd7mkoPDd",
+    "recipient": "5VY91ws6B2hMmBFRsXkoAAdsPHBJwRfBht4DXox3xkwn",
+    "amount": 200000,
+    "finality": {
+      "observed": {
+        "monotonic_ns": 650385534518,
+        "unix_ns": 1794896020759246333
+      },
+      "query_started": {
+        "monotonic_ns": 650309690095,
+        "unix_ns": 1794896020683402349
+      },
+      "previous_observation": {
+        "monotonic_ns": 649309591151,
+        "unix_ns": 1794896019683303065
+      },
+      "finalized_head": {
+        "slot": 470429123
+      },
+      "semantics": "first_rpc_observation_of_finalized_slot",
+      "poll_seconds": 1
+    }
+  },
+  "source_message_id": "0x687e90bb8444b921e9ef071c1593c92045b77f54c9f32500950378cc96d4c2ce",
+  "payload_hash": "0x2d14fcf678ac02321e9410b1608e6207ac994fa6d4752c50b508c05973aefa1d",
+  "timing_schema": 5,
+  "t_F": {
+    "observed": {
+      "monotonic_ns": 650385534518,
+      "unix_ns": 1794896020759246333
+    },
+    "query_started": {
+      "monotonic_ns": 650309690095,
+      "unix_ns": 1794896020683402349
+    },
+    "previous_observation": {
+      "monotonic_ns": 649309591151,
+      "unix_ns": 1794896019683303065
+    },
+    "finalized_head": {
+      "slot": 470429123
+    },
+    "semantics": "first_rpc_observation_of_finalized_slot",
+    "poll_seconds": 1
+  },
+  "t_fin_ns": 650385534518,
+  "attest_attempts": [
+    {
+      "started_ns": 653400497652,
+      "backoff_started_ns": 653400488732,
+      "configured_backoff_s": 0,
+      "proposer_entered_unix_ms": 1794896024296,
+      "proposer_node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "status": "returned",
+      "ended_ns": 656762723392
+    }
+  ],
+  "t_attest_ns": 653400497652,
+  "t_P": {
+    "unix_ms": 1794896024296,
+    "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+    "clock": "proposer_system_time_ms",
+    "semantics": "first_certification_function_entry",
+    "controller_causal_lower_ns": 653400497652,
+    "controller_causal_upper_ns": 656762718503
+  },
+  "certification": {
+    "certified_ms": 1794896026687,
+    "clock": "node_system_time_ms",
+    "entered_ms": 1794896024296,
+    "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+    "observed_ms": 1794896024296,
+    "timing_schema": 5
+  },
+  "certificate_received_ns": 656762731083
+}

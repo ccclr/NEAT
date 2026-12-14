@@ -1,0 +1,125 @@
+{
+  "source": "bsc",
+  "destination": "avalanche",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "node1_vcpu": 8,
+  "node7_vcpu": 8,
+  "other_node_vcpu": 4,
+  "workers": 100,
+  "submission_concurrency": 100,
+  "previous_comparison": {
+    "batch": "bsc-avalanche-w1-k100-official-bsc",
+    "verified": 100,
+    "run_complete": true,
+    "source_collection_error": null,
+    "t2_ms": {
+      "samples": 100,
+      "p50": 105247.9791585,
+      "p95": 115948.8524325
+    },
+    "maximum_calibration_half_width_ms": 323.63840250000067,
+    "certification_ms": {
+      "samples": 100,
+      "p50": 84507,
+      "p95": 88661
+    },
+    "submit_rpc_ms": {
+      "samples": 100,
+      "p50": 18983.462229,
+      "p95": 30997.680406
+    },
+    "distinct_finality_observations": 2,
+    "finality_observation_span_seconds": 5.506438271,
+    "largest_single_finality_observation_count": 68,
+    "peak_controller_attestation_calls": 100,
+    "fee_wei": 139861788297768695,
+    "fee_receipts": 100,
+    "monitor_samples": 19,
+    "monitor_peak_cpu_cores": 3.9360001739712027
+  },
+  "cohorts": [
+    {
+      "batch": "bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z",
+      "verified": 89,
+      "run_complete": false,
+      "source_collection_error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "t2_ms": {
+        "samples": 89,
+        "p50": 3928.4881614999995,
+        "p95": 7556.049912500001
+      },
+      "maximum_calibration_half_width_ms": 235.07921350000015,
+      "certification_ms": {
+        "samples": 89,
+        "p50": 1193,
+        "p95": 1326
+      },
+      "submit_rpc_ms": {
+        "samples": 89,
+        "p50": 849.67122,
+        "p95": 1262.866693
+      },
+      "distinct_finality_observations": 3,
+      "finality_observation_span_seconds": 10.507998162,
+      "largest_single_finality_observation_count": 39,
+      "peak_controller_attestation_calls": 16,
+      "fee_wei": 124438151840261463,
+      "fee_receipts": 89,
+      "monitor_samples": 37,
+      "monitor_peak_cpu_cores": 6.658203454247926
+    },
+    {
+      "batch": "bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z-supplement-11",
+      "verified": 11,
+      "run_complete": true,
+      "source_collection_error": null,
+      "t2_ms": {
+        "samples": 11,
+        "p50": 4219.7134675,
+        "p95": 4350.691617500001
+      },
+      "maximum_calibration_half_width_ms": 235.1198975000002,
+      "certification_ms": {
+        "samples": 11,
+        "p50": 1481,
+        "p95": 1531
+      },
+      "submit_rpc_ms": {
+        "samples": 11,
+        "p50": 973.64046,
+        "p95": 988.495938
+      },
+      "distinct_finality_observations": 1,
+      "finality_observation_span_seconds": 0.0,
+      "largest_single_finality_observation_count": 11,
+      "peak_controller_attestation_calls": 11,
+      "fee_wei": 15368347807366950,
+      "fee_receipts": 11,
+      "monitor_samples": 0,
+      "monitor_peak_cpu_cores": null
+    }
+  ],
+  "aggregate": {
+    "verified": 100,
+    "cohort_counts": [
+      89,
+      11
+    ],
+    "initial_100_all_successful": false,
+    "t2_ms": {
+      "samples": 100,
+      "p50": 3928.4881614999995,
+      "p95": 7532.796860500001
+    },
+    "fee_avax": 0.13980649964762842
+  },
+  "earlier_aborted_attempt": {
+    "batch": "bsc-avalanche-w1-k100-node1-8vcpu-20261116T051253Z",
+    "verified": 0,
+    "certification_failed": 56,
+    "wasm_oom": 54,
+    "cancelled_before_submission": 3
+  },
+  "caveat": "The prior complete run and the new cohorts used the same configured limits but different live arrivals. Two nodes were resized. Node1 used a fresh BSC database after an initial WASM failure. Supplemental source sampling used the official BSC relay."
+}

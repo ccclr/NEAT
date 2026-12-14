@@ -1,0 +1,17 @@
+{
+  "source": "base",
+  "node": "node1",
+  "unit": "lyquor-neat-base-mainnet.service",
+  "previous_binary": "/opt/neat-eth-outbox/lyquor-latency-cfd0fb1ce4b4767c",
+  "binary": "/opt/neat-eth-outbox/lyquor-latency-cfd0fb1ce4b4767c",
+  "binary_sha256": "cfd0fb1ce4b4767cd29d04e0c8451ec31bd12701a1596ec7c741215e242886b1",
+  "original_config": "/var/lib/lyquor-perf/neat-base-eth-node1-blockhistory-20261123/node.json",
+  "original_config_sha256": "dc46242ee096b303b36c6debb6de448cfa6999750b019a1074b747db6089258c",
+  "config": "/var/lib/lyquor-perf/neat-base-eth-node1-drpc-blockhistory-100-20261124/node.json",
+  "original_database_preserved": true,
+  "fresh": true,
+  "pin": "Lyquid-pvt2iyj2tarylaaxyju3l3a5bftwdnz7st2qa@5",
+  "override": "/etc/systemd/system/lyquor-neat-base-mainnet.service.d/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz-blockhistory-active.conf",
+  "previous_override": "[Service]\nEnvironment=NEAT_ETH_OUTBOX_DIR=/var/lib/neat-eth-outbox\nEnvironment=NEAT_NATIVE_ORACLE_LYQUID=Lyquid-pvt2iyj2tarylaaxyju3l3a5bftwdnz7st2qa@5\nWorkingDirectory=/var/lib/lyquor-perf/neat-base-eth-node1-blockhistory-20261123\nExecStart=\nExecStart=/opt/neat-eth-outbox/lyquor-latency-cfd0fb1ce4b4767c --config /var/lib/lyquor-perf/neat-base-eth-node1-blockhistory-20261123/node.json\n",
+  "transactions_sent": 0
+}

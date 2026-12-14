@@ -1,0 +1,33 @@
+{
+  "ready": true,
+  "chain_id": 1,
+  "head": "0x194010e",
+  "subscribers": 0,
+  "broadcast_retry": false,
+  "identical_raw_replay": true,
+  "broadcast_limit": 100,
+  "priority_fee_floor_wei": 10000000,
+  "priority_fee_mode": "block_history",
+  "priority_fee_quote": {
+    "event": "priority_fee_quote",
+    "algorithm": "chainlink_block_history",
+    "head_number": 26476814,
+    "head_hash": "0x434e72d97a336b942ee0f1ddb2fb7c129d3e8963bcf16ac9ba073ab558eddc80",
+    "window_first": 26476810,
+    "window_last": 26476813,
+    "sampled_hashes_newest_first": [
+      "0x221f176729081c05f0a321c6d18043dcdacedc54e0b3a3a69162e1d7d7ee8ace",
+      "0x7b4c6341baa464b6db0bc65867948c19b2e2bf113b833e44c23cc7c9ca06a37d",
+      "0x5638154b585627e5bf7f8e0e45131e4e78060706b3b601b291bb10570c8c3cb4",
+      "0xf524acf1f1b6adf40abd7cfeec1b68407da87baa8980c0de153f14746bcb1404"
+    ],
+    "block_delay": 1,
+    "history_size": 4,
+    "percentile": 50,
+    "usable_transactions": 1418,
+    "market_p50_wei": 12651957,
+    "floor_wei": 10000000,
+    "priority_fee_wei": 12651957,
+    "quoted_at_unix": 1795424607.2118165
+  }
+}

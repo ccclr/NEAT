@@ -1,0 +1,76 @@
+{
+  "lanes": [
+    {
+      "network": "mainnet",
+      "rpc_transport": null,
+      "schema_version": 3,
+      "observation_mode": "websocket_subscription_deferred_validation",
+      "metric": "serial_t2_subscription_observed",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "base",
+        "family": "evm",
+        "rpc": "http://10.128.0.3:15590/base",
+        "ws": "wss://base-rpc.publicnode.com",
+        "identity": "8453",
+        "contract": "",
+        "authority": "",
+        "confirmations": null,
+        "confirmation_policy": "finalized",
+        "gas_price_floor_wei": 0,
+        "gas_estimation_block": "automatic"
+      },
+      "destination": {
+        "name": "solana",
+        "family": "svm",
+        "identity": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+        "rpc": "https://solana-rpc.publicnode.com",
+        "ws": "wss://api.mainnet-beta.solana.com",
+        "program": "HxnHoaqHEM1SSnx7sjKMb92c9MxTEeeoDYYE3xbB8h3E",
+        "account": "6mRgSWUHXZrsgRw3q7knJbeMpydFvbLgQHgjtSGZmwSG",
+        "seq_id": "0x1195d06027b7347063f1598fd4a50e91160a3822637ce3d7ea02b314a3b833af",
+        "acceptance_policy": "confirmed"
+      },
+      "sequence_backend": {
+        "rpc": "https://mainnet.base.org",
+        "websocket": "wss://base-rpc.publicnode.com",
+        "chain_id": 8453,
+        "role": "source_evm",
+        "block_time_seconds": null
+      },
+      "endpoint": "ws://10.128.0.5:15187/ws",
+      "lyquid_contract": "0x1b5db6a6d1c370afb481676b7b4a5c04be47ea09",
+      "lyquid_target": "0x7d67a4613A9823858017c269b5EC1D096761b73F",
+      "node_endpoints": [
+        "ws://10.128.0.5:15187/ws",
+        "ws://10.128.0.6:15187/ws",
+        "ws://10.128.0.7:15187/ws",
+        "ws://10.138.0.2:15187/ws",
+        "ws://10.138.0.3:15187/ws",
+        "ws://10.138.0.5:15187/ws",
+        "ws://10.154.0.2:15187/ws",
+        "ws://10.154.0.3:15187/ws",
+        "ws://10.156.0.2:15187/ws",
+        "ws://10.156.0.3:15187/ws",
+        "ws://10.156.0.4:15187/ws",
+        "ws://10.170.0.2:15187/ws",
+        "ws://10.170.0.3:15187/ws",
+        "ws://10.170.0.4:15187/ws",
+        "ws://10.148.0.2:15187/ws",
+        "ws://10.148.0.3:15187/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 180,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "evm_broadcast_concurrency": 100,
+      "timing_schema": 5
+    }
+  ],
+  "timing": "finalized_live",
+  "source_timeout": 900.0
+}

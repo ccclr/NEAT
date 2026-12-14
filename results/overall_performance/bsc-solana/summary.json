@@ -1,0 +1,52 @@
+{
+  "complete_successful_samples": 100,
+  "uninterrupted_batch": false,
+  "worker_limit": 100,
+  "batches": [
+    "part-01",
+    "part-02",
+    "part-03"
+  ],
+  "statuses": {
+    "verified": 100
+  },
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 100,
+    "p50": 2306.9845765,
+    "p95": 2751.8498765
+  },
+  "certification_roundtrip_ms": {
+    "samples": 100,
+    "p50": 1367.897188,
+    "p95": 1641.120646
+  },
+  "inside_certification_ms": {
+    "samples": 100,
+    "p50": 1170,
+    "p95": 1297
+  },
+  "limitations": [
+    "Two prebroadcast BlockhashNotFound failures interrupted measurement; successful samples combined across three batches.",
+    "Worker limit 100; supplement batches contain only 80 and 16 offered messages.",
+    "Restart corruption not fixed; recovery used fresh database replay.",
+    "Latency reduction cannot be attributed to source-router pool change: measured nodes bypass that router."
+  ],
+  "logs": "logs",
+  "actual_source_rpc": "http://10.128.0.3:15490",
+  "source_router_pool_change_on_measured_path": false,
+  "samples": "samples.jsonl",
+  "evidence": "evidence",
+  "provenance": "provenance/parts.json",
+  "selection": "successful samples only; interrupted runs merged",
+  "excluded_original_status_counts": {
+    "delivery_unverified": 2,
+    "cancelled_before_submission": 33
+  },
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

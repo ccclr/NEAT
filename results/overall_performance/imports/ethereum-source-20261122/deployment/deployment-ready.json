@@ -1,0 +1,30 @@
+{
+  "ready": true,
+  "source": "ethereum",
+  "source_chain_id": 1,
+  "verified_at": "2026-11-22T08:17:36.210453+00:00",
+  "epoch": 1,
+  "committee_size": 16,
+  "threshold": 11,
+  "verified_nodes": 16,
+  "companion": "0x45cc82ca1d2fae6021b29bba4046586cb3983df2",
+  "sequence_id": "0x89d7055a4c987b959a02e18cfaaa6e7d76e82eadb0f101322fc8e3592cfb8825",
+  "config_hashes": {
+    "bsc": "0x3f691ffec61b9b9028f24349a68d41d31c811c19bb02329f4a2ac3c64b565a06",
+    "base": "0x7316915689df95d085be39dfd37fc74e38c8c65e5dd7e3b562f2b3732fbd5a89",
+    "arbitrum": "0x508c842ac25541aa88ff2a00a3cf423afc6dfcb516b7dcbf64d8577b37dd6100",
+    "avalanche": "0xbf018de2472e352e3863c906441cf6021029648e48fb6cbeb37b8ea27f3acb4e",
+    "solana": "0xaf2806260bbee500e2ec615d0aa836ceeba1271c2400633a21cafb2677e7de84"
+  },
+  "lanes": {
+    "bsc": "/home/ccclr0302/neat-fourchain/lanes/ethereum-bsc/run.json",
+    "base": "/home/ccclr0302/neat-fourchain/lanes/ethereum-base/run.json",
+    "arbitrum": "/home/ccclr0302/neat-fourchain/lanes/ethereum-arbitrum/run.json",
+    "avalanche": "/home/ccclr0302/neat-fourchain/lanes/ethereum-avalanche/run.json",
+    "solana": "/home/ccclr0302/neat-fourchain/lanes/ethereum-solana/run.json"
+  },
+  "all_source_confirmations_finalized": true,
+  "old_files_unchanged": true,
+  "business_messages_sent": 0,
+  "ready_for_measurement": false
+}

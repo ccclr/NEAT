@@ -1,0 +1,113 @@
+{
+  "route": "ethereum-solana",
+  "requested": 100,
+  "verified": 100,
+  "timing_samples": 100,
+  "excluded": 0,
+  "first_pass_success_rate": 1.0,
+  "timing_schema": 5,
+  "committee_size": 16,
+  "threshold": 11,
+  "epoch": 1,
+  "workers_configured": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 100,
+    "p50": 3601.97634,
+    "p75": 4356.788213,
+    "p90": 5078.556166,
+    "p95": 5867.95614,
+    "p99": 7856.307545
+  },
+  "tF_to_tA_ms": {
+    "samples": 100,
+    "p50": 34133.337039,
+    "p75": 43039.207746,
+    "p90": 50170.14589,
+    "p95": 51745.737386,
+    "p99": 53736.955053
+  },
+  "calibration_halfwidth_ms": {
+    "samples": 100,
+    "p50": 12.528655000000072,
+    "p75": 12.528655000000072,
+    "p90": 12.528655000000072,
+    "p95": 12.528655000000072,
+    "p99": 12.528655000000072
+  },
+  "t_a_observation_methods": {
+    "destination_logs": 79,
+    "destination_signature": 21
+  },
+  "peak_certification_calls": 12,
+  "peak_submission_calls": 11,
+  "target_fee": {
+    "unit": "lamports",
+    "total": 6000000
+  },
+  "trial_samples_excluded": 5,
+  "raw_batch": "batches/formal-100/solana",
+  "complete": true,
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "ethereum",
+  "destination": "solana",
+  "analysis_complete": true,
+  "results_closed_by_operator": false,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "solana": {
+      "verified": 100,
+      "attempts": 100,
+      "excluded": 0,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3601.97634,
+        "p75": 4356.788213,
+        "p90": 5078.556166,
+        "p95": 5867.95614,
+        "p99": 7856.307545
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "formal-100",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/formal-100/solana/samples.jsonl",
+      "samples_sha256": "edd2e81efb232fe6a26ae093f2769c080a1d4ec45ac3968dd78c3a7a356d5fb9",
+      "summary": "batches/formal-100/summary.json",
+      "clock_files": {
+        "before": "batches/formal-100/solana/clock-before.json",
+        "after": "batches/formal-100/solana/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "969b6e1ea60856991ed9d1c8fa1e35432102bac263dc37e72ccc5d1cae6080fd",
+  "evidence_paths_relative_to": "ethereum-solana",
+  "note": "Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

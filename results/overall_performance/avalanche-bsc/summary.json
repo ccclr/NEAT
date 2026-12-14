@@ -1,0 +1,60 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "avalanche",
+  "destination": "bsc",
+  "complete": true,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "bsc": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 2065.628603,
+        "p95": 2312.14288
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "avalanche-bsc-w1-k100-20261116T053921Z",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/avalanche-bsc-w1-k100-20261116T053921Z/bsc/samples.jsonl",
+      "samples_sha256": "d5e84e1c0672c242079f8e4f0cc328add83177a6cee1accc0aceed18dc9c81c9",
+      "summary": "batches/avalanche-bsc-w1-k100-20261116T053921Z/summary.json",
+      "clock_files": {
+        "before": "batches/avalanche-bsc-w1-k100-20261116T053921Z/bsc/clock-before.json",
+        "after": "batches/avalanche-bsc-w1-k100-20261116T053921Z/bsc/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "166d0b1a68f01d60dfba3f5f8d665d993001c26cc30205832e1d8ae3368969ff",
+  "evidence_paths_relative_to": "avalanche-bsc",
+  "note": "单批 100 条全部验证。认证请求实际峰值 4。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

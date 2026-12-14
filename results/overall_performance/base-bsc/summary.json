@@ -1,0 +1,60 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "base",
+  "destination": "bsc",
+  "complete": true,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "bsc": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1755.818389,
+        "p95": 2004.287399
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "base-bsc-w1-k100-20261116T063757Z",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/base-bsc-w1-k100-20261116T063757Z/bsc/samples.jsonl",
+      "samples_sha256": "ff1eadd536de97b7f71bb50db696053ba9f37750113d582ef00cc678408f8802",
+      "summary": "batches/base-bsc-w1-k100-20261116T063757Z/summary.json",
+      "clock_files": {
+        "before": "batches/base-bsc-w1-k100-20261116T063757Z/bsc/clock-before.json",
+        "after": "batches/base-bsc-w1-k100-20261116T063757Z/bsc/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "86df0319c8b13f544376d37b00599c7a53201c93f82201516428fb0334be5c97",
+  "evidence_paths_relative_to": "base-bsc",
+  "note": "单批 100 条全部验证。认证请求实际峰值 9。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

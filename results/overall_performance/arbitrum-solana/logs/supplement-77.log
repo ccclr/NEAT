@@ -1,0 +1,102 @@
+node journals 16 / 16
+{
+  "route": "arbitrum-solana",
+  "timing_schema": 5,
+  "committee_size": 16,
+  "threshold": 11,
+  "expected_samples": 100,
+  "timing_samples": 100,
+  "verified_finalized": 100,
+  "complete_timing": true,
+  "verified_success": true,
+  "workers_configured_per_batch": 100,
+  "peak_concurrent_certification_calls": 4,
+  "peak_concurrent_successful_submission_calls": 3,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 100,
+    "p50": 1670.2934639999999,
+    "p95": 2013.80555
+  },
+  "stage_ms": {
+    "certify_rpc_ms": {
+      "samples": 100,
+      "p50": 896.345082,
+      "p95": 1040.390844
+    },
+    "proposer_certification_ms": {
+      "samples": 100,
+      "p50": 874,
+      "p95": 997
+    },
+    "certificate_to_submit_rpc_ms": {
+      "samples": 100,
+      "p50": 2.733621,
+      "p95": 3.285612
+    },
+    "submit_rpc_ms": {
+      "samples": 100,
+      "p50": 288.998628,
+      "p95": 352.88976
+    },
+    "submit_start_to_confirmed_observation_ms": {
+      "samples": 100,
+      "p50": 774.245024,
+      "p95": 1046.098176
+    },
+    "source_finality_observation_to_target_observation_ms": {
+      "samples": 100,
+      "p50": 41153.117056,
+      "p95": 114530.205586
+    }
+  },
+  "t_a_observation_methods": {
+    "destination_signature": 44,
+    "destination_logs": 56
+  },
+  "websocket_only_t2_ms": {
+    "samples": 100,
+    "p50": 1670.2934639999999,
+    "p95": 2013.80555
+  },
+  "logs_subscribe_only_t2_ms": {
+    "samples": 56,
+    "p50": 1632.569281,
+    "p95": 1905.61071
+  },
+  "submission_fees_lamports": {
+    "samples": 100,
+    "total": 6000000
+  },
+  "batch_status": {
+    "verified": 100
+  },
+  "batches": [
+    {
+      "batch": "main-100",
+      "runner_summary": "batches/main-100/summary.json",
+      "workers": 100,
+      "requested": 100,
+      "attempts": 23,
+      "sampling_error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "batch": "supplement-77",
+      "runner_summary": "batches/supplement-77/summary.json",
+      "workers": 100,
+      "requested": 77,
+      "attempts": 77,
+      "sampling_error": null
+    }
+  ],
+  "warmup": {
+    "submission": "5f7WyEHGwVSn2vqixtXmEaMF3oDXAXuLKRamAMJ93jgSwDAabHPz7Bt8sHSyCAAFqEhjNfSxSArT2ko8v5rbGCbr",
+    "t2_ms": 2187.7478435000003,
+    "included_in_formal_statistics": false
+  },
+  "node_journals_collected_by_batch": {
+    "main-100": 16,
+    "supplement-77": 16
+  },
+  "dataset": "samples.jsonl"
+}

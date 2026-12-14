@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-22T08:45:33.398437+00:00",
+  "requested_by_user": true,
+  "original_attempts_preserved": 500,
+  "excluded": 8,
+  "chain": "avalanche",
+  "reason": "HTTP 429 during pre-broadcast fee reads",
+  "latency_statistics_scope": "successful fully verified messages only",
+  "limitation": "Success-conditioned latency statistics exclude eight provider errors; Avalanche first-pass success is 92/100."
+}

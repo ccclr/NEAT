@@ -1,0 +1,34 @@
+{
+  "selection": "finalized_live",
+  "messages": 100,
+  "workers": 100,
+  "priority_fee_floor_wei": 10000000,
+  "priority_fee_mode": "block_history",
+  "priority_fee_quote_before": {
+    "event": "priority_fee_quote",
+    "algorithm": "chainlink_block_history",
+    "head_number": 26477092,
+    "head_hash": "0x198e9e67868bfb5f937b5659229149cb99c3bebf99bc716b71a1825a0c8fc3d1",
+    "window_first": 26477088,
+    "window_last": 26477091,
+    "sampled_hashes_newest_first": [
+      "0x647b26e22f05ee9d3c5e33ffb6e27aa53d7e8027b96e496c955378302fd2a2b8",
+      "0xa9517bc1b6b69db557c5949f8e77ca94717dc8bbc9abcb8e13f565aad0ad6785",
+      "0xa1e4e4724cbea64d6bd5d77175d717c48cf081e39abc3220ccb426a0e8e4cf36",
+      "0x56ba704c37dc88019b58ddb341f6c8c28f17e91a59955cb56848838afb716a0f"
+    ],
+    "block_delay": 1,
+    "history_size": 4,
+    "percentile": 50,
+    "usable_transactions": 859,
+    "market_p50_wei": 47500000,
+    "floor_wei": 10000000,
+    "priority_fee_wei": 47500000,
+    "quoted_at_unix": 1795427952.9423914
+  },
+  "quoted_tip_preflight_wei": 47500000,
+  "start_nonce": 1175,
+  "balance_wei": 8065563386470190,
+  "reserve_wei": 5893318012262400,
+  "fee_cap_preflight_wei": 274956984
+}

@@ -1,0 +1,160 @@
+{
+  "status": "selected",
+  "source_chain": "avalanche",
+  "destination_chain": "solana",
+  "source_transfer": {
+    "reference": "0xe10f0c5ef0a495485f152d21cfafefc5b10837960f695180d142cef1b1805885",
+    "index": 0,
+    "position": 100688556,
+    "block_hash": "0x746e59691efd2734febdbcfbe8dff6d7f15a94b831019adeab31c538977471f0",
+    "sender": "0x231d4ad753938e9cea57621e88d86509cb63abad",
+    "recipient": "0x0e89ed3ef5967871f74c48d135f511238b797e12",
+    "amount": 1000000000000000,
+    "finality": {
+      "observed": {
+        "monotonic_ns": 9116322872535,
+        "unix_ns": 1795024895666653439
+      },
+      "query_started": {
+        "monotonic_ns": 9116212204649,
+        "unix_ns": 1795024895555986203
+      },
+      "previous_observation": {
+        "monotonic_ns": 9114682651445,
+        "unix_ns": 1795024894026432299
+      },
+      "finalized_head": {
+        "baseFeePerGas": "0x1bf08eb00",
+        "blobGasUsed": "0x0",
+        "blockExtraData": "0x",
+        "blockGasCost": "0x0",
+        "difficulty": "0x1",
+        "excessBlobGas": "0x0",
+        "extDataGasUsed": "0x0",
+        "extDataHash": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "extraData": "0x000000000000",
+        "gasLimit": "0x4c4b400",
+        "gasUsed": "0x5208",
+        "hash": "0x7de9a1ebc9c0e4dd4e80dd0abe127b73db4b04ba902a0e74110d683c6ef51eb4",
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "minDelayExcess": "0x68d13a",
+        "minPriceExponent": "0x83378b98482090ea",
+        "miner": "0x0100000000000000000000000000000000000000",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x60062ad",
+        "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "parentHash": "0x746e59691efd2734febdbcfbe8dff6d7f15a94b831019adeab31c538977471f0",
+        "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "settledExcess": "0x1d7a6ea92",
+        "settledGasNumerator": "0x329150",
+        "settledGasUnix": "0x6afde7f3",
+        "settledHeight": "0x60062a6",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x2f6",
+        "stateRoot": "0x3cea82d9181a42a5e3c65b6bf7b9598ca341f762415f46186ea5e14218641d66",
+        "targetExponent": "0x2c5c860",
+        "timestamp": "0x6afde7f9",
+        "timestampMilliseconds": "0x1a1efd226b4",
+        "totalDifficulty": "0x0",
+        "transactions": [
+          "0x7ee3621d33aac1d7383f0118a1be3038c005f3cedef956de74e6f54a059b80a1"
+        ],
+        "transactionsRoot": "0xeb78e3efe99a0e6105923aa119a611830430bab6097b6a541b2ac0f456c5f6a6",
+        "uncles": []
+      },
+      "semantics": "first_rpc_observation_of_finalized_block",
+      "poll_seconds": 1
+    }
+  },
+  "source_message_id": "0xfaea853c805e6e3648d4097a7d698d2bf4c6189c21dc351b3140f91ff6cd4691",
+  "payload_hash": "0xad13d3870626fe1f7062c5866339213051f4ab9879a4e7a856a423b3205edc9a",
+  "timing_schema": 5,
+  "t_F": {
+    "observed": {
+      "monotonic_ns": 9116322872535,
+      "unix_ns": 1795024895666653439
+    },
+    "query_started": {
+      "monotonic_ns": 9116212204649,
+      "unix_ns": 1795024895555986203
+    },
+    "previous_observation": {
+      "monotonic_ns": 9114682651445,
+      "unix_ns": 1795024894026432299
+    },
+    "finalized_head": {
+      "baseFeePerGas": "0x1bf08eb00",
+      "blobGasUsed": "0x0",
+      "blockExtraData": "0x",
+      "blockGasCost": "0x0",
+      "difficulty": "0x1",
+      "excessBlobGas": "0x0",
+      "extDataGasUsed": "0x0",
+      "extDataHash": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+      "extraData": "0x000000000000",
+      "gasLimit": "0x4c4b400",
+      "gasUsed": "0x5208",
+      "hash": "0x7de9a1ebc9c0e4dd4e80dd0abe127b73db4b04ba902a0e74110d683c6ef51eb4",
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "minDelayExcess": "0x68d13a",
+      "minPriceExponent": "0x83378b98482090ea",
+      "miner": "0x0100000000000000000000000000000000000000",
+      "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "nonce": "0x0000000000000000",
+      "number": "0x60062ad",
+      "parentBeaconBlockRoot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "parentHash": "0x746e59691efd2734febdbcfbe8dff6d7f15a94b831019adeab31c538977471f0",
+      "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+      "settledExcess": "0x1d7a6ea92",
+      "settledGasNumerator": "0x329150",
+      "settledGasUnix": "0x6afde7f3",
+      "settledHeight": "0x60062a6",
+      "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+      "size": "0x2f6",
+      "stateRoot": "0x3cea82d9181a42a5e3c65b6bf7b9598ca341f762415f46186ea5e14218641d66",
+      "targetExponent": "0x2c5c860",
+      "timestamp": "0x6afde7f9",
+      "timestampMilliseconds": "0x1a1efd226b4",
+      "totalDifficulty": "0x0",
+      "transactions": [
+        "0x7ee3621d33aac1d7383f0118a1be3038c005f3cedef956de74e6f54a059b80a1"
+      ],
+      "transactionsRoot": "0xeb78e3efe99a0e6105923aa119a611830430bab6097b6a541b2ac0f456c5f6a6",
+      "uncles": []
+    },
+    "semantics": "first_rpc_observation_of_finalized_block",
+    "poll_seconds": 1
+  },
+  "t_fin_ns": 9116322872535,
+  "source_view_wait_ms": 803.556863,
+  "attest_attempts": [
+    {
+      "started_ns": 9117134886987,
+      "backoff_started_ns": 9117134873038,
+      "configured_backoff_s": 0,
+      "proposer_entered_unix_ms": 1795024896938,
+      "proposer_node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "status": "returned",
+      "ended_ns": 9118433621860
+    }
+  ],
+  "t_attest_ns": 9117134886987,
+  "t_P": {
+    "unix_ms": 1795024896938,
+    "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+    "clock": "proposer_system_time_ms",
+    "semantics": "first_certification_function_entry",
+    "controller_causal_lower_ns": 9117134886987,
+    "controller_causal_upper_ns": 9118433616300
+  },
+  "certification": {
+    "certified_ms": 1795024897767,
+    "clock": "node_system_time_ms",
+    "entered_ms": 1795024896938,
+    "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+    "observed_ms": 1795024896938,
+    "timing_schema": 5
+  },
+  "certificate_received_ns": 9118433631710
+}

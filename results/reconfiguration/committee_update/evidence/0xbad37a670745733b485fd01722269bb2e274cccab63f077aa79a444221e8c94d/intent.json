@@ -1,0 +1,68 @@
+{
+  "status": "admitted",
+  "timing_schema": 5,
+  "sampling_mode": "historical_replay",
+  "source_chain": "avalanche",
+  "destination_chain": "base",
+  "source_transfer": {
+    "reference": "0x775dfca354e8c5887b138c569c7df9339874f32e5f406c9b8e20d35e576e49ab",
+    "index": 12,
+    "position": 101910178,
+    "block_hash": "0xe6d13baae94439e5f4dbce97c6bcee18706841c5df60ba77d8f2068f92b422fc",
+    "sender": "0x8dfdc825dd0453e7c80b1c1d32ae910e35d6efe9",
+    "recipient": "0xa0991a75a206fbbd8ae156362f04065fd348acbd",
+    "amount": 31100970756071988
+  },
+  "source_message_id": "0xbad37a670745733b485fd01722269bb2e274cccab63f077aa79a444221e8c94d",
+  "payload_hash": "0xeed5aa8d7d2aaf2e239d537b1b1a48287f1519ad6e8f3bd5ca88a97886ffda7d",
+  "epoch_at_admission": 32,
+  "epoch_capacity": 200,
+  "measurement_phase": "formal_active_reconfiguration",
+  "committee_size_at_admission": 16,
+  "threshold_at_admission": 6,
+  "reconfiguration_confirmation_policy": "included",
+  "offer_ordinal": 360,
+  "scheduled_offer": {
+    "monotonic_ns": 5304300776056,
+    "unix_ns": 1796144815667361000
+  },
+  "actual_offer": {
+    "monotonic_ns": 5304300883356,
+    "unix_ns": 1796144815667467669
+  },
+  "admission": {
+    "monotonic_ns": 5304305974526,
+    "unix_ns": 1796144815672558530
+  },
+  "attest_attempts": [
+    {
+      "started_ns": 5304308157657,
+      "backoff_started_ns": 5304308147797,
+      "configured_backoff_s": 0,
+      "proposer_entered_unix_ms": 1796144815685,
+      "proposer_node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "status": "returned",
+      "ended_ns": 5304614991676
+    }
+  ],
+  "offer_to_admission_queue_ms": 5.09117,
+  "generator_delay_ms": 0.1073,
+  "t_attest_ns": 5304308157657,
+  "t_P": {
+    "unix_ms": 1796144815685,
+    "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+    "clock": "proposer_system_time_ms",
+    "semantics": "first_certification_function_entry",
+    "controller_causal_lower_ns": 5304308157657,
+    "controller_causal_upper_ns": 5304614986576
+  },
+  "certification": {
+    "certified_ms": 1796144815989,
+    "clock": "node_system_time_ms",
+    "entered_ms": 1796144815685,
+    "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+    "observed_ms": 1796144815685,
+    "timing_schema": 5
+  },
+  "certificate_received_ns": 5304614999316
+}

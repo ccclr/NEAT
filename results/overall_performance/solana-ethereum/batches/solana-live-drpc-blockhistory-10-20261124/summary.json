@@ -1,0 +1,289 @@
+{
+  "schema_version": 5,
+  "selection": "finalized_live",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "targets": {
+    "ethereum": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 15379.1157565,
+        "p95": 16517.4755145
+      },
+      "calibration": {
+        "calibrated": 100,
+        "excluded": 0,
+        "assumption": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint. Applied separately to each segment; existing calibrated values are unchanged.",
+        "lower_ms": {
+          "samples": 100,
+          "p50": 15374.937629,
+          "p95": 16513.297387
+        },
+        "upper_ms": {
+          "samples": 100,
+          "p50": 15383.293884,
+          "p95": 16521.653642
+        },
+        "tF_to_tA_ms": {
+          "samples": 100,
+          "p50": 20171.456247,
+          "p95": 20312.164227
+        },
+        "maximum_half_width_ms": 4.760412999999971
+      }
+    }
+  },
+  "clocks": {
+    "ethereum": {
+      "before": {
+        "request": {
+          "monotonic_ns": 870484707585,
+          "unix_ns": 1795500849279596407
+        },
+        "response": {
+          "monotonic_ns": 870492185422,
+          "unix_ns": 1795500849287074423
+        },
+        "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+        "node_unix_ms": 1795500849284,
+        "offset_lower_ns": -1795499978800292415,
+        "offset_upper_ns": -1795499978791814578
+      },
+      "after": {
+        "request": {
+          "monotonic_ns": 1463196333122,
+          "unix_ns": 1795501441991222003
+        },
+        "response": {
+          "monotonic_ns": 1463202523334,
+          "unix_ns": 1795501441997412305
+        },
+        "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+        "node_unix_ms": 1795501441997,
+        "offset_lower_ns": -1795499978801666878,
+        "offset_upper_ns": -1795499978794476666
+      }
+    }
+  },
+  "proposer_clock_policy": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint. Applied separately to each segment; existing calibrated values are unchanged.",
+  "proposer_timing": {
+    "ethereum": {
+      "first_entries": 100,
+      "messages": 100,
+      "calibration": {
+        "calibrated": 100,
+        "excluded": 0,
+        "assumption": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint. Applied separately to each segment; existing calibrated values are unchanged.",
+        "lower_ms": {
+          "samples": 100,
+          "p50": 15374.937629,
+          "p95": 16513.297387
+        },
+        "upper_ms": {
+          "samples": 100,
+          "p50": 15383.293884,
+          "p95": 16521.653642
+        },
+        "tF_to_tA_ms": {
+          "samples": 100,
+          "p50": 20171.456247,
+          "p95": 20312.164227
+        },
+        "maximum_half_width_ms": 4.760412999999971
+      }
+    }
+  },
+  "complete": true,
+  "execution_segments": [
+    {
+      "segment_id": "part-001-live-10",
+      "count": 10,
+      "path": "segments/part-001-live-10",
+      "baseline_height": 473239987,
+      "nonce_first": 1375,
+      "nonce_last": 1384,
+      "samples_sha256": "ae8d445831efdb5efbfe41e277da62febb00d36b3a9ae4f7d434cacb696a41ec",
+      "summary": {
+        "count": 10,
+        "verified": 10,
+        "t2_seconds": {
+          "n": 10,
+          "mean": 14.753272165549998,
+          "median": 14.755501680000002,
+          "p95": 14.80252466,
+          "min": 14.687506897499999,
+          "max": 14.80252466
+        },
+        "benchmark_t2_ms": {
+          "samples": 10,
+          "p50": 14754.170514,
+          "p95": 14802.52466
+        },
+        "certification_seconds": {
+          "n": 10,
+          "mean": 0.6946,
+          "median": 0.696,
+          "p95": 0.824,
+          "min": 0.593,
+          "max": 0.824
+        },
+        "gateway_to_accepted_seconds": {
+          "n": 10,
+          "mean": 13.238847973099999,
+          "median": 13.3491638635,
+          "p95": 13.369206573,
+          "min": 13.019250304,
+          "max": 13.369206573
+        },
+        "total_fee_wei": 127572704144604,
+        "total_fee_eth": 0.000127572704144604,
+        "tip_gwei": {
+          "n": 10,
+          "mean": 0.01,
+          "median": 0.01,
+          "p95": 0.01,
+          "min": 0.01,
+          "max": 0.01
+        },
+        "tip_distribution_gwei": {
+          "0.01": 10
+        },
+        "source": "solana",
+        "destination": "ethereum",
+        "selection": "finalized_live",
+        "policy": "chainlink_block_history",
+        "floor_wei": 10000000
+      }
+    },
+    {
+      "segment_id": "part-002-live-90",
+      "count": 90,
+      "path": "segments/part-002-live-90",
+      "baseline_height": 473242610,
+      "nonce_first": 1385,
+      "nonce_last": 1474,
+      "samples_sha256": "619343334c89ddee9cb4b39e03ccdfcbdd9cc0d752898b9c2484b004fb1be9bb",
+      "summary": {
+        "count": 90,
+        "verified": 90,
+        "t2_seconds": {
+          "n": 90,
+          "mean": 15.474774390116666,
+          "median": 15.40786293,
+          "p95": 16.5310873755,
+          "min": 14.5658180025,
+          "max": 17.0055221415
+        },
+        "benchmark_t2_ms": {
+          "samples": 90,
+          "p50": 15399.472558500001,
+          "p95": 16531.0873755
+        },
+        "certification_seconds": {
+          "n": 90,
+          "mean": 3.3152,
+          "median": 3.3034999999999997,
+          "p95": 4.421,
+          "min": 2.13,
+          "max": 4.798
+        },
+        "gateway_to_accepted_seconds": {
+          "n": 90,
+          "mean": 5.415396089988889,
+          "median": 4.8635741965,
+          "p95": 11.81586903,
+          "min": 4.655098992,
+          "max": 12.358657660999999
+        },
+        "total_fee_wei": 1348625236996224,
+        "total_fee_eth": 0.001348625236996224,
+        "tip_gwei": {
+          "n": 90,
+          "mean": 0.01,
+          "median": 0.01,
+          "p95": 0.01,
+          "min": 0.01,
+          "max": 0.01
+        },
+        "tip_distribution_gwei": {
+          "0.01": 90
+        },
+        "source": "solana",
+        "destination": "ethereum",
+        "selection": "finalized_live",
+        "policy": "chainlink_block_history",
+        "floor_wei": 10000000
+      }
+    }
+  ],
+  "calibration_scope": "per_segment_without_recalibration",
+  "clocks_by_segment": {
+    "part-001-live-10": {
+      "ethereum": {
+        "before": {
+          "request": {
+            "monotonic_ns": 870484707585,
+            "unix_ns": 1795500849279596407
+          },
+          "response": {
+            "monotonic_ns": 870492185422,
+            "unix_ns": 1795500849287074423
+          },
+          "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+          "node_unix_ms": 1795500849284,
+          "offset_lower_ns": -1795499978800292415,
+          "offset_upper_ns": -1795499978791814578
+        },
+        "after": {
+          "request": {
+            "monotonic_ns": 888986107401,
+            "unix_ns": 1795500867780996192
+          },
+          "response": {
+            "monotonic_ns": 888992228411,
+            "unix_ns": 1795500867787117362
+          },
+          "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+          "node_unix_ms": 1795500867784,
+          "offset_lower_ns": -1795499978798892599,
+          "offset_upper_ns": -1795499978791771589
+        }
+      }
+    },
+    "part-002-live-90": {
+      "ethereum": {
+        "before": {
+          "request": {
+            "monotonic_ns": 1429954966876,
+            "unix_ns": 1795501408749855717
+          },
+          "response": {
+            "monotonic_ns": 1429960689377,
+            "unix_ns": 1795501408755578337
+          },
+          "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+          "node_unix_ms": 1795501408755,
+          "offset_lower_ns": -1795499978801033124,
+          "offset_upper_ns": -1795499978794310623
+        },
+        "after": {
+          "request": {
+            "monotonic_ns": 1463196333122,
+            "unix_ns": 1795501441991222003
+          },
+          "response": {
+            "monotonic_ns": 1463202523334,
+            "unix_ns": 1795501441997412305
+          },
+          "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+          "node_unix_ms": 1795501441997,
+          "offset_lower_ns": -1795499978801666878,
+          "offset_upper_ns": -1795499978794476666
+        }
+      }
+    }
+  }
+}

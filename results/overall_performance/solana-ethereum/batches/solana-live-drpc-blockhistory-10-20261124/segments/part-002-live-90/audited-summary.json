@@ -1,0 +1,51 @@
+{
+  "count": 90,
+  "verified": 90,
+  "t2_seconds": {
+    "n": 90,
+    "mean": 15.474774390116666,
+    "median": 15.40786293,
+    "p95": 16.5310873755,
+    "min": 14.5658180025,
+    "max": 17.0055221415
+  },
+  "benchmark_t2_ms": {
+    "samples": 90,
+    "p50": 15399.472558500001,
+    "p95": 16531.0873755
+  },
+  "certification_seconds": {
+    "n": 90,
+    "mean": 3.3152,
+    "median": 3.3034999999999997,
+    "p95": 4.421,
+    "min": 2.13,
+    "max": 4.798
+  },
+  "gateway_to_accepted_seconds": {
+    "n": 90,
+    "mean": 5.415396089988889,
+    "median": 4.8635741965,
+    "p95": 11.81586903,
+    "min": 4.655098992,
+    "max": 12.358657660999999
+  },
+  "total_fee_wei": 1348625236996224,
+  "total_fee_eth": 0.001348625236996224,
+  "tip_gwei": {
+    "n": 90,
+    "mean": 0.01,
+    "median": 0.01,
+    "p95": 0.01,
+    "min": 0.01,
+    "max": 0.01
+  },
+  "tip_distribution_gwei": {
+    "0.01": 90
+  },
+  "source": "solana",
+  "destination": "ethereum",
+  "selection": "finalized_live",
+  "policy": "chainlink_block_history",
+  "floor_wei": 10000000
+}

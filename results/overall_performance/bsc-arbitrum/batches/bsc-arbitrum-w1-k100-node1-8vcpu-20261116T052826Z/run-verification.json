@@ -1,0 +1,30 @@
+{
+  "unique_verified": 100,
+  "t2_ms": {
+    "samples": 100,
+    "p50": 6849.3067725,
+    "p95": 8027.8962015
+  },
+  "peak_attestation_calls": 69,
+  "fee_wei": 383503312866000,
+  "fee_eth": 0.000383503312866,
+  "proposer_to_certificate_ms": {
+    "p50": 2700,
+    "p95": 3980
+  },
+  "submit_rpc_ms": {
+    "p50": 3323.062692,
+    "p95": 4316.363407
+  },
+  "accepted_observation_after_submit_return_ms": {
+    "p50": 103.14581,
+    "p95": 249.439701
+  },
+  "certification_attempt_counts": {
+    "1": 100
+  },
+  "sender_nonce_range": [
+    62,
+    161
+  ]
+}

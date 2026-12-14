@@ -1,0 +1,79 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "bsc",
+  "destination": "avalanche",
+  "complete": true,
+  "status": "complete_with_supplement",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "avalanche": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3928.4881614999995,
+        "p95": 7532.796860500001
+      }
+    }
+  },
+  "batch_success_counts": [
+    89,
+    11
+  ],
+  "cohorts": [
+    {
+      "batch": "bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z",
+      "role": "primary",
+      "verified": 89,
+      "attempted_rows": 89,
+      "statuses": {
+        "verified": 89
+      },
+      "requested": 100,
+      "sampling_error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "samples": "batches/bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z/avalanche/samples.jsonl",
+      "samples_sha256": "57065635e9bd0ccc5dcabcc5ca326c2fb52bcf23eb1c08ac045f586346434d0f",
+      "summary": "batches/bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z/summary.json",
+      "clock_files": {
+        "before": "batches/bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z/avalanche/clock-before.json",
+        "after": "batches/bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z/avalanche/clock-after.json"
+      }
+    },
+    {
+      "batch": "bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z-supplement-11",
+      "role": "supplement",
+      "verified": 11,
+      "attempted_rows": 11,
+      "statuses": {
+        "verified": 11
+      },
+      "requested": 11,
+      "sampling_error": null,
+      "samples": "batches/bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z-supplement-11/avalanche/samples.jsonl",
+      "samples_sha256": "f8c1c9a3ffbe91cf900b032ca8395f38c914d917839390dffff19aaff5593043",
+      "summary": "batches/bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z-supplement-11/summary.json",
+      "clock_files": {
+        "before": "batches/bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z-supplement-11/avalanche/clock-before.json",
+        "after": "batches/bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z-supplement-11/avalanche/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "c31ed9f8086f5d077999e019a19c4a1c3e0018b6eaf4e1e707a7a1b536586a07",
+  "evidence_paths_relative_to": "bsc-avalanche",
+  "note": "以保留的 8 vCPU 复测为主表证据，主批 89 条和补测 11 条合并。旧完整批次的原始文件已不在此目录。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

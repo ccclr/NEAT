@@ -1,0 +1,107 @@
+{
+  "route": "avalanche-solana",
+  "timing_schema": 5,
+  "committee_size": 16,
+  "threshold": 11,
+  "expected_samples": 100,
+  "timing_samples": 100,
+  "verified_finalized": 100,
+  "complete_timing": true,
+  "verified_success": true,
+  "workers_configured_per_batch": 100,
+  "peak_concurrent_certification_calls": 9,
+  "peak_concurrent_successful_submission_calls": 8,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 100,
+    "p50": 3048.7212175,
+    "p95": 3512.375465
+  },
+  "stage_ms": {
+    "certify_rpc_ms": {
+      "samples": 100,
+      "p50": 1364.569664,
+      "p95": 1500.944358
+    },
+    "proposer_certification_ms": {
+      "samples": 100,
+      "p50": 884,
+      "p95": 963
+    },
+    "certificate_to_submit_rpc_ms": {
+      "samples": 100,
+      "p50": 2.45615,
+      "p95": 3.22203
+    },
+    "submit_rpc_ms": {
+      "samples": 100,
+      "p50": 1299.596286,
+      "p95": 1425.186152
+    },
+    "submit_start_to_confirmed_observation_ms": {
+      "samples": 100,
+      "p50": 1944.303012,
+      "p95": 2395.159845
+    },
+    "source_finality_observation_to_target_observation_ms": {
+      "samples": 100,
+      "p50": 5128.409021,
+      "p95": 9106.778121
+    }
+  },
+  "t_a_observation_methods": {
+    "destination_confirmed_rpc": 71,
+    "destination_signature": 29
+  },
+  "websocket_only_t2_ms": {
+    "samples": 29,
+    "p50": 3048.7212175,
+    "p95": 3691.8263399999996
+  },
+  "logs_subscribe_only_t2_ms": {
+    "samples": 0,
+    "p50": null,
+    "p95": null
+  },
+  "submission_fees_lamports": {
+    "samples": 100,
+    "total": 6000000
+  },
+  "batch_status": {
+    "verified": 100
+  },
+  "batches": [
+    {
+      "batch": "main-100",
+      "runner_summary": "batches/main-100/summary.json",
+      "workers": 100,
+      "requested": 100,
+      "attempts": 42,
+      "sampling_error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "batch": "supplement-58",
+      "runner_summary": "batches/supplement-58/summary.json",
+      "workers": 100,
+      "requested": 58,
+      "attempts": 58,
+      "sampling_error": null
+    }
+  ],
+  "warmup": {
+    "submission": "22rotofPW6xd54ENvwZh1hPuTL8F67FiMueuDrSQ7Svk1jm8xKHTmsbWNwmBYgJHQoj4mrMq58gZ5JcAtNF5icgU",
+    "t2_ms": 2516.8980625000004,
+    "included_in_formal_statistics": false
+  },
+  "node_journals_collected_by_batch": {
+    "main-100": 16,
+    "supplement-58": 16
+  },
+  "dataset": "samples.jsonl",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

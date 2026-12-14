@@ -1,0 +1,439 @@
+{
+  "lanes": [
+    {
+      "network": "mainnet",
+      "rpc_transport": {
+        "source_router": "http://10.128.0.3:15690/",
+        "source_chain_header": "1",
+        "description": "Shared read cache of Ethereum mainnet, identity checked before measurement"
+      },
+      "schema_version": 3,
+      "observation_mode": "websocket_subscription_deferred_validation",
+      "metric": "serial_t2_subscription_observed",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "ethereum",
+        "family": "evm",
+        "rpc": "http://10.128.0.3:15690/",
+        "ws": "wss://ethereum-rpc.publicnode.com",
+        "identity": "1",
+        "confirmation_policy": "finalized"
+      },
+      "destination": {
+        "name": "bsc",
+        "family": "evm",
+        "identity": "56",
+        "rpc": "https://bsc-rpc.publicnode.com",
+        "ws": "wss://bsc-rpc.publicnode.com",
+        "verifier": "0x3a6540f517bb8f0c285e593c0dde09788b83644a",
+        "seq_id": "0x89d7055a4c987b959a02e18cfaaa6e7d76e82eadb0f101322fc8e3592cfb8825",
+        "oracle_key": "0x656576e69958689d5d6cb7866ee2acaf00e4a974836d9f97642aaa717be2a0ca",
+        "signing_domain": "0xb801a7e9d021fede25506349790920ba77de9fcd81e4710e6750a8813b020e7e",
+        "acceptance_policy": "included_success"
+      },
+      "sequence_backend": {
+        "role": "source_evm",
+        "chain_id": 1,
+        "rpc": "https://ethereum-rpc.publicnode.com",
+        "websocket": "wss://ethereum-rpc.publicnode.com"
+      },
+      "endpoint": "ws://10.128.0.5:15687/ws",
+      "lyquid_contract": "0x45cc82ca1d2fae6021b29bba4046586cb3983df2",
+      "lyquid_target": "0x7d67a4613a9823858017c269b5ec1d096761b73f",
+      "node_endpoints": [
+        "ws://10.128.0.5:15687/ws",
+        "ws://10.128.0.6:15687/ws",
+        "ws://10.128.0.7:15687/ws",
+        "ws://10.138.0.2:15687/ws",
+        "ws://10.138.0.3:15687/ws",
+        "ws://10.138.0.5:15687/ws",
+        "ws://10.154.0.2:15687/ws",
+        "ws://10.154.0.3:15687/ws",
+        "ws://10.156.0.2:15687/ws",
+        "ws://10.156.0.3:15687/ws",
+        "ws://10.156.0.4:15687/ws",
+        "ws://10.170.0.2:15687/ws",
+        "ws://10.170.0.3:15687/ws",
+        "ws://10.170.0.4:15687/ws",
+        "ws://10.148.0.2:15687/ws",
+        "ws://10.148.0.3:15687/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 180,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "evm_broadcast_concurrency": 100,
+      "timing_schema": 5,
+      "deployment_status": "draft_awaiting_epoch1",
+      "deployment_evidence": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/deployment-ready.json",
+      "ready_for_measurement": false,
+      "measurement_preflight_required": [
+        "fresh fee-payer balance budget",
+        "RPC subscription stability",
+        "observer clock synchronization"
+      ],
+      "runtime_transport": {
+        "source_reads": "http://10.128.0.3:15690/",
+        "sequencer": "ws://10.128.0.3:15691/ws",
+        "evm_target_relay": "ws://10.128.0.3:15692/{chain_id}/ws",
+        "evm_target_head_poll_seconds": 1,
+        "note": "New Ethereum deployment uses a private shared RPC relay; record this transport when comparing measurements."
+      },
+      "w1_source_view_rpc": "http://10.128.0.3:15690/",
+      "runtime_provenance": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/provenance.json"
+    },
+    {
+      "network": "mainnet",
+      "rpc_transport": {
+        "source_router": "http://10.128.0.3:15690/",
+        "source_chain_header": "1",
+        "description": "Shared read cache of Ethereum mainnet, identity checked before measurement"
+      },
+      "schema_version": 3,
+      "observation_mode": "websocket_subscription_deferred_validation",
+      "metric": "serial_t2_subscription_observed",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "ethereum",
+        "family": "evm",
+        "rpc": "http://10.128.0.3:15690/",
+        "ws": "wss://ethereum-rpc.publicnode.com",
+        "identity": "1",
+        "confirmation_policy": "finalized"
+      },
+      "destination": {
+        "name": "base",
+        "family": "evm",
+        "identity": "8453",
+        "rpc": "https://base-rpc.publicnode.com",
+        "ws": "wss://base-rpc.publicnode.com",
+        "verifier": "0xb9401043c90a172df26b883611ac36ddffc0fdac",
+        "seq_id": "0x89d7055a4c987b959a02e18cfaaa6e7d76e82eadb0f101322fc8e3592cfb8825",
+        "oracle_key": "0xc1811fae5f05e2d935a299dbc3b0aae7d9ae272bec143f8d79707ad4151c5c78",
+        "signing_domain": "0x718f08b2f9b1c125bee32938547f4d1faf30a2ae4b25f45fa0cac1aa60395be6",
+        "acceptance_policy": "included_success"
+      },
+      "sequence_backend": {
+        "role": "source_evm",
+        "chain_id": 1,
+        "rpc": "https://ethereum-rpc.publicnode.com",
+        "websocket": "wss://ethereum-rpc.publicnode.com"
+      },
+      "endpoint": "ws://10.128.0.5:15687/ws",
+      "lyquid_contract": "0x45cc82ca1d2fae6021b29bba4046586cb3983df2",
+      "lyquid_target": "0x7d67a4613a9823858017c269b5ec1d096761b73f",
+      "node_endpoints": [
+        "ws://10.128.0.5:15687/ws",
+        "ws://10.128.0.6:15687/ws",
+        "ws://10.128.0.7:15687/ws",
+        "ws://10.138.0.2:15687/ws",
+        "ws://10.138.0.3:15687/ws",
+        "ws://10.138.0.5:15687/ws",
+        "ws://10.154.0.2:15687/ws",
+        "ws://10.154.0.3:15687/ws",
+        "ws://10.156.0.2:15687/ws",
+        "ws://10.156.0.3:15687/ws",
+        "ws://10.156.0.4:15687/ws",
+        "ws://10.170.0.2:15687/ws",
+        "ws://10.170.0.3:15687/ws",
+        "ws://10.170.0.4:15687/ws",
+        "ws://10.148.0.2:15687/ws",
+        "ws://10.148.0.3:15687/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 180,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "evm_broadcast_concurrency": 100,
+      "timing_schema": 5,
+      "deployment_status": "draft_awaiting_epoch1",
+      "deployment_evidence": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/deployment-ready.json",
+      "ready_for_measurement": false,
+      "measurement_preflight_required": [
+        "fresh fee-payer balance budget",
+        "RPC subscription stability",
+        "observer clock synchronization"
+      ],
+      "runtime_transport": {
+        "source_reads": "http://10.128.0.3:15690/",
+        "sequencer": "ws://10.128.0.3:15691/ws",
+        "evm_target_relay": "ws://10.128.0.3:15692/{chain_id}/ws",
+        "evm_target_head_poll_seconds": 1,
+        "note": "New Ethereum deployment uses a private shared RPC relay; record this transport when comparing measurements."
+      },
+      "w1_source_view_rpc": "http://10.128.0.3:15690/",
+      "runtime_provenance": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/provenance.json"
+    },
+    {
+      "network": "mainnet",
+      "rpc_transport": {
+        "source_router": "http://10.128.0.3:15690/",
+        "source_chain_header": "1",
+        "description": "Shared read cache of Ethereum mainnet, identity checked before measurement"
+      },
+      "schema_version": 3,
+      "observation_mode": "websocket_subscription_deferred_validation",
+      "metric": "serial_t2_subscription_observed",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "ethereum",
+        "family": "evm",
+        "rpc": "http://10.128.0.3:15690/",
+        "ws": "wss://ethereum-rpc.publicnode.com",
+        "identity": "1",
+        "confirmation_policy": "finalized"
+      },
+      "destination": {
+        "name": "arbitrum",
+        "family": "evm",
+        "identity": "42161",
+        "rpc": "https://arb1.arbitrum.io/rpc",
+        "ws": "wss://arbitrum-one-rpc.publicnode.com",
+        "verifier": "0xb9401043c90a172df26b883611ac36ddffc0fdac",
+        "seq_id": "0x89d7055a4c987b959a02e18cfaaa6e7d76e82eadb0f101322fc8e3592cfb8825",
+        "oracle_key": "0x416053733155bf18d414945ad023605b337e333543a165e2a1622914dafb90d4",
+        "signing_domain": "0x5508346cd6808941a718fc660de799346526e1564bfeae7bf2bd8a76417d2a0c",
+        "acceptance_policy": "included_success"
+      },
+      "sequence_backend": {
+        "role": "source_evm",
+        "chain_id": 1,
+        "rpc": "https://ethereum-rpc.publicnode.com",
+        "websocket": "wss://ethereum-rpc.publicnode.com"
+      },
+      "endpoint": "ws://10.128.0.5:15687/ws",
+      "lyquid_contract": "0x45cc82ca1d2fae6021b29bba4046586cb3983df2",
+      "lyquid_target": "0x7d67a4613a9823858017c269b5ec1d096761b73f",
+      "node_endpoints": [
+        "ws://10.128.0.5:15687/ws",
+        "ws://10.128.0.6:15687/ws",
+        "ws://10.128.0.7:15687/ws",
+        "ws://10.138.0.2:15687/ws",
+        "ws://10.138.0.3:15687/ws",
+        "ws://10.138.0.5:15687/ws",
+        "ws://10.154.0.2:15687/ws",
+        "ws://10.154.0.3:15687/ws",
+        "ws://10.156.0.2:15687/ws",
+        "ws://10.156.0.3:15687/ws",
+        "ws://10.156.0.4:15687/ws",
+        "ws://10.170.0.2:15687/ws",
+        "ws://10.170.0.3:15687/ws",
+        "ws://10.170.0.4:15687/ws",
+        "ws://10.148.0.2:15687/ws",
+        "ws://10.148.0.3:15687/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 180,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "evm_broadcast_concurrency": 100,
+      "timing_schema": 5,
+      "deployment_status": "draft_awaiting_epoch1",
+      "deployment_evidence": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/deployment-ready.json",
+      "ready_for_measurement": false,
+      "measurement_preflight_required": [
+        "fresh fee-payer balance budget",
+        "RPC subscription stability",
+        "observer clock synchronization"
+      ],
+      "runtime_transport": {
+        "source_reads": "http://10.128.0.3:15690/",
+        "sequencer": "ws://10.128.0.3:15691/ws",
+        "evm_target_relay": "ws://10.128.0.3:15692/{chain_id}/ws",
+        "evm_target_head_poll_seconds": 1,
+        "note": "New Ethereum deployment uses a private shared RPC relay; record this transport when comparing measurements."
+      },
+      "w1_source_view_rpc": "http://10.128.0.3:15690/",
+      "runtime_provenance": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/provenance.json"
+    },
+    {
+      "network": "mainnet",
+      "rpc_transport": {
+        "source_router": "http://10.128.0.3:15690/",
+        "source_chain_header": "1",
+        "description": "Shared read cache of Ethereum mainnet, identity checked before measurement"
+      },
+      "schema_version": 3,
+      "observation_mode": "websocket_subscription_deferred_validation",
+      "metric": "serial_t2_subscription_observed",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "ethereum",
+        "family": "evm",
+        "rpc": "http://10.128.0.3:15690/",
+        "ws": "wss://ethereum-rpc.publicnode.com",
+        "identity": "1",
+        "confirmation_policy": "finalized"
+      },
+      "destination": {
+        "name": "avalanche",
+        "family": "evm",
+        "identity": "43114",
+        "rpc": "https://api.avax.network/ext/bc/C/rpc",
+        "ws": "wss://avalanche-c-chain-rpc.publicnode.com",
+        "verifier": "0xb9401043c90a172df26b883611ac36ddffc0fdac",
+        "seq_id": "0x89d7055a4c987b959a02e18cfaaa6e7d76e82eadb0f101322fc8e3592cfb8825",
+        "oracle_key": "0x5553e625d36beaeb5a6f24bed3601c3d74c8c5e24d4c505ea54b0b0c48de528b",
+        "signing_domain": "0x72fb383187e8e7099adb3763113b52d4363db46a62c75b00a91121854151c4fa",
+        "acceptance_policy": "included_success"
+      },
+      "sequence_backend": {
+        "role": "source_evm",
+        "chain_id": 1,
+        "rpc": "https://ethereum-rpc.publicnode.com",
+        "websocket": "wss://ethereum-rpc.publicnode.com"
+      },
+      "endpoint": "ws://10.128.0.5:15687/ws",
+      "lyquid_contract": "0x45cc82ca1d2fae6021b29bba4046586cb3983df2",
+      "lyquid_target": "0x7d67a4613a9823858017c269b5ec1d096761b73f",
+      "node_endpoints": [
+        "ws://10.128.0.5:15687/ws",
+        "ws://10.128.0.6:15687/ws",
+        "ws://10.128.0.7:15687/ws",
+        "ws://10.138.0.2:15687/ws",
+        "ws://10.138.0.3:15687/ws",
+        "ws://10.138.0.5:15687/ws",
+        "ws://10.154.0.2:15687/ws",
+        "ws://10.154.0.3:15687/ws",
+        "ws://10.156.0.2:15687/ws",
+        "ws://10.156.0.3:15687/ws",
+        "ws://10.156.0.4:15687/ws",
+        "ws://10.170.0.2:15687/ws",
+        "ws://10.170.0.3:15687/ws",
+        "ws://10.170.0.4:15687/ws",
+        "ws://10.148.0.2:15687/ws",
+        "ws://10.148.0.3:15687/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 180,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "evm_broadcast_concurrency": 100,
+      "timing_schema": 5,
+      "deployment_status": "draft_awaiting_epoch1",
+      "deployment_evidence": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/deployment-ready.json",
+      "ready_for_measurement": false,
+      "measurement_preflight_required": [
+        "fresh fee-payer balance budget",
+        "RPC subscription stability",
+        "observer clock synchronization"
+      ],
+      "runtime_transport": {
+        "source_reads": "http://10.128.0.3:15690/",
+        "sequencer": "ws://10.128.0.3:15691/ws",
+        "evm_target_relay": "ws://10.128.0.3:15692/{chain_id}/ws",
+        "evm_target_head_poll_seconds": 1,
+        "note": "New Ethereum deployment uses a private shared RPC relay; record this transport when comparing measurements."
+      },
+      "w1_source_view_rpc": "http://10.128.0.3:15690/",
+      "runtime_provenance": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/provenance.json"
+    },
+    {
+      "network": "mainnet",
+      "rpc_transport": {
+        "source_router": "http://10.128.0.3:15690/",
+        "source_chain_header": "1",
+        "description": "Shared read cache of Ethereum mainnet, identity checked before measurement"
+      },
+      "schema_version": 3,
+      "observation_mode": "websocket_subscription_deferred_validation",
+      "metric": "serial_t2_subscription_observed",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "ethereum",
+        "family": "evm",
+        "rpc": "http://10.128.0.3:15690/",
+        "ws": "wss://ethereum-rpc.publicnode.com",
+        "identity": "1",
+        "confirmation_policy": "finalized"
+      },
+      "destination": {
+        "name": "solana",
+        "family": "svm",
+        "identity": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+        "rpc": "https://solana-rpc.publicnode.com",
+        "ws": "wss://solana-rpc.publicnode.com",
+        "program": "HxnHoaqHEM1SSnx7sjKMb92c9MxTEeeoDYYE3xbB8h3E",
+        "account": "EhY4mVpA6ozTdrabcFNgDcMbZDnAiueQh9UC3oqGiq17",
+        "seq_id": "0x89d7055a4c987b959a02e18cfaaa6e7d76e82eadb0f101322fc8e3592cfb8825",
+        "acceptance_policy": "confirmed",
+        "timing_ws_endpoints": {
+          "destination_official": "wss://api.mainnet-beta.solana.com",
+          "destination_publicnode": "wss://solana-rpc.publicnode.com"
+        }
+      },
+      "sequence_backend": {
+        "role": "source_evm",
+        "chain_id": 1,
+        "rpc": "https://ethereum-rpc.publicnode.com",
+        "websocket": "wss://ethereum-rpc.publicnode.com"
+      },
+      "endpoint": "ws://10.128.0.5:15687/ws",
+      "lyquid_contract": "0x45cc82ca1d2fae6021b29bba4046586cb3983df2",
+      "lyquid_target": "0x7d67a4613a9823858017c269b5ec1d096761b73f",
+      "node_endpoints": [
+        "ws://10.128.0.5:15687/ws",
+        "ws://10.128.0.6:15687/ws",
+        "ws://10.128.0.7:15687/ws",
+        "ws://10.138.0.2:15687/ws",
+        "ws://10.138.0.3:15687/ws",
+        "ws://10.138.0.5:15687/ws",
+        "ws://10.154.0.2:15687/ws",
+        "ws://10.154.0.3:15687/ws",
+        "ws://10.156.0.2:15687/ws",
+        "ws://10.156.0.3:15687/ws",
+        "ws://10.156.0.4:15687/ws",
+        "ws://10.170.0.2:15687/ws",
+        "ws://10.170.0.3:15687/ws",
+        "ws://10.170.0.4:15687/ws",
+        "ws://10.148.0.2:15687/ws",
+        "ws://10.148.0.3:15687/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 180,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "evm_broadcast_concurrency": 100,
+      "timing_schema": 5,
+      "deployment_status": "draft_awaiting_epoch1",
+      "deployment_evidence": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/deployment-ready.json",
+      "ready_for_measurement": false,
+      "measurement_preflight_required": [
+        "fresh fee-payer balance budget",
+        "RPC subscription stability",
+        "observer clock synchronization"
+      ],
+      "runtime_transport": {
+        "source_reads": "http://10.128.0.3:15690/",
+        "sequencer": "ws://10.128.0.3:15691/ws",
+        "evm_target_relay": "ws://10.128.0.3:15692/{chain_id}/ws",
+        "evm_target_head_poll_seconds": 1,
+        "note": "New Ethereum deployment uses a private shared RPC relay; record this transport when comparing measurements."
+      },
+      "w1_source_view_rpc": "http://10.128.0.3:15690/",
+      "runtime_provenance": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/provenance.json"
+    }
+  ],
+  "scope": "Ethereum source five targets",
+  "business_messages_per_formal_lane": 100
+}

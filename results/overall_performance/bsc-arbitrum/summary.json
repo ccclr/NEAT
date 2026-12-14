@@ -1,0 +1,60 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "bsc",
+  "destination": "arbitrum",
+  "complete": true,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "arbitrum": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 6849.3067725,
+        "p95": 8027.8962015
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "bsc-arbitrum-w1-k100-node1-8vcpu-20261116T052826Z",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/bsc-arbitrum-w1-k100-node1-8vcpu-20261116T052826Z/arbitrum/samples.jsonl",
+      "samples_sha256": "57d56862c8b14711d5993ad111867232bf03c3ee34a0d75849b1922eb0a3d04b",
+      "summary": "batches/bsc-arbitrum-w1-k100-node1-8vcpu-20261116T052826Z/summary.json",
+      "clock_files": {
+        "before": "batches/bsc-arbitrum-w1-k100-node1-8vcpu-20261116T052826Z/arbitrum/clock-before.json",
+        "after": "batches/bsc-arbitrum-w1-k100-node1-8vcpu-20261116T052826Z/arbitrum/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "406af7b323f1e1541bb0a1f7667007dea9776c684b23c685bb5da2e946cfc9b6",
+  "evidence_paths_relative_to": "bsc-arbitrum",
+  "note": "单批 100 条全部验证。源采样和目标提交均经官方 RPC，认证请求实际峰值 69。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

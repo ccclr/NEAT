@@ -1,0 +1,85 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "route": "avalanche-ethereum",
+  "source": "avalanche",
+  "destination": "ethereum",
+  "complete": true,
+  "analysis_complete": true,
+  "results_closed_by_operator": false,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "selection": "finalized_live",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "committee_size": 16,
+  "threshold": 11,
+  "targets": {
+    "ethereum": {
+      "verified": 100,
+      "attempts": 100,
+      "excluded": 0,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 13637.039339265,
+        "min": 1832.250045,
+        "max": 37000.738832999996,
+        "p50": 12383.003948,
+        "p75": 18783.2331845,
+        "p90": 24282.5846795,
+        "p95": 27502.9098645,
+        "p99": 33410.498729
+      }
+    }
+  },
+  "t2_ms": {
+    "samples": 100,
+    "mean": 13637.039339265,
+    "min": 1832.250045,
+    "max": 37000.738832999996,
+    "p50": 12383.003948,
+    "p75": 18783.2331845,
+    "p90": 24282.5846795,
+    "p95": 27502.9098645,
+    "p99": 33410.498729
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "avalanche-live-blockhistory-retest-100-20261123",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "samples": "batches/avalanche-live-blockhistory-retest-100-20261123/ethereum/samples.jsonl",
+      "samples_sha256": "c244cca311d5d1440bc976230a4985a08465fd491b560019f70fc57e2e83289c",
+      "summary": "batches/avalanche-live-blockhistory-retest-100-20261123/summary.json",
+      "clock_files": {
+        "before": "batches/avalanche-live-blockhistory-retest-100-20261123/ethereum/clock-before.json",
+        "after": "batches/avalanche-live-blockhistory-retest-100-20261123/ethereum/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "b64e8dd960fe5f69b80207afcdd0073d2c18ad4748f0426f64e9a1d7c2044a2b",
+  "evidence_paths_relative_to": "avalanche-ethereum",
+  "target_fee": {
+    "unit": "wei",
+    "total": 2733197555720096,
+    "currency": "ETH",
+    "eth": "0.002733197555720096"
+  },
+  "note": "采用误删原目录后的 100 条实时重测；不与已丢失批次混合。",
+  "source_batch_summary_preserved": true,
+  "source_summary_quantiles": "Retained verbatim in the raw batch; formal quantiles recomputed by nearest_rank without changing sample T2 values."
+}

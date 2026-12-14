@@ -1,0 +1,89 @@
+{
+  "lanes": [
+    {
+      "network": "mainnet",
+      "rpc_transport": {
+        "source_router": "http://10.128.0.3:15590"
+      },
+      "schema_version": 5,
+      "observation_mode": "finalized_live",
+      "metric": "t2_proposer_received_to_destination_accepted",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "solana",
+        "family": "svm",
+        "rpc": "https://solana-rpc.publicnode.com",
+        "ws": "wss://solana-rpc.publicnode.com",
+        "identity": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+        "contract": "",
+        "authority": "",
+        "confirmations": null,
+        "confirmation_policy": "finalized",
+        "compute_unit_limit": 600000
+      },
+      "destination": {
+        "name": "base",
+        "family": "evm",
+        "rpc": "https://mainnet.base.org",
+        "ws": "wss://base-rpc.publicnode.com",
+        "verifier": "0xb9401043c90a172df26b883611ac36ddffc0fdac",
+        "identity": "8453",
+        "program": "",
+        "account": "",
+        "seq_id": "0x1195d06027b7347063f1598fd4a50e91160a3822637ce3d7ea02b314a3b833af",
+        "acceptance_policy": "included_success",
+        "signing_domain": "0xe8a2787d6baa412669a62ef9e4f7efaa84940870470b0ee2b8c9190635579d10",
+        "oracle_key": "0xbab6cfac3b276f73798728d639ddcf1e9db7ebbcceeaeab52121139e1785f052"
+      },
+      "sequence_backend": {
+        "rpc": "https://mainnet.base.org",
+        "websocket": "ws://10.128.0.3:15190/ws",
+        "chain_id": 8453,
+        "role": "destination_evm",
+        "block_time_seconds": null
+      },
+      "endpoint": "ws://10.128.0.5:15187/ws",
+      "lyquid_contract": "0x77c67c19e4dd627a7faea6c5af8e7ecd7f838c4c",
+      "lyquid_target": "0x3ff2c7c75b9d8f2a2435581964db668555904453",
+      "node_endpoints": [
+        "ws://10.128.0.5:15187/ws",
+        "ws://10.128.0.6:15187/ws",
+        "ws://10.128.0.7:15187/ws",
+        "ws://10.138.0.2:15187/ws",
+        "ws://10.138.0.3:15187/ws",
+        "ws://10.138.0.5:15187/ws",
+        "ws://10.154.0.2:15187/ws",
+        "ws://10.154.0.3:15187/ws",
+        "ws://10.156.0.2:15187/ws",
+        "ws://10.156.0.3:15187/ws",
+        "ws://10.156.0.4:15187/ws",
+        "ws://10.170.0.2:15187/ws",
+        "ws://10.170.0.3:15187/ws",
+        "ws://10.170.0.4:15187/ws",
+        "ws://10.148.0.2:15187/ws",
+        "ws://10.148.0.3:15187/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 180,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "git_commit": "63b71e2b44c503c0f7f3985ea17151f43d35d186",
+      "git_dirty": false,
+      "versions": {
+        "shaker": "shaker 0.8.0-dev+42dc968",
+        "forge": "forge Version: 1.7.1\nCommit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8\nBuild Timestamp: 2026-05-08T07:50:55.527285345Z (1778226655)\nBuild Profile: dist",
+        "cast": "cast Version: 1.7.1\nCommit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8\nBuild Timestamp: 2026-05-08T07:50:55.527285345Z (1778226655)\nBuild Profile: dist",
+        "guest_image": "0xbc5f9c676cced3420d41dc079ad0b97f757dbf582fc73c505d944d6d1a79bc22",
+        "lyquor": "__    _  _   __   _  _   __  ____    _o/_\n    (..)  (.\\/.) /  \\ / )( \\ /  \\(  _ \\   \\##/\n    /.(_/\\ )../ (  O )) \\/ ((  O ))   /    ||\n    \\..../(../te \\__\\)\\____/ \\__/(__\\_)um _||_         \n\n    Version:                 0.8.0-dev+63b71e2\n    =========================================\n\nlyquor-node 0.8.0-dev+63b71e2"
+      },
+      "evm_broadcast_concurrency": 100,
+      "timing_schema": 5
+    }
+  ],
+  "timing": "finalized_live",
+  "source_timeout": 300.0
+}

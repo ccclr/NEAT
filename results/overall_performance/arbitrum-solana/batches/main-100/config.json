@@ -1,0 +1,79 @@
+{
+  "lanes": [
+    {
+      "network": "mainnet",
+      "rpc_transport": {
+        "source_router": "http://10.128.0.3:15590/"
+      },
+      "schema_version": 3,
+      "observation_mode": "websocket_subscription_deferred_validation",
+      "metric": "serial_t2_subscription_observed",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "arbitrum",
+        "family": "evm",
+        "rpc": "https://arb1.arbitrum.io/rpc",
+        "ws": "wss://arbitrum-one-rpc.publicnode.com",
+        "identity": "42161",
+        "confirmation_policy": "finalized"
+      },
+      "destination": {
+        "name": "solana",
+        "family": "svm",
+        "identity": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+        "rpc": "https://solana-rpc.publicnode.com",
+        "ws": "wss://api.mainnet-beta.solana.com",
+        "program": "HxnHoaqHEM1SSnx7sjKMb92c9MxTEeeoDYYE3xbB8h3E",
+        "account": "4khY17QpEypHgRNuPf7DUb4evELHQtSQGh1KCBoRrTsu",
+        "seq_id": "0xd636375fa6deeaadf3cc07196a7387b139aebf4c67640079006dcd0b2c95a462",
+        "acceptance_policy": "confirmed",
+        "timing_ws_endpoints": {
+          "destination_official": "wss://api.mainnet-beta.solana.com",
+          "destination_publicnode": "wss://solana-rpc.publicnode.com"
+        },
+        "timing_ws_journal": "/home/ccclr0302/neat-fourchain/results/timing-v5-20261115/arbitrum-solana/batches/main-100/solana/raw-notifications.jsonl"
+      },
+      "sequence_backend": {
+        "role": "source_evm",
+        "chain_id": 42161,
+        "rpc": "https://arb1.arbitrum.io/rpc",
+        "websocket": "wss://arbitrum-one-rpc.publicnode.com"
+      },
+      "endpoint": "ws://10.128.0.5:15287/ws",
+      "lyquid_contract": "0x5face3c5ec0a6e552a6c27947f32880059cc5bec",
+      "lyquid_target": "0x7d67a4613A9823858017c269b5EC1D096761b73F",
+      "node_endpoints": [
+        "ws://10.128.0.5:15287/ws",
+        "ws://10.128.0.6:15287/ws",
+        "ws://10.128.0.7:15287/ws",
+        "ws://10.138.0.2:15287/ws",
+        "ws://10.138.0.3:15287/ws",
+        "ws://10.138.0.5:15287/ws",
+        "ws://10.154.0.2:15287/ws",
+        "ws://10.154.0.3:15287/ws",
+        "ws://10.156.0.2:15287/ws",
+        "ws://10.156.0.3:15287/ws",
+        "ws://10.156.0.4:15287/ws",
+        "ws://10.170.0.2:15287/ws",
+        "ws://10.170.0.3:15287/ws",
+        "ws://10.170.0.4:15287/ws",
+        "ws://10.148.0.2:15287/ws",
+        "ws://10.148.0.3:15287/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 180,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "evm_broadcast_concurrency": 100,
+      "deployment_status": "epoch1_ready_unmeasured",
+      "deployment_evidence": "/home/ccclr0302/neat-fourchain/upgrades/arbitrum-solana/first-epoch-ready.json",
+      "w1_source_view_rpc": "http://10.128.0.3:15590/"
+    }
+  ],
+  "timing": "finalized_live",
+  "source_timeout": 1200.0
+}

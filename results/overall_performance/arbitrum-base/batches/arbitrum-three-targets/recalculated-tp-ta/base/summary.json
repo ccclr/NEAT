@@ -1,0 +1,90 @@
+{
+  "source": "arbitrum",
+  "destination": "base",
+  "verified_with_first_tP": 100,
+  "requested": 100,
+  "complete": true,
+  "t2_ms": {
+    "n": 100,
+    "mean": 2413.45388005,
+    "p50": 1402.8426855,
+    "p95": 10301.0422665,
+    "minimum": 1166.9298585000001,
+    "maximum": 19755.1508545
+  },
+  "t2_lower_ms": {
+    "n": 100,
+    "mean": 2396.46047521,
+    "p50": 1385.83099,
+    "p95": 10284.030571,
+    "minimum": 1149.918163,
+    "maximum": 19738.139159
+  },
+  "t2_upper_ms": {
+    "n": 100,
+    "mean": 2430.44728489,
+    "p50": 1419.854381,
+    "p95": 10318.053962,
+    "minimum": 1183.941554,
+    "maximum": 19772.16255
+  },
+  "causal_lower_ms": {
+    "n": 100,
+    "mean": 1602.4891493,
+    "p50": 575.946079,
+    "p95": 9802.89632,
+    "minimum": 398.738364,
+    "maximum": 19271.435754
+  },
+  "causal_upper_ms": {
+    "n": 100,
+    "mean": 2444.31341965,
+    "p50": 1434.706229,
+    "p95": 10346.524262,
+    "minimum": 1188.226384,
+    "maximum": 19781.159757
+  },
+  "tF_to_tP_ms": {
+    "n": 100,
+    "mean": 103796.18196716,
+    "p50": 114669.6936765,
+    "p95": 206371.6936765,
+    "minimum": 1141.6936764999991,
+    "maximum": 212065.69367650003
+  },
+  "max_calibration_half_width_ms": 17.011695500001224,
+  "excluded": [],
+  "raw_samples_sha256": "92f8a3fd1662212cf3f1290eb55254d32098453792ffc7a59ac4dc5168cfbad6",
+  "raw_summary_sha256": "f0509a2b501166b26294ea48ab521507a0f8316deba4db6c2c21c92fd264026e",
+  "output": "/home/ccclr0302/neat-fourchain/results/timing-v5-20261115/arbitrum-three-targets/recalculated-tp-ta/base",
+  "clock_probes": {
+    "before": {
+      "request": {
+        "monotonic_ns": 20290420270986,
+        "unix_ns": 1794749671738270084
+      },
+      "response": {
+        "monotonic_ns": 20290450006026,
+        "unix_ns": 1794749671768005894
+      },
+      "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "node_unix_ms": 1794749671765,
+      "offset_lower_ns": -1794729381345729014,
+      "offset_upper_ns": -1794729381314993974
+    },
+    "after": {
+      "request": {
+        "monotonic_ns": 20634152982635,
+        "unix_ns": 1794750015470981773
+      },
+      "response": {
+        "monotonic_ns": 20634183288784,
+        "unix_ns": 1794750015501288562
+      },
+      "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "node_unix_ms": 1794750015500,
+      "offset_lower_ns": -1794729381348017365,
+      "offset_upper_ns": -1794729381316711216
+    }
+  }
+}

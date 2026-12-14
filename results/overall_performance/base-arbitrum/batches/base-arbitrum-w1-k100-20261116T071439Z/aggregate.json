@@ -1,0 +1,79 @@
+{
+  "verified": 100,
+  "cohorts": [
+    {
+      "source": "base",
+      "destination": "arbitrum",
+      "batch": "base-arbitrum-w1-k100-20261116T071439Z",
+      "role": "primary",
+      "requested": 100,
+      "workers": 100,
+      "source_samples": 52,
+      "attempted_rows": 52,
+      "verified": 51,
+      "statuses": {
+        "verified": 51,
+        "failed": 1
+      },
+      "t2_ms": {
+        "samples": 51,
+        "p50": 1638.535791,
+        "p95": 1816.934567
+      },
+      "run_complete": false,
+      "sampling_error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "summary": "base-arbitrum-w1-k100-20261116T071439Z/summary.json",
+      "samples": "base-arbitrum-w1-k100-20261116T071439Z/arbitrum/samples.jsonl",
+      "samples_sha256": "a8361b3f3148a19d8759b835b1b7bffafb626ea8893399bccadc886ce1d2110f",
+      "reconciliation": []
+    },
+    {
+      "source": "base",
+      "destination": "arbitrum",
+      "batch": "base-arbitrum-w1-k100-20261116T071439Z-supplement-49",
+      "role": "supplement",
+      "requested": 49,
+      "workers": 100,
+      "source_samples": 49,
+      "attempted_rows": 49,
+      "verified": 49,
+      "statuses": {
+        "verified": 49
+      },
+      "t2_ms": {
+        "samples": 49,
+        "p50": 1594.8225585,
+        "p95": 1789.094615
+      },
+      "run_complete": true,
+      "sampling_error": null,
+      "summary": "base-arbitrum-w1-k100-20261116T071439Z-supplement-49/summary.json",
+      "samples": "base-arbitrum-w1-k100-20261116T071439Z-supplement-49/arbitrum/samples.jsonl",
+      "samples_sha256": "0110029554fa0441b3e522e59a04142136c684163b1976257f570e431740a944",
+      "reconciliation": []
+    }
+  ],
+  "initial_100_all_successful": false,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 100,
+    "p50": 1608.5429675,
+    "p95": 1800.0337485
+  },
+  "fee_wei": 382787753822000,
+  "fee_eth": 0.000382787753822,
+  "nonce_range": [
+    262,
+    361
+  ],
+  "nonces_contiguous": true,
+  "peak_attestation_calls": 10,
+  "certification_ms": {
+    "p50": 1091,
+    "p95": 1177
+  },
+  "submit_rpc_ms": {
+    "p50": 383.631529,
+    "p95": 499.590233
+  }
+}

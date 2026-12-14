@@ -1,0 +1,28 @@
+{
+  "source": "solana",
+  "unit": "lyquor-neat-ethereum-mainnet.service",
+  "nodes": [
+    "node1",
+    "node2",
+    "node3",
+    "node5",
+    "node6",
+    "node7",
+    "node8",
+    "node9",
+    "node11",
+    "node12",
+    "node13",
+    "node14",
+    "node15",
+    "node16",
+    "node17",
+    "node18"
+  ],
+  "fresh_replay": true,
+  "existing_databases_preserved": true,
+  "new_data_directory_template": "/var/lib/lyquor-perf/neat-solana-eth-{node}-drpc-blockhistory-10-20261124",
+  "changes_to_other_source_services": false,
+  "applied": true,
+  "applied_at_unix": 1795500672.0722551
+}

@@ -1,0 +1,35 @@
+{
+  "at_unix": 1795502754.148411,
+  "batch": "base-live-drpc-blockhistory-100-20261124",
+  "messages": 100,
+  "selection": "finalized_live",
+  "broadcast_provider": "eth.drpc.org",
+  "priority_fee_mode": "block_history",
+  "priority_fee_floor_wei": 10000000,
+  "base_fee_wei": 62932344,
+  "quoted_tip_wei": 10000000,
+  "fee_cap_wei": 135864688,
+  "gas_limit": 214336,
+  "balance_wei": 13256073930945366,
+  "reserve_wei": 2912069376716800,
+  "start_nonce": 1475,
+  "budget_sufficient": true,
+  "nodes_required": 16,
+  "threshold": 11,
+  "committee_validation_pending_node_start": true,
+  "additional_transactions_sent": 0,
+  "observer_tests_reused_identical_code": true,
+  "budget_recheck_before_first_live_delivery": true,
+  "source_heads": {
+    "latest": {
+      "number": 61561892,
+      "hash": "0xd66173607958b69ccb6de85590c45371451a94223dab2fd690f2517688120fcf",
+      "timestamp": 1795502754
+    },
+    "finalized": {
+      "number": 61556246,
+      "hash": "0x2f1ca8f62fdc3ba0719f414c2e87208616044600904042085ed0a80b20c747e3",
+      "timestamp": 1795501624
+    }
+  }
+}

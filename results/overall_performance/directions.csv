@@ -1,0 +1,31 @@
+source,destination,status,quota,verified,t2_samples,t2_p50_ms,t2_p95_ms,batch_success_counts,source_batches,other_batches,artifact,note
+arbitrum,avalanche,complete_with_supplement,100,100,100,2557.2740575,13302.2817875,69+31,arbitrum-three-targets | arbitrum-avalanche-supplement,,arbitrum-avalanche/summary.json,初批 69 条，补测 31 条。初批另有 11 条未验证交付、1 条取消、19 条未派发。
+arbitrum,base,complete_single_batch,100,100,100,1402.8426855,10301.0422665,100,arbitrum-three-targets,,arbitrum-base/summary.json,
+arbitrum,bsc,complete_single_batch,100,100,100,1720.5836945,10580.5036095,100,arbitrum-three-targets,,arbitrum-bsc/summary.json,
+arbitrum,ethereum,complete_single_batch,100,100,100,12554.403996000001,25882.045815999998,100,arbitrum-live-blockhistory-100-20261123,,arbitrum-ethereum/summary.json,单批 100 条实时 finalized 样本，16 节点、11/16 阈值；采用 BlockHistory 首次报价。
+arbitrum,solana,complete_single_batch,100,100,100,1670.2934639999999,2013.80555,100,,,arbitrum-solana/summary.json,
+avalanche,arbitrum,complete_single_batch,100,100,100,1796.0800924999999,2131.1401530000003,100,avalanche-arbitrum-w1-k100-20261116T060139Z,,avalanche-arbitrum/summary.json,单批 100 条全部验证。认证请求实际峰值 5。
+avalanche,base,complete_single_batch,100,100,100,1829.1265245,2025.9256624999998,100,avalanche-base-w1-k100-20261116T061827Z,,avalanche-base/summary.json,单批 100 条全部验证。认证请求实际峰值 7。
+avalanche,bsc,complete_single_batch,100,100,100,2065.628603,2312.14288,100,avalanche-bsc-w1-k100-20261116T053921Z,,avalanche-bsc/summary.json,单批 100 条全部验证。认证请求实际峰值 4。
+avalanche,ethereum,complete_single_batch,100,100,100,12383.003948,27502.9098645,100,avalanche-live-blockhistory-retest-100-20261123,,avalanche-ethereum/summary.json,采用误删原目录后的 100 条实时重测；不与已丢失批次混合。
+avalanche,solana,complete_single_batch,100,100,100,3048.7212175,3512.375465,100,,,avalanche-solana/summary.json,
+base,arbitrum,complete_with_supplement,100,100,100,1608.5429675,1800.0337485,51+49,base-arbitrum-w1-k100-20261116T071439Z | base-arbitrum-w1-k100-20261116T071439Z-supplement-49,,base-arbitrum/summary.json,主批 51 条成功后源采样遇 HTTP 429。补测 49 条全部成功。合计 100 条，实际认证峰值 10。
+base,avalanche,complete_single_batch,100,100,100,2763.909114,10414.3017,100,base-avalanche-w1-k100-20261116T064811Z,,base-avalanche/summary.json,单批 100 条全部验证。认证请求实际峰值 10。
+base,bsc,complete_single_batch,100,100,100,1755.818389,2004.287399,100,base-bsc-w1-k100-20261116T063757Z,,base-bsc/summary.json,单批 100 条全部验证。认证请求实际峰值 9。
+base,ethereum,closed_with_exclusions,100,94,94,11067.7279435,14432.0978015,94,base-live-drpc-blockhistory-100-20261124,,base-ethereum/summary.json,100 条实时样本中 94 条核验成功；6 条已签名但广播未确认，按用户要求排除并结束，未重播、未补测。延迟统计仅含 94 条成功样本。
+base,solana,closed_below_quota,100,90,90,5634.7035075,8958.1092265,90,main-100 | supplement-epoch2-15 | supplement-epoch2-makeup21,,base-solana/summary.json,既有方向保留 90 条有效样本，原 summary 标记由用户结束；本次不补测、不修改。
+bsc,arbitrum,complete_single_batch,100,100,100,6849.3067725,8027.8962015,100,bsc-arbitrum-w1-k100-node1-8vcpu-20261116T052826Z,,bsc-arbitrum/summary.json,单批 100 条全部验证。源采样和目标提交均经官方 RPC，认证请求实际峰值 69。
+bsc,avalanche,complete_with_supplement,100,100,100,3928.4881614999995,7532.796860500001,89+11,bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z | bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z-supplement-11,,bsc-avalanche/summary.json,以保留的 8 vCPU 复测为主表证据，主批 89 条和补测 11 条合并。旧完整批次的原始文件已不在此目录。
+bsc,base,complete_single_batch,100,100,100,1387.102593,1577.274328,100,bsc-base,,bsc-base/summary.json,原始单批 100 条。
+bsc,ethereum,complete_single_batch,100,100,100,10017.593700000001,14574.009451,100,bsc-live-blockhistory-100-20261123,,bsc-ethereum/summary.json,单批 100 条实时 finalized 样本，16 节点、11/16 阈值；采用 BlockHistory 首次报价。
+bsc,solana,complete_single_batch,100,100,100,2306.9845765,2751.8498765,100,,,bsc-solana/summary.json,
+ethereum,arbitrum,complete_single_batch,100,100,100,3542.1509395,5708.193283500001,100,formal-100,,ethereum-arbitrum/summary.json,Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。
+ethereum,avalanche,closed_with_exclusions,100,92,92,4895.3087749999995,7318.877076,92,formal-100,,ethereum-avalanche/summary.json,原始 100 次尝试，92 条有效；8 条手续费读取 HTTP 429 按用户要求排除，3 笔恢复交易亦不计入正式统计。
+ethereum,base,complete_single_batch,100,100,100,3340.173245,7033.401554,100,formal-100,,ethereum-base/summary.json,Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。
+ethereum,bsc,complete_single_batch,100,100,100,3618.317395,6084.776035999999,100,formal-100,,ethereum-bsc/summary.json,Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。
+ethereum,solana,complete_single_batch,100,100,100,3601.97634,5867.95614,100,formal-100,,ethereum-solana/summary.json,Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。
+solana,arbitrum,complete_single_batch,100,100,100,2194.0175435,2836.0293385,100,proxy-concurrent-replay-100,,solana-arbitrum/summary.json,Concurrent proxy rerun after independent state replay; 100 verified.
+solana,avalanche,complete_single_batch,100,100,100,3841.211849,9467.91188,100,proxy-concurrent-replay-100,,solana-avalanche/summary.json,Concurrent proxy rerun after independent state replay; 100 verified.
+solana,base,complete_single_batch,100,100,100,9295.840092999999,9617.804489999999,100,official-first-100,,solana-base/summary.json,"Official-first rerun; 100 verified; node1 state replay before measurement; UPC DEBUG disabled, submitter DEBUG enabled; 19 official broadcasts and 81 Alchemy fallbacks after HTTP 429; clock calibration half-width about 233 ms."
+solana,bsc,complete_single_batch,100,100,100,6654.1517415,7837.2967105,100,official-first-100,,solana-bsc/summary.json,Official-first rerun; 100 verified; submitter DEBUG enabled; all 100 broadcasts succeeded via official RPC.
+solana,ethereum,complete_single_batch,100,100,100,15379.1157565,16517.4755145,100,solana-live-drpc-blockhistory-10-20261124,,solana-ethereum/summary.json,实时采样 10+90 两段合计 100 条；分别保留采样边界和时钟校准，未重新校准或重复计数。

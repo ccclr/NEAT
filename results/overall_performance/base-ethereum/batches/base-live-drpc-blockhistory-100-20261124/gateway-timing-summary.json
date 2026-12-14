@@ -1,0 +1,65 @@
+{
+  "samples": 100,
+  "verified": 94,
+  "unique_transactions": 94,
+  "matched": 94,
+  "clock_offset_ns": [
+    -11936205,
+    -10204316
+  ],
+  "selection": "finalized_live",
+  "gateway_event": "entry into gateway send handler after JSON decoding",
+  "sender_event": "before client eth_sendRawTransaction request",
+  "metrics": {
+    "submission_call_to_gateway_ms": {
+      "n": 94,
+      "p50": 535.5747395000001,
+      "p95": 1549.233407
+    },
+    "proposer_to_submit_ms": {
+      "n": 94,
+      "p50": 926.8479609999999,
+      "p95": 1080.844457
+    },
+    "prepare_ms": {
+      "n": 94,
+      "p50": 515.3407024999999,
+      "p95": 1536.428826
+    },
+    "allocation_to_send_ms": {
+      "n": 94,
+      "p50": 7.101974500000001,
+      "p95": 7.935696
+    },
+    "send_to_gateway_estimate_ms": {
+      "n": 94,
+      "p50": -0.014217500000000001,
+      "p95": 4.5097045
+    },
+    "gateway_hash_ms": {
+      "n": 94,
+      "p50": 9.983888000533625,
+      "p95": 34.75994500058732
+    },
+    "gateway_queue_ms": {
+      "n": 94,
+      "p50": 0.1074700003300677,
+      "p95": 0.20709999989776406
+    },
+    "provider_rpc_ms": {
+      "n": 94,
+      "p50": 76.5637880003851,
+      "p95": 101.43749399958324
+    },
+    "gateway_to_accepted_observation_ms": {
+      "n": 94,
+      "p50": 9417.604462,
+      "p95": 12828.633675
+    },
+    "t2_ms": {
+      "n": 94,
+      "p50": 11096.903472999998,
+      "p95": 14432.0978015
+    }
+  }
+}

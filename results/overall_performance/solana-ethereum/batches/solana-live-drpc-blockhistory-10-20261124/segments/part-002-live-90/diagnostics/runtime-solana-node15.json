@@ -1,0 +1,17 @@
+{
+  "source": "solana",
+  "node": "node15",
+  "unit": "lyquor-neat-ethereum-mainnet.service",
+  "previous_binary": "/var/lib/lyquor-perf/neat-bsc-mainnet-04ee0fa4/lyquor-63b71e2b",
+  "binary": "/var/lib/lyquor-perf/neat-bsc-mainnet-04ee0fa4/lyquor-63b71e2b",
+  "binary_sha256": "4e6b7873310b5f34f1c9273cb9aa8f9b2aef74a0f6572f5c62409135a4107406",
+  "original_config": "/var/lib/lyquor-perf/neat-solana-eth-node15-drpc-blockhistory-10-20261123/node.json",
+  "original_config_sha256": "35a3833667861ef13816addb1a4ed1a42a3a696000b660d4283fbc6a7414a477",
+  "config": "/var/lib/lyquor-perf/neat-solana-eth-node15-drpc-blockhistory-10-20261124/node.json",
+  "original_database_preserved": true,
+  "fresh": true,
+  "pin": "Lyquid-h7zmpr23twhsujbvlamwjw3gqvkzarctkcsqa@1",
+  "override": "/etc/systemd/system/lyquor-neat-ethereum-mainnet.service.d/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz-blockhistory-active.conf",
+  "previous_override": "[Service]\nWorkingDirectory=/var/lib/lyquor-perf/neat-solana-eth-node15-drpc-blockhistory-10-20261123\nExecStart=\nExecStart=/var/lib/lyquor-perf/neat-bsc-mainnet-04ee0fa4/lyquor-63b71e2b --config /var/lib/lyquor-perf/neat-solana-eth-node15-drpc-blockhistory-10-20261123/node.json\n",
+  "transactions_sent": 0
+}

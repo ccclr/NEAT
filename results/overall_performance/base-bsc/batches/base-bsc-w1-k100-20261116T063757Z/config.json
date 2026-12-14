@@ -1,0 +1,87 @@
+{
+  "lanes": [
+    {
+      "network": "mainnet",
+      "rpc_transport": null,
+      "schema_version": 3,
+      "observation_mode": "websocket_subscription_deferred_validation",
+      "metric": "serial_t2_subscription_observed",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "base",
+        "family": "evm",
+        "rpc": "https://base-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY",
+        "ws": "wss://base-rpc.publicnode.com",
+        "identity": "8453",
+        "contract": "",
+        "authority": "",
+        "confirmations": null,
+        "confirmation_policy": "finalized",
+        "gas_price_floor_wei": 0,
+        "gas_estimation_block": "automatic"
+      },
+      "destination": {
+        "name": "bsc",
+        "family": "evm",
+        "rpc": "https://bsc-rpc.publicnode.com",
+        "ws": "wss://bsc-rpc.publicnode.com",
+        "verifier": "0x3a6540f517bb8f0c285e593c0dde09788b83644a",
+        "identity": "56",
+        "program": "",
+        "account": "",
+        "seq_id": "0x1195d06027b7347063f1598fd4a50e91160a3822637ce3d7ea02b314a3b833af",
+        "acceptance_policy": "included_success",
+        "signing_domain": "0xd2f8e56fc7049aae3835fa0d507def44c815d9e017eab06dfd2cba747ee53729",
+        "oracle_key": "0x3e448a1a281efa42082c200bee22c2beb487640c555eddc42e3a97a960f3e7fc"
+      },
+      "sequence_backend": {
+        "rpc": "https://mainnet.base.org",
+        "websocket": "wss://base-rpc.publicnode.com",
+        "chain_id": 8453,
+        "role": "source_evm",
+        "block_time_seconds": null
+      },
+      "endpoint": "ws://10.128.0.5:15187/ws",
+      "lyquid_contract": "0xe474481df49837fc61a3b320dc3d2f0441f6aefb",
+      "lyquid_target": "0x7d67a4613A9823858017c269b5EC1D096761b73F",
+      "node_endpoints": [
+        "ws://10.128.0.5:15187/ws",
+        "ws://10.128.0.6:15187/ws",
+        "ws://10.128.0.7:15187/ws",
+        "ws://10.138.0.2:15187/ws",
+        "ws://10.138.0.3:15187/ws",
+        "ws://10.138.0.5:15187/ws",
+        "ws://10.154.0.2:15187/ws",
+        "ws://10.154.0.3:15187/ws",
+        "ws://10.156.0.2:15187/ws",
+        "ws://10.156.0.3:15187/ws",
+        "ws://10.156.0.4:15187/ws",
+        "ws://10.170.0.2:15187/ws",
+        "ws://10.170.0.3:15187/ws",
+        "ws://10.170.0.4:15187/ws",
+        "ws://10.148.0.2:15187/ws",
+        "ws://10.148.0.3:15187/ws"
+      ],
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "warmup": 0,
+      "timeout": 90.0,
+      "message_topic": "0xaaa5b0a984c6a3c96892fc0549531451cd91f20945726773e7dfc8138758725e",
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "git_commit": "b1aa414527956b01f6e9bf3d06a1dee4b56dce61",
+      "git_dirty": false,
+      "versions": {
+        "lyquor": "lyquor-node 0.8.0-dev+b1aa414",
+        "shaker": "shaker 0.8.0-dev+42dc968",
+        "forge": "forge Version: 1.7.1\nCommit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8\nBuild Timestamp: 2026-05-08T07:50:55.527285345Z (1778226655)\nBuild Profile: dist",
+        "cast": "cast Version: 1.7.1\nCommit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8\nBuild Timestamp: 2026-05-08T07:50:55.527285345Z (1778226655)\nBuild Profile: dist"
+      },
+      "evm_broadcast_concurrency": 100,
+      "w1_trace_transport": "ws"
+    }
+  ],
+  "timing": "finalized_live",
+  "source_timeout": 3600.0
+}

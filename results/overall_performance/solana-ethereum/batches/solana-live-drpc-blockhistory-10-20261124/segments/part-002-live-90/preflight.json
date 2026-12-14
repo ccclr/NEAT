@@ -1,0 +1,53 @@
+{
+  "ready": true,
+  "at_unix": 1795501331.8455226,
+  "verified_nodes": 16,
+  "threshold": 11,
+  "diagnostic_certificates": 2,
+  "transactions_sent": 0,
+  "start_nonce": 1385,
+  "full_state_check_after_diagnostic_signing": true,
+  "balance_wei": 14604699167941590,
+  "quoted_tip_wei": 11742612,
+  "fee_cap_wei": 129112754,
+  "reserve_wei": 2505141196545960,
+  "gas_limit": 215586,
+  "health": {
+    "ready": true,
+    "chain_id": 1,
+    "head": "0x19419f4",
+    "subscribers": 0,
+    "broadcast_provider_host": "eth.drpc.org",
+    "read_provider_hosts": [
+      "eth.drpc.org",
+      "ethereum-rpc.publicnode.com"
+    ],
+    "broadcast_retry": false,
+    "identical_raw_replay": true,
+    "broadcast_limit": 100,
+    "priority_fee_floor_wei": 10000000,
+    "priority_fee_mode": "block_history",
+    "priority_fee_quote": {
+      "event": "priority_fee_quote",
+      "algorithm": "chainlink_block_history",
+      "head_number": 26483188,
+      "head_hash": "0x450ad7cd3fc9d85153fb7042295c8d9d2c970dba4a9d8c75a3b782d7b286bafa",
+      "window_first": 26483184,
+      "window_last": 26483187,
+      "sampled_hashes_newest_first": [
+        "0x3947b216b47234b299153498e6865c597a5bc70d69037a7f5fcb0e6a44d7bca4",
+        "0x979c7b6a4dc2a30058fd714ef0bc4da7212c9e8a3e3a736bb4bf9053781ab368",
+        "0xddd9ec66490c4780d6aca144d89238f8320b165c9aeb6ea25533e451256005b6",
+        "0xc9242a79d86ff1eb92444b5652ae257527c3042f92fe7feca16ef0377ac972f9"
+      ],
+      "block_delay": 1,
+      "history_size": 4,
+      "percentile": 50,
+      "usable_transactions": 1218,
+      "market_p50_wei": 11742612,
+      "floor_wei": 10000000,
+      "priority_fee_wei": 11742612,
+      "quoted_at_unix": 1795501309.153615
+    }
+  }
+}

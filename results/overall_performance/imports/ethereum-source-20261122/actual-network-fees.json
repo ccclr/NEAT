@@ -1,0 +1,45 @@
+{
+  "scope": "Nov 22 first epochs, 25 successful trials, 492 verified formal submissions, and three separately excluded recovery transactions; previous deployment and cloud costs excluded",
+  "fees": {
+    "bsc": {
+      "unit": "wei",
+      "first_epoch": 56274050000000,
+      "trial": 46575550000000,
+      "formal": 931552400000000,
+      "total": 1034402000000000
+    },
+    "base": {
+      "unit": "wei",
+      "first_epoch": 6753030000000,
+      "trial": 5849311958431,
+      "formal": 114266052637644,
+      "total": 126868394596075
+    },
+    "arbitrum": {
+      "unit": "wei",
+      "first_epoch": 22685970940000,
+      "trial": 19044263524000,
+      "formal": 381614715014000,
+      "total": 423344949478000
+    },
+    "avalanche": {
+      "unit": "wei",
+      "first_epoch": 8440927668818550,
+      "trial": 6986422639728450,
+      "formal": 128781342291603077,
+      "total": 148913065548525441,
+      "recovery_excluded_from_formal": 4704372948375364
+    },
+    "solana": {
+      "unit": "lamports",
+      "first_epoch": 60000,
+      "trial": 300000,
+      "formal": 6000000,
+      "total": 6360000
+    },
+    "ethereum_source_confirmations": {
+      "unit": "wei",
+      "total": 41336915788810
+    }
+  }
+}

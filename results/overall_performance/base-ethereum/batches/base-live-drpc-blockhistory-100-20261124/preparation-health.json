@@ -1,0 +1,38 @@
+{
+  "ready": true,
+  "chain_id": 1,
+  "head": "0x1941a6c",
+  "subscribers": 0,
+  "broadcast_provider_host": "eth.drpc.org",
+  "read_provider_hosts": [
+    "eth.drpc.org",
+    "ethereum-rpc.publicnode.com"
+  ],
+  "broadcast_retry": false,
+  "identical_raw_replay": true,
+  "broadcast_limit": 100,
+  "priority_fee_floor_wei": 10000000,
+  "priority_fee_mode": "block_history",
+  "priority_fee_quote": {
+    "event": "priority_fee_quote",
+    "algorithm": "chainlink_block_history",
+    "head_number": 26483308,
+    "head_hash": "0x14267966446f4556bd34a9434c8bccb4420ef603cc68865fb23c14477364c321",
+    "window_first": 26483304,
+    "window_last": 26483307,
+    "sampled_hashes_newest_first": [
+      "0x347bc5ae1174f028cc29a2bb427c454ff4a9bb5e5b36bceab42aa50d2f840102",
+      "0x21d9f4f66dbe3bd6a880056db632d02b11884df1eeedfc07bed165e33ced550f",
+      "0x041786eb1c3179de8b61394e737d4bc663fdbaa3c02c1f5ae8903fd0dbc613a9",
+      "0x94d894cb4139e5d4234c49ae1b3a61cbc6255b391e05aadf0ce20732c248fd07"
+    ],
+    "block_delay": 1,
+    "history_size": 4,
+    "percentile": 50,
+    "usable_transactions": 1229,
+    "market_p50_wei": 2139269,
+    "floor_wei": 10000000,
+    "priority_fee_wei": 10000000,
+    "quoted_at_unix": 1795502750.749058
+  }
+}

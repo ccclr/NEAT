@@ -1,0 +1,60 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "avalanche",
+  "destination": "arbitrum",
+  "complete": true,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "arbitrum": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1796.0800924999999,
+        "p95": 2131.1401530000003
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "avalanche-arbitrum-w1-k100-20261116T060139Z",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/avalanche-arbitrum-w1-k100-20261116T060139Z/arbitrum/samples.jsonl",
+      "samples_sha256": "46205b2b6cef7b81d0c8bafceb52bbcaa0e53abd52a1af1328757173c63d11b0",
+      "summary": "batches/avalanche-arbitrum-w1-k100-20261116T060139Z/summary.json",
+      "clock_files": {
+        "before": "batches/avalanche-arbitrum-w1-k100-20261116T060139Z/arbitrum/clock-before.json",
+        "after": "batches/avalanche-arbitrum-w1-k100-20261116T060139Z/arbitrum/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "617870f36887c88ddb543a8390347af507874b5f48e35f130eee4422424fc5c8",
+  "evidence_paths_relative_to": "avalanche-arbitrum",
+  "note": "单批 100 条全部验证。认证请求实际峰值 5。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

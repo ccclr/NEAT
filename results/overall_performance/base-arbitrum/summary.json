@@ -1,0 +1,81 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "base",
+  "destination": "arbitrum",
+  "complete": true,
+  "status": "complete_with_supplement",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "arbitrum": {
+      "verified": 100,
+      "attempts": 101,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1608.5429675,
+        "p95": 1800.0337485
+      }
+    }
+  },
+  "batch_success_counts": [
+    51,
+    49
+  ],
+  "cohorts": [
+    {
+      "batch": "base-arbitrum-w1-k100-20261116T071439Z",
+      "role": "primary",
+      "verified": 51,
+      "attempted_rows": 52,
+      "statuses": {
+        "verified": 51,
+        "failed": 1
+      },
+      "requested": 100,
+      "sampling_error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "samples": "batches/base-arbitrum-w1-k100-20261116T071439Z/arbitrum/samples.jsonl",
+      "samples_sha256": "a8361b3f3148a19d8759b835b1b7bffafb626ea8893399bccadc886ce1d2110f",
+      "summary": "batches/base-arbitrum-w1-k100-20261116T071439Z/summary.json",
+      "clock_files": {
+        "before": "batches/base-arbitrum-w1-k100-20261116T071439Z/arbitrum/clock-before.json",
+        "after": "batches/base-arbitrum-w1-k100-20261116T071439Z/arbitrum/clock-after.json"
+      }
+    },
+    {
+      "batch": "base-arbitrum-w1-k100-20261116T071439Z-supplement-49",
+      "role": "supplement",
+      "verified": 49,
+      "attempted_rows": 49,
+      "statuses": {
+        "verified": 49
+      },
+      "requested": 49,
+      "sampling_error": null,
+      "samples": "batches/base-arbitrum-w1-k100-20261116T071439Z-supplement-49/arbitrum/samples.jsonl",
+      "samples_sha256": "0110029554fa0441b3e522e59a04142136c684163b1976257f570e431740a944",
+      "summary": "batches/base-arbitrum-w1-k100-20261116T071439Z-supplement-49/summary.json",
+      "clock_files": {
+        "before": "batches/base-arbitrum-w1-k100-20261116T071439Z-supplement-49/arbitrum/clock-before.json",
+        "after": "batches/base-arbitrum-w1-k100-20261116T071439Z-supplement-49/arbitrum/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100,
+    "failed": 1
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "962b1c3f4ec2dd21505db7e27a43e27a722580cd22867601e76e60a758bdc961",
+  "evidence_paths_relative_to": "base-arbitrum",
+  "note": "主批 51 条成功后源采样遇 HTTP 429。补测 49 条全部成功。合计 100 条，实际认证峰值 10。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "arbitrum",
+  "destination": "bsc",
+  "complete": true,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "bsc": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1720.5836945,
+        "p95": 10580.5036095
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "arbitrum-three-targets",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/arbitrum-three-targets/bsc/samples.jsonl",
+      "samples_sha256": "c5fa00bf885770970902d06283a123bd699c3cd1743aded3aba0fddc3ab0a504",
+      "summary": "batches/arbitrum-three-targets/summary.json",
+      "clock_files": {
+        "before": "batches/arbitrum-three-targets/bsc/clock-before.json",
+        "after": "batches/arbitrum-three-targets/bsc/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "57eb3616c87e65e0716c0a13474f52ea0a69c38f68c6c6d1c29ded827864c43d",
+  "evidence_paths_relative_to": "arbitrum-bsc",
+  "note": null,
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

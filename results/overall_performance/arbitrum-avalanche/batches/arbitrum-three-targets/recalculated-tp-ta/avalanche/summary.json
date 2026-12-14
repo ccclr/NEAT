@@ -1,0 +1,151 @@
+{
+  "source": "arbitrum",
+  "destination": "avalanche",
+  "verified_with_first_tP": 69,
+  "requested": 100,
+  "complete": false,
+  "t2_ms": {
+    "n": 69,
+    "mean": 4166.385426528986,
+    "p50": 2498.0137395,
+    "p95": 12804.301277499999,
+    "minimum": 1850.4593915,
+    "maximum": 20364.433120499998
+  },
+  "t2_lower_ms": {
+    "n": 69,
+    "mean": 4148.578993956521,
+    "p50": 2480.007391,
+    "p95": 12786.294929,
+    "minimum": 1832.453043,
+    "maximum": 20346.426772
+  },
+  "t2_upper_ms": {
+    "n": 69,
+    "mean": 4184.191859101449,
+    "p50": 2516.020088,
+    "p95": 12822.307626,
+    "minimum": 1868.46574,
+    "maximum": 20382.439469
+  },
+  "causal_lower_ms": {
+    "n": 69,
+    "mean": 3348.3444014202896,
+    "p50": 1635.736247,
+    "p95": 12262.662535,
+    "minimum": 959.810385,
+    "maximum": 19803.630178
+  },
+  "causal_upper_ms": {
+    "n": 69,
+    "mean": 4199.383485782609,
+    "p50": 2521.789473,
+    "p95": 12831.199137,
+    "minimum": 1910.5053,
+    "maximum": 20383.477509
+  },
+  "tF_to_tP_ms": {
+    "n": 69,
+    "mean": 66939.20668567391,
+    "p50": 64769.0750735,
+    "p95": 130896.02126250001,
+    "minimum": 1134.0212625000022,
+    "maximum": 144499.0212625
+  },
+  "max_calibration_half_width_ms": 18.006348500000968,
+  "excluded": [
+    {
+      "index": 69,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 70,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 71,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 72,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 73,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 74,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 75,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 76,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 77,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 78,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 79,
+      "status": "cancelled_before_submission",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    },
+    {
+      "index": 80,
+      "status": "delivery_unverified",
+      "reason": "not verified or missing first proposer/Accepted timestamp"
+    }
+  ],
+  "raw_samples_sha256": "1a863a04a8550762939092dbe2dfb0ef1647a7bd1af9e5ddecb88fb8918fb4bd",
+  "raw_summary_sha256": "f0509a2b501166b26294ea48ab521507a0f8316deba4db6c2c21c92fd264026e",
+  "output": "/home/ccclr0302/neat-fourchain/results/timing-v5-20261115/arbitrum-three-targets/recalculated-tp-ta/avalanche",
+  "clock_probes": {
+    "before": {
+      "request": {
+        "monotonic_ns": 20290517868254,
+        "unix_ns": 1794749671835867303
+      },
+      "response": {
+        "monotonic_ns": 20290548328265,
+        "unix_ns": 1794749671866328043
+      },
+      "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "node_unix_ms": 1794749671864,
+      "offset_lower_ns": -1794729381347131746,
+      "offset_upper_ns": -1794729381315671735
+    },
+    "after": {
+      "request": {
+        "monotonic_ns": 20634286315568,
+        "unix_ns": 1794750015604314616
+      },
+      "response": {
+        "monotonic_ns": 20634318639736,
+        "unix_ns": 1794750015636639434
+      },
+      "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "node_unix_ms": 1794750015636,
+      "offset_lower_ns": -1794729381350684432,
+      "offset_upper_ns": -1794729381317360264
+    }
+  }
+}

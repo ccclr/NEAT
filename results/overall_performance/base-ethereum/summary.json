@@ -1,0 +1,88 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "route": "base-ethereum",
+  "source": "base",
+  "destination": "ethereum",
+  "complete": false,
+  "analysis_complete": true,
+  "results_closed_by_operator": true,
+  "status": "closed_with_exclusions",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "selection": "finalized_live",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "committee_size": 16,
+  "threshold": 11,
+  "targets": {
+    "ethereum": {
+      "verified": 94,
+      "attempts": 100,
+      "excluded": 6,
+      "t2_ms": {
+        "samples": 94,
+        "mean": 9804.068832569148,
+        "min": 2492.9986845,
+        "max": 14744.8391455,
+        "p50": 11067.7279435,
+        "p75": 13256.726975000001,
+        "p90": 14283.9123805,
+        "p95": 14432.0978015,
+        "p99": 14744.8391455
+      }
+    }
+  },
+  "t2_ms": {
+    "samples": 94,
+    "mean": 9804.068832569148,
+    "min": 2492.9986845,
+    "max": 14744.8391455,
+    "p50": 11067.7279435,
+    "p75": 13256.726975000001,
+    "p90": 14283.9123805,
+    "p95": 14432.0978015,
+    "p99": 14744.8391455
+  },
+  "batch_success_counts": [
+    94
+  ],
+  "cohorts": [
+    {
+      "batch": "base-live-drpc-blockhistory-100-20261124",
+      "role": "primary",
+      "verified": 94,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 94,
+        "delivery_unverified": 6
+      },
+      "requested": 100,
+      "samples": "batches/base-live-drpc-blockhistory-100-20261124/ethereum/samples.jsonl",
+      "samples_sha256": "b7505eee630d0ef2cc6f7af93b1af698da1dd9d509d8b01248aa85ffc0173cc9",
+      "summary": "batches/base-live-drpc-blockhistory-100-20261124/summary.json",
+      "clock_files": {
+        "before": "batches/base-live-drpc-blockhistory-100-20261124/ethereum/clock-before.json",
+        "after": "batches/base-live-drpc-blockhistory-100-20261124/ethereum/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 94,
+    "delivery_unverified": 6
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "585106aba0e5e533cbf8140fad3ce606e65931abc2ad767897a1d82e7373821c",
+  "evidence_paths_relative_to": "base-ethereum",
+  "target_fee": {
+    "unit": "wei",
+    "total": 1208183501145949,
+    "currency": "ETH",
+    "eth": "0.001208183501145949"
+  },
+  "note": "100 条实时样本中 94 条核验成功；6 条已签名但广播未确认，按用户要求排除并结束，未重播、未补测。延迟统计仅含 94 条成功样本。",
+  "source_batch_summary_preserved": true,
+  "source_summary_quantiles": "Retained verbatim in the raw batch; formal quantiles recomputed by nearest_rank without changing sample T2 values.",
+  "exclusion_records": "excluded/samples.jsonl"
+}

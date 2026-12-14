@@ -1,0 +1,70 @@
+{
+  "network": "mainnet",
+  "committee_size": 10,
+  "threshold": 7,
+  "payload_bytes": 256,
+  "source": {
+    "name": "avalanche",
+    "family": "evm",
+    "rpc": "https://api.avax.network/ext/bc/C/rpc",
+    "ws": "wss://avalanche-c-chain-rpc.publicnode.com",
+    "identity": "43114",
+    "confirmation_policy": "finalized"
+  },
+  "destination": {
+    "name": "base",
+    "family": "evm",
+    "rpc": "https://base-rpc.publicnode.com",
+    "ws": "wss://base-rpc.publicnode.com",
+    "identity": "8453",
+    "verifier": "0x91747dec3595074fd79e2765f4bf06f9a9341284",
+    "seq_id": "0x69d72b445d57b789c8ce67ca33c57480b4c0ba50a12245f8919e86982c7522b8",
+    "oracle_key": "0xa7c0fb3d380d3591ce1bd053283e2166edcaa8cfc8e22d85dbd939ee77bd0bb9",
+    "signing_domain": "0x161026afeb1f640722d607352dcc95c4df34a5242b1b85aace1f96a0ae203419",
+    "acceptance_policy": "included_success"
+  },
+  "sequence_backend": {
+    "role": "source_evm",
+    "chain_id": 43114,
+    "rpc": "https://api.avax.network/ext/bc/C/rpc"
+  },
+  "endpoint": "ws://10.128.0.5:15387/ws",
+  "node_endpoints": [
+    "ws://10.128.0.5:15387/ws",
+    "ws://10.154.0.2:15387/ws",
+    "ws://10.154.0.3:15387/ws",
+    "ws://10.156.0.2:15387/ws",
+    "ws://10.156.0.3:15387/ws",
+    "ws://10.170.0.2:15387/ws",
+    "ws://10.170.0.3:15387/ws",
+    "ws://10.170.0.4:15387/ws",
+    "ws://10.148.0.2:15387/ws",
+    "ws://10.148.0.3:15387/ws"
+  ],
+  "lyquid_contract": "0x6eb20001c0135c4256a7a4c5e6c33bb79ca068d6",
+  "lyquid_target": "0xa6ff97285320ce0a4c71d4d9778b281fa3eebeaf",
+  "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+  "messages": 500,
+  "evm_broadcast_concurrency": 100,
+  "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+  "timeout": 120.0,
+  "timing_schema": 5,
+  "readiness_endpoints": [
+    "ws://10.128.0.5:15387/ws",
+    "ws://10.128.0.6:15387/ws",
+    "ws://10.128.0.7:15387/ws",
+    "ws://10.138.0.2:15387/ws",
+    "ws://10.138.0.3:15387/ws",
+    "ws://10.138.0.5:15387/ws",
+    "ws://10.154.0.2:15387/ws",
+    "ws://10.154.0.3:15387/ws",
+    "ws://10.156.0.2:15387/ws",
+    "ws://10.156.0.3:15387/ws",
+    "ws://10.156.0.4:15387/ws",
+    "ws://10.170.0.2:15387/ws",
+    "ws://10.170.0.3:15387/ws",
+    "ws://10.170.0.4:15387/ws",
+    "ws://10.148.0.2:15387/ws",
+    "ws://10.148.0.3:15387/ws"
+  ]
+}

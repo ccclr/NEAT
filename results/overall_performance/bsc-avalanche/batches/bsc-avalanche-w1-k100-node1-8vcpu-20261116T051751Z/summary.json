@@ -1,0 +1,101 @@
+{
+  "schema_version": 5,
+  "selection": "finalized_live",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "targets": {
+    "avalanche": {
+      "verified": 89,
+      "attempts": 89,
+      "t2_ms": {
+        "samples": 89,
+        "p50": 3928.4881614999995,
+        "p95": 7556.049912500001
+      },
+      "calibration": {
+        "calibrated": 89,
+        "excluded": 0,
+        "assumption": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint.",
+        "lower_ms": {
+          "samples": 89,
+          "p50": 3693.408948,
+          "p95": 7320.970699
+        },
+        "upper_ms": {
+          "samples": 89,
+          "p50": 4163.567375,
+          "p95": 7791.129126
+        },
+        "tF_to_tA_ms": {
+          "samples": 89,
+          "p50": 8788.698149,
+          "p95": 44287.168937
+        },
+        "maximum_half_width_ms": 235.07921350000015
+      }
+    }
+  },
+  "clocks": {
+    "avalanche": {
+      "before": {
+        "request": {
+          "monotonic_ns": 894464659416,
+          "unix_ns": 1794806288719671362
+        },
+        "response": {
+          "monotonic_ns": 894932768335,
+          "unix_ns": 1794806289187780881
+        },
+        "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+        "node_unix_ms": 1794806289178,
+        "offset_lower_ns": -1794805394714340584,
+        "offset_upper_ns": -1794805394245231665
+      },
+      "after": {
+        "request": {
+          "monotonic_ns": 987997406397,
+          "unix_ns": 1794806382252424352
+        },
+        "response": {
+          "monotonic_ns": 988457817843,
+          "unix_ns": 1794806382712830549
+        },
+        "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+        "node_unix_ms": 1794806382703,
+        "offset_lower_ns": -1794805394706593603,
+        "offset_upper_ns": -1794805394245182157
+      }
+    }
+  },
+  "proposer_clock_policy": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint.",
+  "sampling_error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "proposer_timing": {
+    "avalanche": {
+      "first_entries": 89,
+      "messages": 89,
+      "calibration": {
+        "calibrated": 89,
+        "excluded": 0,
+        "assumption": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint.",
+        "lower_ms": {
+          "samples": 89,
+          "p50": 3693.408948,
+          "p95": 7320.970699
+        },
+        "upper_ms": {
+          "samples": 89,
+          "p50": 4163.567375,
+          "p95": 7791.129126
+        },
+        "tF_to_tA_ms": {
+          "samples": 89,
+          "p50": 8788.698149,
+          "p95": 44287.168937
+        },
+        "maximum_half_width_ms": 235.07921350000015
+      }
+    }
+  },
+  "complete": false
+}

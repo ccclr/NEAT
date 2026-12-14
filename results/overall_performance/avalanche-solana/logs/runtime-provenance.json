@@ -1,0 +1,37 @@
+{
+  "repository_head": "63b71e2b44c503c0f7f3985ea17151f43d35d186",
+  "runtime": [
+    {
+      "purpose": "main-100 transfers",
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/avalanche-solana/measurement-runtime/transfers.before-sampler-fallback.py",
+      "sha256": "806e17ec855a9b52ed0933961825ab02344295a9d4f1a25b69f0fffd06c08c3d"
+    },
+    {
+      "purpose": "supplement-58 transfers",
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/avalanche-solana/measurement-runtime/transfers.py",
+      "sha256": "08023b0b04d658173cdc57d39ba2be4339b2a41ae421c3cda535fa9d741e4ef9"
+    },
+    {
+      "purpose": "timing runner",
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/avalanche-solana/measurement-runtime/runner_supplement.py",
+      "sha256": "046883f6bf75107530020a92cf6529daf551ed60736b8cf07e6057c02ca1efc3"
+    },
+    {
+      "purpose": "destination observer",
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/avalanche-solana/measurement-runtime/observe_solana_dual.py",
+      "sha256": "5ff016bc5c1d24832317c9b5186408a1917bc4316a8b9c88dea52a99b8a1b581"
+    },
+    {
+      "purpose": "source route",
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/solana-target-sequencing/source-router.py",
+      "sha256": "7b41a2893283501e0a06ff46016105df093552196f7343c68c28a0e075b854f0"
+    },
+    {
+      "purpose": "cached source reads",
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/solana-target-sequencing/base_source_reads.py",
+      "sha256": "3aae0431ade1b1f88f91469f06cc2776a8d18fb8f132dbd7054510b8b2ce654a"
+    }
+  ],
+  "prior_source_router": "/home/ccclr0302/neat-fourchain/upgrades/avalanche-solana/source-router.before-avalanche-rpc.py",
+  "prior_source_reader": "/home/ccclr0302/neat-fourchain/upgrades/avalanche-solana/base_source_reads.before-avalanche-rpc.py"
+}

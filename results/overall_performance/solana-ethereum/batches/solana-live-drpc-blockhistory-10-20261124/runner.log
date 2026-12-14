@@ -1,0 +1,27 @@
+{"event": "segment_log", "segment_id": "part-001-live-10"}
+{"samples": 10, "verified": 10, "unique_transactions": 10, "matched": 10, "clock_offset_ns": [1867411, 2911432], "selection": "finalized_live", "gateway_event": "entry into gateway send handler after JSON decoding", "sender_event": "before client eth_sendRawTransaction request", "metrics": {"submission_call_to_gateway_ms": {"n": 10, "p50": 780.5522135, "p95": 973.876617}, "proposer_to_submit_ms": {"n": 10, "p50": 707.881045, "p95": 833.724091}, "prepare_ms": {"n": 10, "p50": 539.442969, "p95": 961.454603}, "allocation_to_send_ms": {"n": 10, "p50": 124.7220495, "p95": 242.062729}, "send_to_gateway_estimate_ms": {"n": 10, "p50": 0.8800995, "p95": 1.6423305}, "gateway_hash_ms": {"n": 10, "p50": 8.518495999965126, "p95": 13.176216000033492}, "gateway_queue_ms": {"n": 10, "p50": 0.09415950000857265, "p95": 0.6260989999873345}, "provider_rpc_ms": {"n": 10, "p50": 71.03963400004432, "p95": 100.01434400010112}, "gateway_to_accepted_observation_ms": {"n": 10, "p50": 13349.1638635, "p95": 13369.206573}, "t2_ms": {"n": 10, "p50": 14755.501680000001, "p95": 14802.52466}}}
+Traceback (most recent call last):
+  File "/home/ccclr0302/neat-fourchain/upgrades/ethereum-destination-20261122/live-solana-drpc-blockhistory-10-20261124/certificate-stages.py", line 98, in <module>
+    if sys.argv[1]=='collect':collect()
+                              ~~~~~~~^^
+  File "/home/ccclr0302/neat-fourchain/upgrades/ethereum-destination-20261122/live-solana-drpc-blockhistory-10-20261124/certificate-stages.py", line 96, in collect
+    assert len(data)==100
+           ^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/home/ccclr0302/neat-fourchain/upgrades/ethereum-destination-20261122/live-solana-drpc-blockhistory-10-20261124/run.py", line 221, in <module>
+    raise SystemExit(run())
+                     ~~~^^
+  File "/home/ccclr0302/neat-fourchain/upgrades/ethereum-destination-20261122/live-solana-drpc-blockhistory-10-20261124/run.py", line 203, in run
+    script('certificate-stages.py','collect')
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ccclr0302/neat-fourchain/upgrades/ethereum-destination-20261122/live-solana-drpc-blockhistory-10-20261124/run.py", line 45, in script
+    subprocess.run([sys.executable, str(CONTROL/name), *args], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/ccclr0302/lyquor/.venv-fourvm/bin/python', '/home/ccclr0302/neat-fourchain/upgrades/ethereum-destination-20261122/live-solana-drpc-blockhistory-10-20261124/certificate-stages.py', 'collect']' returned non-zero exit status 1.
+{"event": "segment_log", "segment_id": "part-002-live-90"}
+{"samples": 90, "verified": 90, "unique_transactions": 90, "matched": 90, "clock_offset_ns": [-370677, -3573], "selection": "finalized_live", "gateway_event": "entry into gateway send handler after JSON decoding", "sender_event": "before client eth_sendRawTransaction request", "metrics": {"submission_call_to_gateway_ms": {"n": 90, "p50": 7174.1091055, "p95": 7446.75578}, "proposer_to_submit_ms": {"n": 90, "p50": 3314.845363, "p95": 4438.69593}, "prepare_ms": {"n": 90, "p50": 7146.906824, "p95": 7432.577262}, "allocation_to_send_ms": {"n": 90, "p50": 6.060442999999999, "p95": 27.85196}, "send_to_gateway_estimate_ms": {"n": 90, "p50": 1.9967345, "p95": 103.503135}, "gateway_hash_ms": {"n": 90, "p50": 16.266738000012992, "p95": 111.74799299988081}, "gateway_queue_ms": {"n": 90, "p50": 0.11288049995528127, "p95": 7.291951000070185}, "provider_rpc_ms": {"n": 90, "p50": 69.87983999988501, "p95": 108.45688299991707}, "gateway_to_accepted_observation_ms": {"n": 90, "p50": 4863.5741965, "p95": 11815.86903}, "t2_ms": {"n": 90, "p50": 15407.862930000001, "p95": 16531.0873755}}}
+{"ethereum": {"verified": 90, "attempts": 90, "t2_ms": {"samples": 90, "p50": 15399.472558500001, "p95": 16531.0873755}, "calibration": {"calibrated": 90, "excluded": 0, "assumption": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint.", "lower_ms": {"samples": 90, "p50": 15395.294431, "p95": 16526.909248}, "upper_ms": {"samples": 90, "p50": 15403.650686, "p95": 16535.265503}, "tF_to_tA_ms": {"samples": 90, "p50": 20189.938401, "p95": 20315.381958}, "maximum_half_width_ms": 4.17812750000121}}}

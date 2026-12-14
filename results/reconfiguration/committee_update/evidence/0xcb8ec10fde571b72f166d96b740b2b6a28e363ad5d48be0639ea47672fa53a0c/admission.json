@@ -1,0 +1,40 @@
+{
+  "status": "admitted",
+  "timing_schema": 5,
+  "sampling_mode": "historical_replay",
+  "source_chain": "avalanche",
+  "destination_chain": "base",
+  "source_transfer": {
+    "reference": "0xbc434968c78cfba7cde804b53a3d10842bd9b450c78d0710f632809511dbbe9d",
+    "index": 4,
+    "position": 101908980,
+    "block_hash": "0x335b29a4912936304ada902d08fcb8e922c7ceacf20e3e7209d0673f3fc4fd1a",
+    "sender": "0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771",
+    "recipient": "0x4c2235df6e06dc3280a3a80b56e4028404303d5f",
+    "amount": 332982002000000
+  },
+  "source_message_id": "0xcb8ec10fde571b72f166d96b740b2b6a28e363ad5d48be0639ea47672fa53a0c",
+  "payload_hash": "0xf82b913334082ea2136759f1fa164b38c10d4908023aa2a660e2a976a07a293e",
+  "epoch_at_admission": 31,
+  "epoch_capacity": 200,
+  "measurement_phase": "formal_active_reconfiguration",
+  "committee_size_at_admission": 16,
+  "threshold_at_admission": 11,
+  "reconfiguration_confirmation_policy": "included",
+  "offer_ordinal": 81,
+  "scheduled_offer": {
+    "monotonic_ns": 5248500776056,
+    "unix_ns": 1796144759867361000
+  },
+  "actual_offer": {
+    "monotonic_ns": 5248500972173,
+    "unix_ns": 1796144759867556147
+  },
+  "admission": {
+    "monotonic_ns": 5248505747263,
+    "unix_ns": 1796144759872331117
+  },
+  "attest_attempts": [],
+  "offer_to_admission_queue_ms": 4.77509,
+  "generator_delay_ms": 0.196117
+}

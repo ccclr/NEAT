@@ -1,0 +1,112 @@
+{
+  "route": "ethereum-arbitrum",
+  "requested": 100,
+  "verified": 100,
+  "timing_samples": 100,
+  "excluded": 0,
+  "first_pass_success_rate": 1.0,
+  "timing_schema": 5,
+  "committee_size": 16,
+  "threshold": 11,
+  "epoch": 1,
+  "workers_configured": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "t2_ms": {
+    "samples": 100,
+    "p50": 3542.1509395,
+    "p75": 4438.6788445,
+    "p90": 5435.025502500001,
+    "p95": 5708.193283500001,
+    "p99": 6135.1837065
+  },
+  "tF_to_tA_ms": {
+    "samples": 100,
+    "p50": 35664.686646,
+    "p75": 43706.931851,
+    "p90": 50060.613572,
+    "p95": 51740.135994,
+    "p99": 53187.49472
+  },
+  "calibration_halfwidth_ms": {
+    "samples": 100,
+    "p50": 13.225642500000049,
+    "p75": 13.225642500000049,
+    "p90": 13.225642500000049,
+    "p95": 13.225642500000049,
+    "p99": 13.225642500000049
+  },
+  "t_a_observation_methods": {
+    "destination_logs": 100
+  },
+  "peak_certification_calls": 13,
+  "peak_submission_calls": 10,
+  "target_fee": {
+    "unit": "wei",
+    "total": 381614715014000
+  },
+  "trial_samples_excluded": 5,
+  "raw_batch": "batches/formal-100/arbitrum",
+  "complete": true,
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "ethereum",
+  "destination": "arbitrum",
+  "analysis_complete": true,
+  "results_closed_by_operator": false,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "arbitrum": {
+      "verified": 100,
+      "attempts": 100,
+      "excluded": 0,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3542.1509395,
+        "p75": 4438.6788445,
+        "p90": 5435.025502500001,
+        "p95": 5708.193283500001,
+        "p99": 6135.1837065
+      }
+    }
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "formal-100",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/formal-100/arbitrum/samples.jsonl",
+      "samples_sha256": "8d1281be0db9019caf428203b49156c403e7015d8ff28374e5e2985bb9f79c96",
+      "summary": "batches/formal-100/summary.json",
+      "clock_files": {
+        "before": "batches/formal-100/arbitrum/clock-before.json",
+        "after": "batches/formal-100/arbitrum/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "3f4a9c24416d739f22f1b4b1fcc6e7243b7e6557cef69bbf1c60d9d0a86159cd",
+  "evidence_paths_relative_to": "ethereum-arbitrum",
+  "note": "Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "lanes": [
+    {
+      "network": "mainnet",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "bsc",
+        "family": "evm",
+        "rpc": "http://10.128.0.3:15490",
+        "ws": "wss://bnb-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY",
+        "identity": "56",
+        "confirmation_policy": "finalized"
+      },
+      "destination": {
+        "name": "avalanche",
+        "family": "evm",
+        "rpc": "https://avax-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY",
+        "ws": "wss://avax-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY",
+        "identity": "43114",
+        "verifier": "0xb9401043c90a172df26b883611ac36ddffc0fdac",
+        "seq_id": "0x4801160d510f2abb939b4df019f24f13e686318c28c898d421af8fb68ff4fd76",
+        "oracle_key": "0xbbe37e9e2648809db70edd8daa8750c3abae8fa7f0dd4fe2705755f82800a46e",
+        "signing_domain": "0xcbafad7eb1382da8fe84fd3b2168da6a361fe037ffe39a3520b2be587e10dc54",
+        "acceptance_policy": "included_success"
+      },
+      "sequence_backend": {
+        "role": "source_evm",
+        "chain_id": 56,
+        "rpc": "https://bnb-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY"
+      },
+      "endpoint": "ws://10.128.0.5:15087/ws",
+      "node_endpoints": [
+        "ws://10.128.0.5:15087/ws",
+        "ws://10.128.0.6:15087/ws",
+        "ws://10.128.0.7:15087/ws",
+        "ws://10.138.0.2:15087/ws",
+        "ws://10.138.0.3:15087/ws",
+        "ws://10.138.0.5:15087/ws",
+        "ws://10.154.0.2:15087/ws",
+        "ws://10.154.0.3:15087/ws",
+        "ws://10.156.0.2:15087/ws",
+        "ws://10.156.0.3:15087/ws",
+        "ws://10.156.0.4:15087/ws",
+        "ws://10.170.0.2:15087/ws",
+        "ws://10.170.0.3:15087/ws",
+        "ws://10.170.0.4:15087/ws",
+        "ws://10.148.0.2:15087/ws",
+        "ws://10.148.0.3:15087/ws"
+      ],
+      "lyquid_contract": "0xe9d3f07bb16ae2b04e369d0dbfb51ca2f0592864",
+      "lyquid_target": "0x7d67a4613A9823858017c269b5EC1D096761b73F",
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "evm_broadcast_concurrency": 100,
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "timeout": 120.0,
+      "w1_trace_transport": "ws"
+    }
+  ],
+  "timing": "finalized_live",
+  "source_timeout": 3600.0
+}

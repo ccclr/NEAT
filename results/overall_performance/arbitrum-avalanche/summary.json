@@ -1,0 +1,83 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "source": "arbitrum",
+  "destination": "avalanche",
+  "complete": true,
+  "status": "complete_with_supplement",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "targets": {
+    "avalanche": {
+      "verified": 100,
+      "attempts": 112,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 2557.2740575,
+        "p95": 13302.2817875
+      }
+    }
+  },
+  "batch_success_counts": [
+    69,
+    31
+  ],
+  "cohorts": [
+    {
+      "batch": "arbitrum-three-targets",
+      "role": "primary",
+      "verified": 69,
+      "attempted_rows": 81,
+      "statuses": {
+        "verified": 69,
+        "delivery_unverified": 11,
+        "cancelled_before_submission": 1
+      },
+      "requested": 100,
+      "sampling_error": null,
+      "samples": "batches/arbitrum-three-targets/avalanche/samples.jsonl",
+      "samples_sha256": "6acf221434c408065ebdc836e8a1671d09d8e2bf4fbb81831c7812b038860dad",
+      "summary": "batches/arbitrum-three-targets/summary.json",
+      "clock_files": {
+        "before": "batches/arbitrum-three-targets/avalanche/clock-before.json",
+        "after": "batches/arbitrum-three-targets/avalanche/clock-after.json"
+      }
+    },
+    {
+      "batch": "arbitrum-avalanche-supplement",
+      "role": "supplement",
+      "verified": 31,
+      "attempted_rows": 31,
+      "statuses": {
+        "verified": 31
+      },
+      "requested": 31,
+      "sampling_error": null,
+      "samples": "batches/arbitrum-avalanche-supplement/avalanche/samples.jsonl",
+      "samples_sha256": "1fe97a96b64147cc0e8d63ef1c323b2c534c5a68bfd7d9be3b0d681d602f3820",
+      "summary": "batches/arbitrum-avalanche-supplement/summary.json",
+      "clock_files": {
+        "before": "batches/arbitrum-avalanche-supplement/avalanche/clock-before.json",
+        "after": "batches/arbitrum-avalanche-supplement/avalanche/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100,
+    "delivery_unverified": 11,
+    "cancelled_before_submission": 1
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "4187a5c4426271b94f416fcd0630bfd0a8329286831433c6cad679303aab9795",
+  "evidence_paths_relative_to": "arbitrum-avalanche",
+  "note": "初批 69 条，补测 31 条。初批另有 11 条未验证交付、1 条取消、19 条未派发。",
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

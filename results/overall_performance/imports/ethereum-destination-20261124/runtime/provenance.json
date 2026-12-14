@@ -1,0 +1,70 @@
+{
+  "based_on": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122",
+  "runtime_files_identical_to_prior_formal_runtime": true,
+  "copies": [
+    {
+      "name": "benchmark.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/benchmark.py",
+      "sha256": "52944429cc3bc02e05fc6c8fd65e0b1472cbdb1e38a69bf555ca0530258bc1c7"
+    },
+    {
+      "name": "deployment_rpc.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/deployment_rpc.py",
+      "sha256": "7ccefc510e5e3b3c441424fd2228d9f6fa4fa08266003099073f9520ac96f92b"
+    },
+    {
+      "name": "evidence.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/evidence.py",
+      "sha256": "51ff1c12eae02efef3767a87816dd9efc36241365845d6d1eccb5f9d6e075bc8"
+    },
+    {
+      "name": "observe_solana_dual.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/observe_solana_dual.py",
+      "sha256": "6d198834954503c3c0cb5f6a2ceb03b65587176b22c57ffb4ec5adfa70f94663"
+    },
+    {
+      "name": "protocol.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/protocol.py",
+      "sha256": "143f76877b7938cf20903eb850163104c9216cdc1bf9716510e89df36099a524"
+    },
+    {
+      "name": "rpc.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/rpc.py",
+      "sha256": "5666de4e9c54f8da1890f07b99e606c5d0764f948d41d3e503b05b0fcec83ac2"
+    },
+    {
+      "name": "runner_supplement.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/runner_supplement.py",
+      "sha256": "0595cc4ba505f9b39dae3c8b28f42074fdadc402134ca5899d09e74d21919b9f"
+    },
+    {
+      "name": "solana_wire.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/solana_wire.py",
+      "sha256": "f7f86b3fdf8d55b5180282a98250b9bcaee6267477832fafb6c2d3a8af077a3a"
+    },
+    {
+      "name": "timing.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/timing.py",
+      "sha256": "f7c66356a94ec66ad42af988479fae07449ba0c2d8fb36c7819792332315502a"
+    },
+    {
+      "name": "transfers.py",
+      "source": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-source-20261121/measurement-runtime-20261122/transfers.py",
+      "sha256": "b0f461c6cddc493ed0b9e43a82fdbd1a3d84ed5afea83e75e8876d912cad1d6d"
+    }
+  ],
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "formal_timing": "finalized_live",
+  "formal_messages_per_source": 100,
+  "formal_workers": 100,
+  "trial_messages": 5,
+  "trial_workers": 5,
+  "trial_timing": "finalized_snapshot",
+  "trial_excluded_from_formal_results": true,
+  "adaptations": [
+    "one source per manifest",
+    "Ethereum target read gateway; direct Accepted WebSocket",
+    "existing shared native-source view router for EVM sources"
+  ],
+  "result_root": "/home/ccclr0302/neat-fourchain/results/timing-v5-ethereum-destination-20261122"
+}

@@ -1,0 +1,116 @@
+{
+  "complete": true,
+  "at": "2026-11-24T07:29:40.234443+00:00",
+  "source": "/home/ccclr0302/neat-fourchain/results/timing-v5-ethereum-destination-20261122",
+  "destination": "/home/ccclr0302/neat-fourchain/results/timing-v5-20261115",
+  "source_preserved": true,
+  "source_file_digests_unchanged": true,
+  "existing_direction_files_unchanged": true,
+  "original_directions": 25,
+  "original_verified": 2482,
+  "added_directions": 5,
+  "added_verified": 494,
+  "total_directions": 30,
+  "total_verified": 2976,
+  "mainnet_transactions_sent": 0,
+  "replay_performed": false,
+  "excluded": {
+    "base-ethereum": 6
+  },
+  "routes": [
+    {
+      "route": "arbitrum-ethereum",
+      "verified": 100,
+      "evidence_digests_verified": 300,
+      "samples_sha256": "b65b036bab682e8d7d8b25d04de67d6aa281b8e92e173d78db49832e095d01fa",
+      "total_fee_wei": 2167259042103858,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 13034.25979633,
+        "min": 3956.212893,
+        "max": 28308.365601,
+        "p50": 12554.403996000001,
+        "p75": 16226.823072,
+        "p90": 21047.264608,
+        "p95": 25882.045815999998,
+        "p99": 27486.584274
+      }
+    },
+    {
+      "route": "avalanche-ethereum",
+      "verified": 100,
+      "evidence_digests_verified": 300,
+      "samples_sha256": "b64e8dd960fe5f69b80207afcdd0073d2c18ad4748f0426f64e9a1d7c2044a2b",
+      "total_fee_wei": 2733197555720096,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 13637.039339265,
+        "min": 1832.250045,
+        "max": 37000.738832999996,
+        "p50": 12383.003948,
+        "p75": 18783.2331845,
+        "p90": 24282.5846795,
+        "p95": 27502.9098645,
+        "p99": 33410.498729
+      }
+    },
+    {
+      "route": "base-ethereum",
+      "verified": 94,
+      "evidence_digests_verified": 282,
+      "samples_sha256": "585106aba0e5e533cbf8140fad3ce606e65931abc2ad767897a1d82e7373821c",
+      "total_fee_wei": 1208183501145949,
+      "t2_ms": {
+        "samples": 94,
+        "mean": 9804.068832569148,
+        "min": 2492.9986845,
+        "max": 14744.8391455,
+        "p50": 11067.7279435,
+        "p75": 13256.726975000001,
+        "p90": 14283.9123805,
+        "p95": 14432.0978015,
+        "p99": 14744.8391455
+      }
+    },
+    {
+      "route": "bsc-ethereum",
+      "verified": 100,
+      "evidence_digests_verified": 300,
+      "samples_sha256": "a4a22d4f99cafb10d23c3d94c20d0dc0832abbe8890865802ccb5f9f0396ed83",
+      "total_fee_wei": 2019428238781060,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 9694.167766445,
+        "min": 3870.6247009999997,
+        "max": 15183.207045,
+        "p50": 10017.593700000001,
+        "p75": 12533.335543000001,
+        "p90": 14038.248819,
+        "p95": 14574.009451,
+        "p99": 15075.121996
+      }
+    },
+    {
+      "route": "solana-ethereum",
+      "verified": 100,
+      "evidence_digests_verified": 300,
+      "samples_sha256": "8ef0fbf00efd0c2bc66eb1f03eeba8a83ff2a53b4f9a1d099c1e164d54ee37eb",
+      "total_fee_wei": 1476197941140828,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 15402.62416766,
+        "min": 14565.8180025,
+        "max": 17005.522141499998,
+        "p50": 15379.1157565,
+        "p75": 15886.3601105,
+        "p90": 16279.8216285,
+        "p95": 16517.4755145,
+        "p99": 16877.4116935
+      }
+    }
+  ],
+  "root_index_backup": "/home/ccclr0302/neat-fourchain/upgrades/ethereum-destination-20261122/result-merge-20261124/before-merge",
+  "quantile_method": "nearest_rank",
+  "sample_timing_values_unchanged": true,
+  "formal_evidence_dependencies_self_contained": true
+}

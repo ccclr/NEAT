@@ -1,0 +1,90 @@
+{
+  "source": "bsc",
+  "destination": "base",
+  "verified_with_first_tP": 100,
+  "requested": 100,
+  "complete": true,
+  "t2_ms": {
+    "n": 100,
+    "mean": 1385.895154855,
+    "p50": 1387.102593,
+    "p95": 1577.274328,
+    "minimum": 1044.760814,
+    "maximum": 1648.956496
+  },
+  "t2_lower_ms": {
+    "n": 100,
+    "mean": 1369.1334343899998,
+    "p50": 1370.263727,
+    "p95": 1560.51764,
+    "minimum": 1027.921948,
+    "maximum": 1632.11763
+  },
+  "t2_upper_ms": {
+    "n": 100,
+    "mean": 1402.6568753200002,
+    "p50": 1403.941459,
+    "p95": 1594.031016,
+    "minimum": 1061.59968,
+    "maximum": 1665.795362
+  },
+  "causal_lower_ms": {
+    "n": 100,
+    "mean": 741.95177865,
+    "p50": 733.420225,
+    "p95": 942.88913,
+    "minimum": 458.07019,
+    "maximum": 1000.279319
+  },
+  "causal_upper_ms": {
+    "n": 100,
+    "mean": 1409.0126106399998,
+    "p50": 1410.80928,
+    "p95": 1594.031016,
+    "minimum": 1078.326757,
+    "maximum": 1670.813316
+  },
+  "tF_to_tP_ms": {
+    "n": 100,
+    "mean": 5787.345041935,
+    "p50": 4787.306439,
+    "p95": 12104.306439,
+    "minimum": 763.306439,
+    "maximum": 12710.306439
+  },
+  "max_calibration_half_width_ms": 16.838866000000053,
+  "excluded": [],
+  "raw_samples_sha256": "73d98124decc02ba24e576df053be5c1e3a56c4fe4ddd27ea181085dde3348f9",
+  "raw_summary_sha256": "6f23071ab0f8543f4d16ef57749e47aa470cc408d950798932a9ba3697d3fdd6",
+  "output": "/home/ccclr0302/neat-fourchain/results/timing-v5-20261115/bsc-base/recalculated-tp-ta/base",
+  "clock_probes": {
+    "before": {
+      "request": {
+        "monotonic_ns": 19717255739340,
+        "unix_ns": 1794749098573738368
+      },
+      "response": {
+        "monotonic_ns": 19717286653229,
+        "unix_ns": 1794749098604653307
+      },
+      "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "node_unix_ms": 1794749098600,
+      "offset_lower_ns": -1794729381345260660,
+      "offset_upper_ns": -1794729381313346771
+    },
+    "after": {
+      "request": {
+        "monotonic_ns": 19746415975497,
+        "unix_ns": 1794749127733974545
+      },
+      "response": {
+        "monotonic_ns": 19746446609446,
+        "unix_ns": 1794749127764609394
+      },
+      "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+      "node_unix_ms": 1794749127761,
+      "offset_lower_ns": -1794729381346024503,
+      "offset_upper_ns": -1794729381314390554
+    }
+  }
+}

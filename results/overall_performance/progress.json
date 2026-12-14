@@ -1,0 +1,801 @@
+{
+  "scope": "/home/ccclr0302/neat-fourchain/results/timing-v5-20261115",
+  "total_directions": 30,
+  "completed_success_quotas": 27,
+  "pending_success_quotas": 0,
+  "closed_below_success_quota": 3,
+  "quota_shortfall_samples": 24,
+  "definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "status_counts": {
+    "complete_with_supplement": 3,
+    "complete_single_batch": 24,
+    "closed_with_exclusions": 2,
+    "closed_below_quota": 1
+  },
+  "layout": "source-destination",
+  "unique_verified_total": 2976,
+  "generated_at_utc": "2026-11-24T07:29:40.233122+00:00",
+  "directions": [
+    {
+      "source": "arbitrum",
+      "destination": "avalanche",
+      "status": "complete_with_supplement",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 2557.2740575,
+        "p75": 4666.3172295,
+        "p90": 11730.441107499999,
+        "p95": 13302.2817875,
+        "p99": 21028.7299405
+      },
+      "source_batches": [
+        "arbitrum-three-targets",
+        "arbitrum-avalanche-supplement"
+      ],
+      "other_batches": [],
+      "artifact": "arbitrum-avalanche/summary.json",
+      "note": "初批 69 条，补测 31 条。初批另有 11 条未验证交付、1 条取消、19 条未派发。",
+      "batch_success_counts": [
+        69,
+        31
+      ],
+      "samples": "arbitrum-avalanche/samples.jsonl"
+    },
+    {
+      "source": "arbitrum",
+      "destination": "base",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1402.8426855,
+        "p75": 1544.3220755,
+        "p90": 1928.7667775,
+        "p95": 10301.0422665,
+        "p99": 11004.832545500001
+      },
+      "source_batches": [
+        "arbitrum-three-targets"
+      ],
+      "other_batches": [],
+      "artifact": "arbitrum-base/summary.json",
+      "note": null,
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "arbitrum-base/samples.jsonl"
+    },
+    {
+      "source": "arbitrum",
+      "destination": "bsc",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1720.5836945,
+        "p75": 1867.4294155,
+        "p90": 2844.2892595000003,
+        "p95": 10580.5036095,
+        "p99": 11249.8349035
+      },
+      "source_batches": [
+        "arbitrum-three-targets"
+      ],
+      "other_batches": [],
+      "artifact": "arbitrum-bsc/summary.json",
+      "note": null,
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "arbitrum-bsc/samples.jsonl"
+    },
+    {
+      "source": "arbitrum",
+      "destination": "ethereum",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 13034.25979633,
+        "min": 3956.212893,
+        "max": 28308.365601,
+        "p50": 12554.403996000001,
+        "p75": 16226.823072,
+        "p90": 21047.264608,
+        "p95": 25882.045815999998,
+        "p99": 27486.584274
+      },
+      "source_batches": [
+        "arbitrum-live-blockhistory-100-20261123"
+      ],
+      "other_batches": [],
+      "artifact": "arbitrum-ethereum/summary.json",
+      "note": "单批 100 条实时 finalized 样本，16 节点、11/16 阈值；采用 BlockHistory 首次报价。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "arbitrum-ethereum/samples.jsonl"
+    },
+    {
+      "source": "arbitrum",
+      "destination": "solana",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1670.2934639999999,
+        "p75": 1809.2179729999998,
+        "p90": 1937.8491235000001,
+        "p95": 2013.80555,
+        "p99": 2374.7902875
+      },
+      "source_batches": [],
+      "other_batches": [],
+      "artifact": "arbitrum-solana/summary.json",
+      "note": "",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "arbitrum-solana/samples.jsonl"
+    },
+    {
+      "source": "avalanche",
+      "destination": "arbitrum",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1796.0800924999999,
+        "p75": 1890.4142395,
+        "p90": 2020.5253659999998,
+        "p95": 2131.1401530000003,
+        "p99": 2246.626572
+      },
+      "source_batches": [
+        "avalanche-arbitrum-w1-k100-20261116T060139Z"
+      ],
+      "other_batches": [],
+      "artifact": "avalanche-arbitrum/summary.json",
+      "note": "单批 100 条全部验证。认证请求实际峰值 5。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "avalanche-arbitrum/samples.jsonl"
+    },
+    {
+      "source": "avalanche",
+      "destination": "base",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1829.1265245,
+        "p75": 1904.0387044999998,
+        "p90": 1968.6261785000002,
+        "p95": 2025.9256624999998,
+        "p99": 2101.4002875
+      },
+      "source_batches": [
+        "avalanche-base-w1-k100-20261116T061827Z"
+      ],
+      "other_batches": [],
+      "artifact": "avalanche-base/summary.json",
+      "note": "单批 100 条全部验证。认证请求实际峰值 7。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "avalanche-base/samples.jsonl"
+    },
+    {
+      "source": "avalanche",
+      "destination": "bsc",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 2065.628603,
+        "p75": 2184.81325,
+        "p90": 2264.8271565,
+        "p95": 2312.14288,
+        "p99": 2538.362635
+      },
+      "source_batches": [
+        "avalanche-bsc-w1-k100-20261116T053921Z"
+      ],
+      "other_batches": [],
+      "artifact": "avalanche-bsc/summary.json",
+      "note": "单批 100 条全部验证。认证请求实际峰值 4。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "avalanche-bsc/samples.jsonl"
+    },
+    {
+      "source": "avalanche",
+      "destination": "ethereum",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 13637.039339265,
+        "min": 1832.250045,
+        "max": 37000.738832999996,
+        "p50": 12383.003948,
+        "p75": 18783.2331845,
+        "p90": 24282.5846795,
+        "p95": 27502.9098645,
+        "p99": 33410.498729
+      },
+      "source_batches": [
+        "avalanche-live-blockhistory-retest-100-20261123"
+      ],
+      "other_batches": [],
+      "artifact": "avalanche-ethereum/summary.json",
+      "note": "采用误删原目录后的 100 条实时重测；不与已丢失批次混合。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "avalanche-ethereum/samples.jsonl"
+    },
+    {
+      "source": "avalanche",
+      "destination": "solana",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3048.7212175,
+        "p75": 3231.2163444999996,
+        "p90": 3483.2775005000003,
+        "p95": 3512.375465,
+        "p99": 3691.8263399999996
+      },
+      "source_batches": [],
+      "other_batches": [],
+      "artifact": "avalanche-solana/summary.json",
+      "note": "",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "avalanche-solana/samples.jsonl"
+    },
+    {
+      "source": "base",
+      "destination": "arbitrum",
+      "status": "complete_with_supplement",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1608.5429675,
+        "p75": 1687.674309,
+        "p90": 1744.141478,
+        "p95": 1800.0337485,
+        "p99": 1942.891243
+      },
+      "source_batches": [
+        "base-arbitrum-w1-k100-20261116T071439Z",
+        "base-arbitrum-w1-k100-20261116T071439Z-supplement-49"
+      ],
+      "other_batches": [],
+      "artifact": "base-arbitrum/summary.json",
+      "note": "主批 51 条成功后源采样遇 HTTP 429。补测 49 条全部成功。合计 100 条，实际认证峰值 10。",
+      "batch_success_counts": [
+        51,
+        49
+      ],
+      "samples": "base-arbitrum/samples.jsonl"
+    },
+    {
+      "source": "base",
+      "destination": "avalanche",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 2763.909114,
+        "p75": 4170.6014575,
+        "p90": 6207.806909000001,
+        "p95": 10414.3017,
+        "p99": 11807.336812000001
+      },
+      "source_batches": [
+        "base-avalanche-w1-k100-20261116T064811Z"
+      ],
+      "other_batches": [],
+      "artifact": "base-avalanche/summary.json",
+      "note": "单批 100 条全部验证。认证请求实际峰值 10。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "base-avalanche/samples.jsonl"
+    },
+    {
+      "source": "base",
+      "destination": "bsc",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1755.818389,
+        "p75": 1845.4113889999999,
+        "p90": 1973.0999065,
+        "p95": 2004.287399,
+        "p99": 2136.800924
+      },
+      "source_batches": [
+        "base-bsc-w1-k100-20261116T063757Z"
+      ],
+      "other_batches": [],
+      "artifact": "base-bsc/summary.json",
+      "note": "单批 100 条全部验证。认证请求实际峰值 9。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "base-bsc/samples.jsonl"
+    },
+    {
+      "source": "base",
+      "destination": "ethereum",
+      "status": "closed_with_exclusions",
+      "quota": 100,
+      "verified": 94,
+      "t2_ms": {
+        "samples": 94,
+        "mean": 9804.068832569148,
+        "min": 2492.9986845,
+        "max": 14744.8391455,
+        "p50": 11067.7279435,
+        "p75": 13256.726975000001,
+        "p90": 14283.9123805,
+        "p95": 14432.0978015,
+        "p99": 14744.8391455
+      },
+      "source_batches": [
+        "base-live-drpc-blockhistory-100-20261124"
+      ],
+      "other_batches": [],
+      "artifact": "base-ethereum/summary.json",
+      "note": "100 条实时样本中 94 条核验成功；6 条已签名但广播未确认，按用户要求排除并结束，未重播、未补测。延迟统计仅含 94 条成功样本。",
+      "batch_success_counts": [
+        94
+      ],
+      "samples": "base-ethereum/samples.jsonl"
+    },
+    {
+      "source": "base",
+      "destination": "solana",
+      "status": "closed_below_quota",
+      "quota": 100,
+      "verified": 90,
+      "t2_ms": {
+        "samples": 90,
+        "p50": 5634.7035075,
+        "p75": 7844.081556499999,
+        "p90": 8813.4662115,
+        "p95": 8958.1092265,
+        "p99": 9673.3354735
+      },
+      "source_batches": [
+        "main-100",
+        "supplement-epoch2-15",
+        "supplement-epoch2-makeup21"
+      ],
+      "other_batches": [],
+      "artifact": "base-solana/summary.json",
+      "note": "既有方向保留 90 条有效样本，原 summary 标记由用户结束；本次不补测、不修改。",
+      "batch_success_counts": [
+        90
+      ],
+      "samples": "base-solana/samples.jsonl"
+    },
+    {
+      "source": "bsc",
+      "destination": "arbitrum",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 6849.3067725,
+        "p75": 7131.3276085,
+        "p90": 7349.5084895,
+        "p95": 8027.8962015,
+        "p99": 8430.9086225
+      },
+      "source_batches": [
+        "bsc-arbitrum-w1-k100-node1-8vcpu-20261116T052826Z"
+      ],
+      "other_batches": [],
+      "artifact": "bsc-arbitrum/summary.json",
+      "note": "单批 100 条全部验证。源采样和目标提交均经官方 RPC，认证请求实际峰值 69。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "bsc-arbitrum/samples.jsonl"
+    },
+    {
+      "source": "bsc",
+      "destination": "avalanche",
+      "status": "complete_with_supplement",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3928.4881614999995,
+        "p75": 5320.2686225,
+        "p90": 7168.1236014999995,
+        "p95": 7532.796860500001,
+        "p99": 7781.0308024999995
+      },
+      "source_batches": [
+        "bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z",
+        "bsc-avalanche-w1-k100-node1-8vcpu-20261116T051751Z-supplement-11"
+      ],
+      "other_batches": [],
+      "artifact": "bsc-avalanche/summary.json",
+      "note": "以保留的 8 vCPU 复测为主表证据，主批 89 条和补测 11 条合并。旧完整批次的原始文件已不在此目录。",
+      "batch_success_counts": [
+        89,
+        11
+      ],
+      "samples": "bsc-avalanche/samples.jsonl"
+    },
+    {
+      "source": "bsc",
+      "destination": "base",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 1387.102593,
+        "p75": 1483.0161990000001,
+        "p90": 1536.8373405000002,
+        "p95": 1577.274328,
+        "p99": 1623.242678
+      },
+      "source_batches": [
+        "bsc-base"
+      ],
+      "other_batches": [],
+      "artifact": "bsc-base/summary.json",
+      "note": "原始单批 100 条。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "bsc-base/samples.jsonl"
+    },
+    {
+      "source": "bsc",
+      "destination": "ethereum",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 9694.167766445,
+        "min": 3870.6247009999997,
+        "max": 15183.207045,
+        "p50": 10017.593700000001,
+        "p75": 12533.335543000001,
+        "p90": 14038.248819,
+        "p95": 14574.009451,
+        "p99": 15075.121996
+      },
+      "source_batches": [
+        "bsc-live-blockhistory-100-20261123"
+      ],
+      "other_batches": [],
+      "artifact": "bsc-ethereum/summary.json",
+      "note": "单批 100 条实时 finalized 样本，16 节点、11/16 阈值；采用 BlockHistory 首次报价。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "bsc-ethereum/samples.jsonl"
+    },
+    {
+      "source": "bsc",
+      "destination": "solana",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 2306.9845765,
+        "p75": 2439.7239785,
+        "p90": 2596.9931305,
+        "p95": 2751.8498765,
+        "p99": 3103.1095155000003
+      },
+      "source_batches": [],
+      "other_batches": [],
+      "artifact": "bsc-solana/summary.json",
+      "note": "",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "bsc-solana/samples.jsonl"
+    },
+    {
+      "source": "ethereum",
+      "destination": "arbitrum",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3542.1509395,
+        "p75": 4438.6788445,
+        "p90": 5435.025502500001,
+        "p95": 5708.193283500001,
+        "p99": 6135.1837065
+      },
+      "source_batches": [
+        "formal-100"
+      ],
+      "other_batches": [],
+      "artifact": "ethereum-arbitrum/summary.json",
+      "note": "Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "ethereum-arbitrum/samples.jsonl"
+    },
+    {
+      "source": "ethereum",
+      "destination": "avalanche",
+      "status": "closed_with_exclusions",
+      "quota": 100,
+      "verified": 92,
+      "t2_ms": {
+        "samples": 92,
+        "p50": 4895.3087749999995,
+        "p75": 5893.328866,
+        "p90": 6796.175038,
+        "p95": 7318.877076,
+        "p99": 9054.079140000002
+      },
+      "source_batches": [
+        "formal-100"
+      ],
+      "other_batches": [],
+      "artifact": "ethereum-avalanche/summary.json",
+      "note": "原始 100 次尝试，92 条有效；8 条手续费读取 HTTP 429 按用户要求排除，3 笔恢复交易亦不计入正式统计。",
+      "batch_success_counts": [
+        92
+      ],
+      "samples": "ethereum-avalanche/samples.jsonl"
+    },
+    {
+      "source": "ethereum",
+      "destination": "base",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3340.173245,
+        "p75": 4762.703186,
+        "p90": 5532.036715,
+        "p95": 7033.401554,
+        "p99": 8824.579488
+      },
+      "source_batches": [
+        "formal-100"
+      ],
+      "other_batches": [],
+      "artifact": "ethereum-base/summary.json",
+      "note": "Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "ethereum-base/samples.jsonl"
+    },
+    {
+      "source": "ethereum",
+      "destination": "bsc",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3618.317395,
+        "p75": 4764.416583,
+        "p90": 5522.0630710000005,
+        "p95": 6084.776035999999,
+        "p99": 8222.031688
+      },
+      "source_batches": [
+        "formal-100"
+      ],
+      "other_batches": [],
+      "artifact": "ethereum-bsc/summary.json",
+      "note": "Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "ethereum-bsc/samples.jsonl"
+    },
+    {
+      "source": "ethereum",
+      "destination": "solana",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3601.97634,
+        "p75": 4356.788213,
+        "p90": 5078.556166,
+        "p95": 5867.95614,
+        "p99": 7856.307545
+      },
+      "source_batches": [
+        "formal-100"
+      ],
+      "other_batches": [],
+      "artifact": "ethereum-solana/summary.json",
+      "note": "Ethereum 主网实时 finalized 采样；单批 100 条有效，16 节点、11/16 阈值。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "ethereum-solana/samples.jsonl"
+    },
+    {
+      "source": "solana",
+      "destination": "arbitrum",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 2194.0175435,
+        "p75": 2468.7232145,
+        "p90": 2747.8006845,
+        "p95": 2836.0293385,
+        "p99": 3002.4520345
+      },
+      "source_batches": [
+        "proxy-concurrent-replay-100"
+      ],
+      "other_batches": [],
+      "artifact": "solana-arbitrum/summary.json",
+      "note": "Concurrent proxy rerun after independent state replay; 100 verified.",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "solana-arbitrum/samples.jsonl"
+    },
+    {
+      "source": "solana",
+      "destination": "avalanche",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 3841.211849,
+        "p75": 4293.459071,
+        "p90": 5134.15558,
+        "p95": 9467.91188,
+        "p99": 9668.28657
+      },
+      "source_batches": [
+        "proxy-concurrent-replay-100"
+      ],
+      "other_batches": [],
+      "artifact": "solana-avalanche/summary.json",
+      "note": "Concurrent proxy rerun after independent state replay; 100 verified.",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "solana-avalanche/samples.jsonl"
+    },
+    {
+      "source": "solana",
+      "destination": "base",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 9295.840092999999,
+        "p75": 9526.098782000001,
+        "p90": 9568.571147999999,
+        "p95": 9617.804489999999,
+        "p99": 10858.576181
+      },
+      "source_batches": [
+        "official-first-100"
+      ],
+      "other_batches": [],
+      "artifact": "solana-base/summary.json",
+      "note": "Official-first rerun; 100 verified; node1 state replay before measurement; UPC DEBUG disabled, submitter DEBUG enabled; 19 official broadcasts and 81 Alchemy fallbacks after HTTP 429; clock calibration half-width about 233 ms.",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "solana-base/samples.jsonl"
+    },
+    {
+      "source": "solana",
+      "destination": "bsc",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 6654.1517415,
+        "p75": 7379.0542835,
+        "p90": 7722.3606585,
+        "p95": 7837.2967105,
+        "p99": 7861.8751925
+      },
+      "source_batches": [
+        "official-first-100"
+      ],
+      "other_batches": [],
+      "artifact": "solana-bsc/summary.json",
+      "note": "Official-first rerun; 100 verified; submitter DEBUG enabled; all 100 broadcasts succeeded via official RPC.",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "solana-bsc/samples.jsonl"
+    },
+    {
+      "source": "solana",
+      "destination": "ethereum",
+      "status": "complete_single_batch",
+      "quota": 100,
+      "verified": 100,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 15402.62416766,
+        "min": 14565.8180025,
+        "max": 17005.522141499998,
+        "p50": 15379.1157565,
+        "p75": 15886.3601105,
+        "p90": 16279.8216285,
+        "p95": 16517.4755145,
+        "p99": 16877.4116935
+      },
+      "source_batches": [
+        "solana-live-drpc-blockhistory-10-20261124"
+      ],
+      "other_batches": [],
+      "artifact": "solana-ethereum/summary.json",
+      "note": "实时采样 10+90 两段合计 100 条；分别保留采样边界和时钟校准，未重新校准或重复计数。",
+      "batch_success_counts": [
+        100
+      ],
+      "samples": "solana-ethereum/samples.jsonl"
+    }
+  ],
+  "clean_version": 2,
+  "verification_file": "imports/ethereum-destination-20261124/migration.json",
+  "artifact_checksums": "SHA256SUMS.json",
+  "previous_cleanup_verification": "CLEANUP.json",
+  "ethereum_destination_import": {
+    "path": "imports/ethereum-destination-20261124",
+    "source": "/home/ccclr0302/neat-fourchain/results/timing-v5-ethereum-destination-20261122",
+    "added_directions": 5,
+    "added_verified": 494,
+    "excluded": 6,
+    "method": "copy, preserve sources and existing route files"
+  }
+}

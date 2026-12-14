@@ -1,0 +1,131 @@
+{
+  "schema_version": 5,
+  "selection": "finalized_live",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "targets": {
+    "bsc": {
+      "verified": 100,
+      "attempts": 100,
+      "t2_ms": {
+        "samples": 100,
+        "p50": 6654.1517415,
+        "p95": 7837.2967105
+      },
+      "calibration": {
+        "calibrated": 100,
+        "excluded": 0,
+        "assumption": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint.",
+        "lower_ms": {
+          "samples": 100,
+          "p50": 6622.83228,
+          "p95": 7805.977249
+        },
+        "upper_ms": {
+          "samples": 100,
+          "p50": 6685.471203,
+          "p95": 7868.616172
+        },
+        "tF_to_tA_ms": {
+          "samples": 100,
+          "p50": 14536.758042,
+          "p95": 15078.623535
+        },
+        "maximum_half_width_ms": 31.319461500000216
+      }
+    }
+  },
+  "clocks": {
+    "bsc": {
+      "before": {
+        "request": {
+          "monotonic_ns": 648872716204,
+          "unix_ns": 1794896019246427988
+        },
+        "response": {
+          "monotonic_ns": 648928854124,
+          "unix_ns": 1794896019302566038
+        },
+        "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+        "node_unix_ms": 1794896019294,
+        "offset_lower_ns": -1794895370422283796,
+        "offset_upper_ns": -1794895370365145876
+      },
+      "after": {
+        "request": {
+          "monotonic_ns": 667277611378,
+          "unix_ns": 1794896037651322522
+        },
+        "response": {
+          "monotonic_ns": 667338250301,
+          "unix_ns": 1794896037711962145
+        },
+        "node_id": "Node-pq7htfh6ha2fqkpzunxvn5fomzhlxx3kin27e34cs3mvhmj4h2z5sqqa",
+        "node_unix_ms": 1794896037703,
+        "offset_lower_ns": -1794895370426388622,
+        "offset_upper_ns": -1794895370364749699
+      }
+    }
+  },
+  "proposer_clock_policy": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint.",
+  "proposer_timing": {
+    "bsc": {
+      "first_entries": 100,
+      "messages": 100,
+      "calibration": {
+        "calibrated": 100,
+        "excluded": 0,
+        "assumption": "In-run proposer/controller clock offset stays within the envelope of the before/after clock-probe intervals; intersect with first-call causal bounds and use interval midpoint.",
+        "lower_ms": {
+          "samples": 100,
+          "p50": 6622.83228,
+          "p95": 7805.977249
+        },
+        "upper_ms": {
+          "samples": 100,
+          "p50": 6685.471203,
+          "p95": 7868.616172
+        },
+        "tF_to_tA_ms": {
+          "samples": 100,
+          "p50": 14536.758042,
+          "p95": 15078.623535
+        },
+        "maximum_half_width_ms": 31.319461500000216
+      }
+    }
+  },
+  "complete": true,
+  "source": "solana",
+  "destination": "bsc",
+  "layout_version": 1,
+  "status": "complete_single_batch",
+  "sample_file": "samples.jsonl",
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "official-first-100",
+      "role": "primary",
+      "verified": 100,
+      "samples": "batches/official-first-100/bsc/samples.jsonl",
+      "summary": "batches/official-first-100/summary.json"
+    }
+  ],
+  "architecture": "Destination EVM sequencing; official-first RPC; existing contracts reused",
+  "evidence_hashes_verified": true,
+  "conditions": {
+    "official_first": true,
+    "upc_debug": false,
+    "submitter_debug": true,
+    "node1_base_database_replayed_before_batch": false
+  },
+  "clean_layout": {
+    "version": 1,
+    "sample_file": "samples.jsonl",
+    "formal_batches_preserved": true,
+    "unused_archives_removed": true
+  }
+}

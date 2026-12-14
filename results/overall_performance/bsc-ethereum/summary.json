@@ -1,0 +1,85 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "route": "bsc-ethereum",
+  "source": "bsc",
+  "destination": "ethereum",
+  "complete": true,
+  "analysis_complete": true,
+  "results_closed_by_operator": false,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "selection": "finalized_live",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "committee_size": 16,
+  "threshold": 11,
+  "targets": {
+    "ethereum": {
+      "verified": 100,
+      "attempts": 100,
+      "excluded": 0,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 9694.167766445,
+        "min": 3870.6247009999997,
+        "max": 15183.207045,
+        "p50": 10017.593700000001,
+        "p75": 12533.335543000001,
+        "p90": 14038.248819,
+        "p95": 14574.009451,
+        "p99": 15075.121996
+      }
+    }
+  },
+  "t2_ms": {
+    "samples": 100,
+    "mean": 9694.167766445,
+    "min": 3870.6247009999997,
+    "max": 15183.207045,
+    "p50": 10017.593700000001,
+    "p75": 12533.335543000001,
+    "p90": 14038.248819,
+    "p95": 14574.009451,
+    "p99": 15075.121996
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "bsc-live-blockhistory-100-20261123",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "samples": "batches/bsc-live-blockhistory-100-20261123/ethereum/samples.jsonl",
+      "samples_sha256": "c1670c3b792195c36677794bac93dc4c04cbda2793c00170eadfb3c93ab27bd8",
+      "summary": "batches/bsc-live-blockhistory-100-20261123/summary.json",
+      "clock_files": {
+        "before": "batches/bsc-live-blockhistory-100-20261123/ethereum/clock-before.json",
+        "after": "batches/bsc-live-blockhistory-100-20261123/ethereum/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "a4a22d4f99cafb10d23c3d94c20d0dc0832abbe8890865802ccb5f9f0396ed83",
+  "evidence_paths_relative_to": "bsc-ethereum",
+  "target_fee": {
+    "unit": "wei",
+    "total": 2019428238781060,
+    "currency": "ETH",
+    "eth": "0.00201942823878106"
+  },
+  "note": "单批 100 条实时 finalized 样本，16 节点、11/16 阈值；采用 BlockHistory 首次报价。",
+  "source_batch_summary_preserved": true,
+  "source_summary_quantiles": "Retained verbatim in the raw batch; formal quantiles recomputed by nearest_rank without changing sample T2 values."
+}

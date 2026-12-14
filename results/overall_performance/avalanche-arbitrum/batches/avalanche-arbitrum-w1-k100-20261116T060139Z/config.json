@@ -1,0 +1,64 @@
+{
+  "lanes": [
+    {
+      "network": "mainnet",
+      "committee_size": 16,
+      "threshold": 11,
+      "payload_bytes": 256,
+      "source": {
+        "name": "avalanche",
+        "family": "evm",
+        "rpc": "https://avax-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY",
+        "ws": "wss://avax-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY",
+        "identity": "43114",
+        "confirmation_policy": "finalized"
+      },
+      "destination": {
+        "name": "arbitrum",
+        "family": "evm",
+        "rpc": "https://arb-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY",
+        "ws": "wss://arb-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY",
+        "identity": "42161",
+        "verifier": "0xb9401043c90a172df26b883611ac36ddffc0fdac",
+        "seq_id": "0x69d72b445d57b789c8ce67ca33c57480b4c0ba50a12245f8919e86982c7522b8",
+        "oracle_key": "0x3e4a192a1432713de5049007f512bc55ee68d83dbb6ea8ccbb8e7388927bc7a0",
+        "signing_domain": "0x133c94eda6718bad67777733af3a081904bf16e88c49bc55503d5c90b8612a75",
+        "acceptance_policy": "included_success"
+      },
+      "sequence_backend": {
+        "role": "source_evm",
+        "chain_id": 43114,
+        "rpc": "https://avax-mainnet.g.alchemy.com/v2/REDACTED_RPC_KEY"
+      },
+      "endpoint": "ws://10.128.0.5:15387/ws",
+      "node_endpoints": [
+        "ws://10.128.0.5:15387/ws",
+        "ws://10.128.0.6:15387/ws",
+        "ws://10.128.0.7:15387/ws",
+        "ws://10.138.0.2:15387/ws",
+        "ws://10.138.0.3:15387/ws",
+        "ws://10.138.0.5:15387/ws",
+        "ws://10.154.0.2:15387/ws",
+        "ws://10.154.0.3:15387/ws",
+        "ws://10.156.0.2:15387/ws",
+        "ws://10.156.0.3:15387/ws",
+        "ws://10.156.0.4:15387/ws",
+        "ws://10.170.0.2:15387/ws",
+        "ws://10.170.0.3:15387/ws",
+        "ws://10.170.0.4:15387/ws",
+        "ws://10.148.0.2:15387/ws",
+        "ws://10.148.0.3:15387/ws"
+      ],
+      "lyquid_contract": "0x93118f34df728f5adf271aee7681bc7f432caca9",
+      "lyquid_target": "0x7d67a4613A9823858017c269b5EC1D096761b73F",
+      "topic_hash": "0x4d5ad64eb5cb1b54fc1d73ffa419acabb2d33b219ff421c2c855db75af05b43e",
+      "messages": 100,
+      "evm_broadcast_concurrency": 100,
+      "accepted_topic": "0xa5b47017fafaa033dc4d11b2e0a5e7b9068ed9dc97b51d69b439dc1de8810d8b",
+      "timeout": 120.0,
+      "w1_trace_transport": "ws"
+    }
+  ],
+  "timing": "finalized_live",
+  "source_timeout": 3600.0
+}

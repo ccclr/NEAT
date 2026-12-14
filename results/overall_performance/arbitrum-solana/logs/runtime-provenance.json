@@ -1,0 +1,33 @@
+{
+  "route": "arbitrum-solana",
+  "repository_head": "63b71e2b44c503c0f7f3985ea17151f43d35d186",
+  "timing": "finalized_live",
+  "batch_requests": 100,
+  "worker_limit": 100,
+  "files": [
+    {
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/arbitrum-solana/measurement-runtime/transfers.py",
+      "sha256": "2e209ef794e44a843f797d2400ebcc20f6343ecf9591336497ca90c235d673a3"
+    },
+    {
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/arbitrum-solana/measurement-runtime/runner_supplement.py",
+      "sha256": "046883f6bf75107530020a92cf6529daf551ed60736b8cf07e6057c02ca1efc3"
+    },
+    {
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/arbitrum-solana/measurement-runtime/observe_solana_dual.py",
+      "sha256": "5ff016bc5c1d24832317c9b5186408a1917bc4316a8b9c88dea52a99b8a1b581"
+    },
+    {
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/arbitrum-solana/measurement-runtime/collect-journals.py",
+      "sha256": "4f6f18efc31fe4b950993a9dc01fcb4966cb42ab222c3c0494051b8f72a90a8c"
+    },
+    {
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/solana-target-sequencing/source-router.py",
+      "sha256": "2b529d941491b12dba2f9bd930ef6550c13902295d5ec1c71c800f00de28fb78"
+    },
+    {
+      "path": "/home/ccclr0302/neat-fourchain/upgrades/solana-target-sequencing/base_source_reads.py",
+      "sha256": "3aae0431ade1b1f88f91469f06cc2776a8d18fb8f132dbd7054510b8b2ce654a"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 5,
+  "layout_version": 1,
+  "route": "arbitrum-ethereum",
+  "source": "arbitrum",
+  "destination": "ethereum",
+  "complete": true,
+  "analysis_complete": true,
+  "results_closed_by_operator": false,
+  "status": "complete_single_batch",
+  "requested_per_target": 100,
+  "workers_per_target": 100,
+  "selection": "finalized_live",
+  "t2_definition": "t_A_observed_minus_t_P_calibrated_midpoint",
+  "quantile_method": "nearest_rank",
+  "unit": "ms",
+  "committee_size": 16,
+  "threshold": 11,
+  "targets": {
+    "ethereum": {
+      "verified": 100,
+      "attempts": 100,
+      "excluded": 0,
+      "t2_ms": {
+        "samples": 100,
+        "mean": 13034.25979633,
+        "min": 3956.212893,
+        "max": 28308.365601,
+        "p50": 12554.403996000001,
+        "p75": 16226.823072,
+        "p90": 21047.264608,
+        "p95": 25882.045815999998,
+        "p99": 27486.584274
+      }
+    }
+  },
+  "t2_ms": {
+    "samples": 100,
+    "mean": 13034.25979633,
+    "min": 3956.212893,
+    "max": 28308.365601,
+    "p50": 12554.403996000001,
+    "p75": 16226.823072,
+    "p90": 21047.264608,
+    "p95": 25882.045815999998,
+    "p99": 27486.584274
+  },
+  "batch_success_counts": [
+    100
+  ],
+  "cohorts": [
+    {
+      "batch": "arbitrum-live-blockhistory-100-20261123",
+      "role": "primary",
+      "verified": 100,
+      "attempted_rows": 100,
+      "statuses": {
+        "verified": 100
+      },
+      "requested": 100,
+      "samples": "batches/arbitrum-live-blockhistory-100-20261123/ethereum/samples.jsonl",
+      "samples_sha256": "0fc650bd683a1a435d639c17d7ccda08e387d97dcd8ff4d0c644966db3249d7c",
+      "summary": "batches/arbitrum-live-blockhistory-100-20261123/summary.json",
+      "clock_files": {
+        "before": "batches/arbitrum-live-blockhistory-100-20261123/ethereum/clock-before.json",
+        "after": "batches/arbitrum-live-blockhistory-100-20261123/ethereum/clock-after.json"
+      }
+    }
+  ],
+  "attempt_status_counts": {
+    "verified": 100
+  },
+  "sample_file": "samples.jsonl",
+  "samples_sha256": "b65b036bab682e8d7d8b25d04de67d6aa281b8e92e173d78db49832e095d01fa",
+  "evidence_paths_relative_to": "arbitrum-ethereum",
+  "target_fee": {
+    "unit": "wei",
+    "total": 2167259042103858,
+    "currency": "ETH",
+    "eth": "0.002167259042103858"
+  },
+  "note": "单批 100 条实时 finalized 样本，16 节点、11/16 阈值；采用 BlockHistory 首次报价。",
+  "source_batch_summary_preserved": true,
+  "source_summary_quantiles": "Retained verbatim in the raw batch; formal quantiles recomputed by nearest_rank without changing sample T2 values."
+}
