@@ -1,0 +1,35 @@
+[package]
+name = "lyquor-solana-oracle"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[features]
+no-entrypoint = []
+
+[dependencies]
+lyquor-primitives = { workspace = true }
+lyquor-solana-interface = { path = "../interface", features = ["legacy-sdk"] }
+solana-account-info = "=2.2.1"
+solana-cpi = "=2.2.1"
+solana-instruction = { workspace = true }
+solana-instructions-sysvar = "2.2.2"
+solana-program-entrypoint = "=2.2.1"
+solana-program-error = { workspace = true }
+solana-pubkey = { workspace = true }
+solana-rent = "=2.2.1"
+solana-sdk-ids = { workspace = true }
+solana-sysvar = "=2.2.1"
+
+[target.'cfg(target_os = "solana")'.dependencies]
+solana-define-syscall = "=2.2.1"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = [
+    'cfg(target_os, values("solana"))',
+    'cfg(feature, values("custom-heap", "custom-panic"))',
+] }

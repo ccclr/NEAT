@@ -1,0 +1,39 @@
+[package]
+name = "lyquor-seq"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+homepage.workspace = true
+description = "Sequencing and composability subsystem of Lyquor."
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+alloy-sol-types.workspace = true
+anyhow.workspace = true
+async-trait = { workspace = true }
+derive_more.workspace = true
+futures = { workspace = true }
+lru.workspace = true
+lyquid.workspace = true
+lyquor-api = { workspace = true }
+lyquor-eth = { workspace = true }
+lyquor-jsonrpc = { workspace = true }
+lyquor-primitives = { workspace = true }
+lyquor-solana.workspace = true
+priority-queue = "2.7"
+rand = { workspace = true }
+serde = { workspace = true }
+thiserror.workspace = true
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+tower.workspace = true
+tracing = { workspace = true }
+typed-builder = { workspace = true }
+
+[features]
+simulated-spawner = []
+
+[lints]
+workspace = true

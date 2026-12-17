@@ -1,0 +1,10 @@
+[profile.default]
+src = "contracts"
+out = "../../target/neat-forge/out"
+cache_path = "../../target/neat-forge/cache"
+libs = []
+allow_paths = ["../.."]
+remappings = ["lyquor-eth/=../../toolchain/eth/src/lib/"]
+solc = "0.8.24"
+optimizer = true
+optimizer_runs = 200

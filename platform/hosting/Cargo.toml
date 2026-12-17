@@ -1,0 +1,39 @@
+[package]
+name = "lyquor-hosting"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+homepage.workspace = true
+description = "Node-local Lyquid hosting runtime for the Lyquor platform."
+
+[dependencies]
+async-trait = { workspace = true }
+axum = { workspace = true }
+futures = { workspace = true }
+http-body-util = { workspace = true }
+ipnet = { workspace = true }
+lazy_static = { workspace = true }
+lyquid = { workspace = true }
+lyquor-api = { workspace = true }
+lyquor-crypto = { workspace = true }
+lyquor-image-store = { workspace = true }
+lyquor-net = { workspace = true }
+lyquor-oci = { workspace = true }
+lyquor-primitives = { workspace = true }
+lyquor-seq = { workspace = true }
+lyquor-upc = { workspace = true }
+lyquor-vm = { workspace = true }
+rand.workspace = true
+reqwest = { workspace = true, features = ["rustls", "http2"] }
+serde = { workspace = true }
+serde_json.workspace = true
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+tower = { workspace = true }
+tracing = { workspace = true }
+typed-builder = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,28 @@
+[package]
+name = "lyquor-solana"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+workspace = "../../.."
+publish = false
+
+[dependencies]
+anyhow.workspace = true
+async-trait.workspace = true
+base64.workspace = true
+bs58.workspace = true
+ed25519-dalek.workspace = true
+jsonrpsee = { workspace = true, features = ["http-client"] }
+lyquor-primitives.workspace = true
+lyquor-solana-interface = { path = "../interface" }
+serde_json.workspace = true
+solana-address = { version = "~2.9.1", features = ["curve25519"] }
+solana-hash = "4.4.0"
+solana-instruction = "4.0.0"
+solana-message = { version = "=6.0.0", features = ["wincode"] }
+solana-transaction = { version = "=6.0.0", features = ["wincode"] }
+tokio.workspace = true
+wincode = "0.6.3"
+
+[lints]
+workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "neat-benchmark"
+workspace = "../.."
+publish = false
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+lyquid = { workspace = true, features = ["ldk"] }
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[lints]
+workspace = true

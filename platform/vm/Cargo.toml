@@ -1,0 +1,37 @@
+[package]
+name = "lyquor-vm"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+homepage.workspace = true
+description = "Virtual machine that runs Lyquids, powered by Direct Memory Access model."
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+anyhow = { workspace = true }
+lazy_static = { workspace = true }
+lru.workspace = true
+lyquid = { workspace = true }
+lyquor-api = { workspace = true }
+lyquor-primitives = { workspace = true }
+lyquor-state = { workspace = true }
+lyquor-wasm = { workspace = true }
+parking_lot = { workspace = true }
+scc = { workspace = true }
+semver = { workspace = true }
+serde = { workspace = true }
+thiserror.workspace = true
+tokio = { workspace = true, features = ["full", "tracing"] }
+tokio-util.workspace = true
+tracing = { workspace = true }
+userspace-pagefault = { version = "0.0.10", features = ["async"] }
+wasmtime = { version = "48.0.1", branch = "lvm-patch-48", git = "https://github.com/lyquor-labs/wasmtime.git" }
+
+[[bench]]
+name = "micro"
+harness = false
+
+[lints]
+workspace = true

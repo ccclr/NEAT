@@ -1,0 +1,20 @@
+[workspace]
+members = ["program", "interface"]
+resolver = "3"
+
+[workspace.package]
+version = "0.8.0-dev"
+edition = "2024"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+lyquor-primitives = { path = "../../ldk/primitives", version = "0.8.0-dev" }
+solana-instruction = "=2.2.1"
+solana-program-error = "=2.2.1"
+solana-pubkey = { version = "=2.2.1", features = ["curve25519"] }
+solana-sdk-ids = "=2.2.1"
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1

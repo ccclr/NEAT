@@ -1,0 +1,101 @@
+syntax = "proto3";
+
+package lyquor.barstrainer.v1;
+
+// Barstrainer is a stateless control-plane service that mutates DNS records on behalf
+// of authorized nodes. It only performs DNS side effects (no ACME client, no cert logic).
+service Barstrainer {
+  // UpsertRecord reconciles RRsets using set semantics.
+  // - A/AAAA/TXT: provide one Record per value; RRset is replaced with exactly those values.
+  // - CNAME: provide exactly one Record per fqdn.
+  // - Upserting A, AAAA, or CNAME also deletes stale A/AAAA/CNAME RRsets for the same fqdn.
+  // - This prevents conflicts with the requested address record type.
+  //
+  // Operation is idempotent.
+  rpc UpsertRecord(UpsertRecordRequest) returns (UpsertRecordResponse);
+  // DeleteRecord deletes RRsets or specific values.
+  // - A/AAAA/TXT: provide Record entries for each value to remove. Include an empty-string Record for that fqdn/type to delete the entire RRset.
+  // - CNAME: any Record deletes the entire CNAME RRset (value ignored).
+  //
+  // Operation is idempotent.
+  rpc DeleteRecord(DeleteRecordRequest) returns (DeleteRecordResponse);
+}
+
+// AuthorizationHeader is intentionally shaped like a JWT header.
+// It is used to locate and validate signing keys (e.g. via kid or x5c).
+message AuthorizationHeader {
+  // Signature algorithm identifier (must be "EdDSA"; this is the JWT alg for Ed25519).
+  string alg = 1;
+  // Curve identifier (must be "Ed25519").
+  string curv = 2;
+  // Key identifier. In practice this is the NodeID or a NodeID-derived key id.
+  string kid = 3;
+  // X.509 certificate chain (leaf first) in JWT x5c format: base64-encoded DER certificates.
+  // Required. The root certificate public key MUST match the NodeID public key.
+  repeated string x5c = 4;
+}
+
+// Record represents a single DNS value mutation. Multiple Records with the same
+// fqdn + type are combined using set semantics.
+message Record {
+  // Fully-qualified domain name (FQDN). Case-insensitive; server normalizes to lower-case
+  // and enforces ownership, allowed suffix, and TXT-only _acme-challenge rules.
+  string fqdn = 1;
+  // Concrete record data (exactly one).
+  oneof data {
+    // IPv4 address value for A records.
+    string a = 2;
+    // IPv6 address value for AAAA records.
+    string aaaa = 3;
+    // CNAME target. Only one CNAME value may exist per fqdn in a request.
+    string cname = 4;
+    // TXT record value (unescaped). Server normalizes for Cloud DNS by quoting.
+    // TODO: If we ever accept arbitrary TXT values, escape quotes and backslashes.
+    string txt = 5;
+  }
+  // Time-to-live in seconds. For UpsertRecord, 0 means "use server default".
+  // For DeleteRecord, TTL is ignored. Records with the same fqdn + type must use the same ttl.
+  uint32 ttl = 6;
+}
+
+// SignedPayload is the canonical protobuf message that is signed.
+// Records are order-sensitive; clients must preserve their intended ordering.
+message SignedPayload {
+  // Authorization metadata used to locate the verification key.
+  AuthorizationHeader header = 1;
+  // Authorization validity start time (Unix seconds).
+  int64 not_before = 2;
+  // Authorization validity end time (Unix seconds).
+  int64 not_after = 3;
+  // DNS suffix namespace bound to this authorization in canonical host form
+  // (for example "devnet-alpha.lyquor.dev", with no leading or trailing dot).
+  string dns_suffix = 4;
+  // Operation label, e.g. "upsert" or "delete". Should match the RPC and is included in the signature.
+  string method = 5;
+  // Records being mutated. Each entry represents a single value (see Record).
+  repeated Record records = 6;
+}
+
+// UpsertRecordRequest mutates DNS using set semantics (multiple Records with same fqdn/type)
+// for A/AAAA/TXT and single-value for CNAME. When the upsert targets A, AAAA, or CNAME,
+// the server also deletes stale A/AAAA/CNAME RRsets for that fqdn that conflict with the new type.
+message UpsertRecordRequest {
+  // Canonical payload to be verified and applied.
+  SignedPayload payload = 1;
+  // Signature over the canonical SignedPayload encoding.
+  bytes signature = 2;
+}
+
+// Empty response for UpsertRecord (success indicates completion).
+message UpsertRecordResponse {}
+
+// DeleteRecordRequest deletes RRsets or specific values (A/AAAA/TXT only).
+message DeleteRecordRequest {
+  // Canonical payload to be verified and applied.
+  SignedPayload payload = 1;
+  // Signature over the canonical SignedPayload encoding.
+  bytes signature = 2;
+}
+
+// Empty response for DeleteRecord (success indicates completion).
+message DeleteRecordResponse {}

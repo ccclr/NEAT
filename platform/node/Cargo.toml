@@ -1,0 +1,76 @@
+[package]
+name = "lyquor-node"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+homepage.workspace = true
+description = "Node implementation for the Lyquor platform."
+
+[package.metadata.docs.rs]
+features = ["ldk"]
+
+[features]
+tokio-console = ["tokio/tracing", "lyquor-cli/console-subscriber"]
+
+[lib]
+name = "lyquor_lib"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lyquor"
+
+[dependencies]
+alloy-node-bindings = "2.0"
+axum.workspace = true
+barstrainer-client = { workspace = true }
+clap = { workspace = true, features = ["cargo"] }
+ed25519-dalek = { workspace = true }
+futures = { workspace = true }
+http-body-util.workspace = true
+hyper.workspace = true
+hyper-util = { workspace = true, features = ["server-auto", "service"] }
+instant-acme = { workspace = true }
+jsonrpsee = { workspace = true, features = ["server"] }
+jsonwebtoken = { workspace = true }
+lyquor-api.workspace = true
+lyquor-cli = { workspace = true }
+lyquor-config = { workspace = true }
+lyquor-crypto = { workspace = true }
+lyquor-db = { workspace = true }
+lyquor-eth = { workspace = true }
+lyquor-hosting = { workspace = true }
+lyquor-image-store = { workspace = true }
+lyquor-jsonrpc = { workspace = true }
+lyquor-net = { workspace = true }
+lyquor-oci = { workspace = true }
+lyquor-primitives = { workspace = true }
+lyquor-proto = { workspace = true }
+lyquor-seq = { workspace = true }
+lyquor-solana.workspace = true
+lyquor-tls = { workspace = true, features = ["generator", "test-utils"] }
+lyquor-vm = { workspace = true }
+nix = { workspace = true }
+paste = { workspace = true }
+rcgen = { workspace = true }
+rustls = { workspace = true }
+rustls-pki-types = { workspace = true }
+serde = { workspace = true }
+serde_json.workspace = true
+sha2.workspace = true
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-rustls = { workspace = true }
+tokio-util = { workspace = true }
+tonic = { workspace = true }
+tower.workspace = true
+tower-http = { workspace = true, features = ["cors"] }
+tracing = { workspace = true }
+tracing-futures = { workspace = true }
+typed-builder.workspace = true
+
+[build-dependencies]
+lyquor-cli = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,20 @@
+[package]
+name = "lyquor-db"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+homepage.workspace = true
+description = "Lyquor DB abstraction and implementation."
+
+[dependencies]
+lru.workspace = true
+lyquor-api.workspace = true
+lyquor-primitives.workspace = true
+rocksdb = "0.25.0"
+serde.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true

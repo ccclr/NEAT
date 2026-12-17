@@ -1,0 +1,33 @@
+[package]
+name = "lyquor-net"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+homepage.workspace = true
+description = "Modern network abstraction and tooling for building distributed systems"
+
+[dependencies]
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+bytes = { workspace = true }
+http = { workspace = true }
+http-body-util = { workspace = true }
+hyper = { workspace = true }
+hyper-util = { workspace = true }
+lyquor-api = { workspace = true }
+lyquor-primitives = { workspace = true }
+lyquor-tls = { workspace = true }
+rustls = { workspace = true }
+scc = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-rustls = { workspace = true }
+tokio-util = { workspace = true }
+tonic = { workspace = true }
+tower = { workspace = true }
+tracing = { workspace = true }
+typed-builder = { workspace = true }
+
+[lints]
+workspace = true

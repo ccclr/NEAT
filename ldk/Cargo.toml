@@ -1,0 +1,77 @@
+[workspace]
+members = ["bartender", "lns", "lyquid", "lyquid/proc", "lyquid-examples/neat-benchmark", "primitives"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+version = "0.8.0-dev"
+homepage = "https://lyquor.xyz/"
+repository = "https://github.com/lyquor-labs/ldk"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+alloy-primitives = { version = "1.6", default-features = false }
+alloy-sol-types = { version = "1.6", default-features = false }
+bytes = "1.11"
+ed25519-dalek = { version = "2.2", default-features = false, features = ["fast", "pkcs8", "pem", "std"] }
+hashbrown = { version = "0.17", default-features = false }
+lyquid = { path = "lyquid", version = "0.8.0-dev" }
+lyquid-proc = { path = "lyquid/proc", version = "=0.8.0-dev" }
+lyquor-primitives = { path = "primitives", version = "0.8.0-dev" }
+percent-encoding = "2.3"
+proc-macro2 = "1.0.106"
+quote = "1.0"
+regress = { version = "0.12", default-features = false, features = ["std"] }
+schemars = { version = "1.2.2", default-features = false, features = ["derive"] }
+serde = { version = "1.0", default-features = false, features = ["derive"] }
+serde_json = "1.0.150"
+sha2 = { version = "0.11", default-features = false }
+syn = "3.0"
+tera = { version = "2.1", default-features = false }
+thiserror = "2.0"
+tokio = { version = "1.52", features = ["full"] }
+typed-builder = "0.23"
+
+[workspace.lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(coverage)', 'cfg(rust_analyzer)'] }
+
+[workspace.lints.clippy]
+# Always-deny footguns (zero occurrences today; these are regression guards).
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+mem_forget = "deny"
+rc_mutex = "deny"
+mutex_atomic = "deny"
+lossy_float_literal = "deny"
+float_cmp_const = "deny"
+empty_drop = "deny"
+string_add = "deny"
+wildcard_dependencies = "deny"
+# Style/perf cleanups kept clippy-clean (CI gates on `-D warnings`, so `warn` is
+# blocking in CI; promote to `deny` if you want the same failure locally).
+uninlined_format_args = "warn"
+use_self = "warn"
+semicolon_if_nothing_returned = "warn"
+manual_let_else = "warn"
+map_unwrap_or = "warn"
+redundant_closure_for_method_calls = "warn"
+redundant_clone = "warn"
+explicit_iter_loop = "warn"
+explicit_into_iter_loop = "warn"
+match_same_arms = "warn"
+or_fun_call = "warn"
+manual_string_new = "warn"
+needless_continue = "warn"
+redundant_else = "warn"
+single_char_pattern = "warn"
+range_plus_one = "warn"
+stable_sort_primitive = "warn"
+unnested_or_patterns = "warn"
+bool_to_int_with_if = "warn"
+collapsible_else_if = "warn"
+
+[profile.release]
+strip = "debuginfo"
+debug = false
+lto = true

@@ -1,0 +1,22 @@
+[package]
+name = "lyquor-api"
+publish = false
+edition.workspace = true
+version.workspace = true
+homepage.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+futures.workspace = true
+lyquor-primitives.workspace = true
+parking_lot.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+tower.workspace = true
+tracing.workspace = true
+typed-builder = { workspace = true }
+
+[lints]
+workspace = true

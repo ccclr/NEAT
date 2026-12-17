@@ -1,0 +1,28 @@
+[package]
+name = "lyquor-upc"
+publish = false
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+homepage.workspace = true
+description = "Universal Procedure Call (UPC) subsystem for Lyquor."
+
+[dependencies]
+async-trait = { workspace = true }
+http = { workspace = true }
+http-body-util = { workspace = true }
+hyper = { workspace = true }
+lazy_static = { workspace = true }
+lyquor-net = { workspace = true }
+lyquor-primitives = { workspace = true }
+lyquor-tls = { workspace = true }
+lyquor-upc-proc = { version = "0.8.0-dev", path = "./proc" }
+parking_lot = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tower = { workspace = true }
+tracing = { workspace = true }
+typetag = "0.2"
+
+[lints]
+workspace = true
